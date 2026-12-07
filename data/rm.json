@@ -1,0 +1,156 @@
+{
+  "brand": {
+    "brand": "Русская механика",
+    "categories": [
+      "snowmobile",
+      "atv"
+    ]
+  },
+  "discountRate": 0.35,
+  "models": [
+    {
+      "id": "rm-frontier-1000",
+      "brand": "Русская механика",
+      "name": "Фронтьер 1000",
+      "type": "snowmobile",
+      "available": true,
+      "rrp": 1249000
+    },
+    {
+      "id": "rm-tayga-ataka-551",
+      "brand": "Русская механика",
+      "name": "ТАЙГА АТАКА 551",
+      "type": "snowmobile",
+      "available": true,
+      "rrp": 950000
+    },
+    {
+      "id": "rm-tayga-ataka-551c",
+      "brand": "Русская механика",
+      "name": "ТАЙГА АТАКА 551С",
+      "type": "snowmobile",
+      "available": true,
+      "rrp": 920000
+    },
+    {
+      "id": "rm-vector-551",
+      "brand": "Русская механика",
+      "name": "RM Vector 551",
+      "type": "snowmobile",
+      "available": true,
+      "rrp": 909000
+    },
+    {
+      "id": "rm-tayga-patrul-800-swt",
+      "brand": "Русская механика",
+      "name": "ТАЙГА Патруль 800 SWT",
+      "type": "snowmobile",
+      "available": true,
+      "rrp": 985000
+    },
+    {
+      "id": "rm-tayga-patrul-550-swt",
+      "brand": "Русская механика",
+      "name": "ТАЙГА Патруль 550 SWT",
+      "type": "snowmobile",
+      "available": true,
+      "rrp": 784000
+    },
+    {
+      "id": "rm-tayga-varyag-550-v",
+      "brand": "Русская механика",
+      "name": "ТАЙГА ВАРЯГ 550 V",
+      "type": "snowmobile",
+      "available": true,
+      "rrp": 779000
+    },
+    {
+      "id": "rm-tayga-varyag-550-v-se",
+      "brand": "Русская механика",
+      "name": "ТАЙГА ВАРЯГ 550 V SE",
+      "type": "snowmobile",
+      "available": true,
+      "rrp": 684000
+    },
+    {
+      "id": "rm-tayga-varyag-500",
+      "brand": "Русская механика",
+      "name": "ТАЙГА ВАРЯГ 500",
+      "type": "snowmobile",
+      "available": true,
+      "rrp": 599000
+    },
+    {
+      "id": "rm-buran-leader-ae",
+      "brand": "Русская механика",
+      "name": "БУРАН ЛИДЕР АЕ",
+      "type": "snowmobile",
+      "available": true,
+      "rrp": 444000
+    },
+    {
+      "id": "rm-buran-leader-ade",
+      "brand": "Русская механика",
+      "name": "БУРАН ЛИДЕР АДЕ",
+      "type": "snowmobile",
+      "available": true,
+      "rrp": 479000
+    },
+    {
+      "id": "rm-buran-a",
+      "brand": "Русская механика",
+      "name": "БУРАН А",
+      "type": "snowmobile",
+      "available": true,
+      "rrp": 400000
+    },
+    {
+      "id": "rm-tiksy-500-4t",
+      "brand": "Русская механика",
+      "name": "Тикси 500 4Т",
+      "type": "snowmobile",
+      "available": true,
+      "rrp": 485000
+    },
+    {
+      "id": "rm-800-t",
+      "brand": "Русская механика",
+      "name": "РМ 800 Т",
+      "type": "atv",
+      "available": true,
+      "rrp": 1096000
+    },
+    {
+      "id": "rm-800-t-silk-way",
+      "brand": "Русская механика",
+      "name": "РМ 800 Т серии «Шёлковый путь»",
+      "type": "atv",
+      "available": true,
+      "rrp": 999000
+    },
+    {
+      "id": "rm-650-2-efi",
+      "brand": "Русская механика",
+      "name": "РМ 650-2 EFI",
+      "type": "atv",
+      "available": true,
+      "rrp": 788000
+    },
+    {
+      "id": "rm-650-2",
+      "brand": "Русская механика",
+      "name": "РМ 650-2",
+      "type": "atv",
+      "available": true,
+      "rrp": 800000
+    },
+    {
+      "id": "rm-500-2",
+      "brand": "Русская механика",
+      "name": "РМ 500-2",
+      "type": "atv",
+      "available": true,
+      "rrp": 720000
+    }
+  ]
+}

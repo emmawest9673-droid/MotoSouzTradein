@@ -1,6 +1,6 @@
 const $ = id=>document.getElementById(id);
 const money = value=>new Intl.NumberFormat('ru-RU',{style:'currency',currency:'RUB',maximumFractionDigits:0}).format(value);
-let catalog, quote=null, revision=0, requestId=0, sending=false, submitted=false, tmbkDiscountRate=0.35;
+let catalog, quote=null, revision=0, requestId=0, sending=false, submitted=false;
 const manualMode=()=>$('manual-mode').checked;
 const issues=()=>[...document.querySelectorAll('input[name=issue]:checked')].map(x=>x.value);
 function option(value,text){const o=document.createElement('option');o.value=value;o.textContent=text;return o;}
@@ -59,7 +59,7 @@ $('quote-form').addEventListener('submit',async e=>{
   try{
     const year=Number($('year').value);
     const localAmount=typeof selected?.rrp==='number'
-      ? Math.round(selected.rrp*(1-tmbkDiscountRate))
+      ? Math.round(selected.rrp*(1-(typeof selected.discountRate==='number'?selected.discountRate:0.35)))
       : (typeof selected?.amount==='number' ? selected.amount : null);
     const result=localAmount!==null
       ? {model:{id:selected.id,brand:selected.brand,name:selected.name,type:selected.type,available:selected.available},year,eligible:year>=catalog.currentYear-3 && year<=catalog.currentYear,amount:localAmount}
@@ -107,16 +107,22 @@ async function init(){
     const response=await fetch('./data/catalog.json');
     if(!response.ok)throw new Error();
     catalog=await response.json();
-    try{
-      const tmbkResp=await fetch('./data/tmbk.json');
-      if(tmbkResp.ok){
-        const tmbk=await tmbkResp.json();
-        if(typeof tmbk.discountRate==='number')tmbkDiscountRate=tmbk.discountRate;
-        if(tmbk.brand && !catalog.brands.some(b=>b.brand===tmbk.brand.brand))catalog.brands.push(tmbk.brand);
-        const existingIds=new Set(catalog.models.map(m=>m.id));
-        for(const model of (tmbk.models || [])){if(!existingIds.has(model.id))catalog.models.push(model);}
-      }
-    }catch{}
+    const existingIds=new Set(catalog.models.map(m=>m.id));
+    for(const extraUrl of ['./data/tmbk.json','./data/rm.json']){
+      try{
+        const extraResp=await fetch(extraUrl);
+        if(!extraResp.ok)continue;
+        const extra=await extraResp.json();
+        const rate=typeof extra.discountRate==='number'?extra.discountRate:0.35;
+        if(extra.brand && !catalog.brands.some(b=>b.brand===extra.brand.brand))catalog.brands.push(extra.brand);
+        for(const model of (extra.models || [])){
+          if(!existingIds.has(model.id)){
+            existingIds.add(model.id);
+            catalog.models.push(typeof model.rrp==='number'?{...model,discountRate:rate}:model);
+          }
+        }
+      }catch{}
+    }
     catalog.brands.forEach(x=>{const label=document.createElement('span');label.textContent=x.brand;$('brands').append(label);});
     for(let year=catalog.currentYear;year>=catalog.currentYear-2;year--)$('year').append(option(year,year));
     catalog.cities.forEach(city=>$('city').append(option(city,city)));
