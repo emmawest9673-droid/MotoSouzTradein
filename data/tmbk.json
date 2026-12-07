@@ -1,0 +1,367 @@
+{
+  "brand": {
+    "brand": "TMBK",
+    "categories": [
+      "moto",
+      "road",
+      "scooter",
+      "pit",
+      "moped"
+    ]
+  },
+  "discountRate": 0.35,
+  "models": [
+    {
+      "id": "tmbk-sport-fs",
+      "brand": "TMBK",
+      "name": "SPORT FS",
+      "type": "scooter",
+      "available": true,
+      "rrp": 94990
+    },
+    {
+      "id": "tmbk-arrow",
+      "brand": "TMBK",
+      "name": "ARROW",
+      "type": "scooter",
+      "available": true,
+      "rrp": 99990
+    },
+    {
+      "id": "tmbk-portofino",
+      "brand": "TMBK",
+      "name": "PORTOFINO",
+      "type": "scooter",
+      "available": true,
+      "rrp": 104990
+    },
+    {
+      "id": "tmbk-bws",
+      "brand": "TMBK",
+      "name": "BWS",
+      "type": "scooter",
+      "available": true,
+      "rrp": 109990
+    },
+    {
+      "id": "tmbk-rifle",
+      "brand": "TMBK",
+      "name": "RIFLE",
+      "type": "scooter",
+      "available": true,
+      "rrp": 109990
+    },
+    {
+      "id": "tmbk-tank",
+      "brand": "TMBK",
+      "name": "TANK",
+      "type": "scooter",
+      "available": true,
+      "rrp": 109990
+    },
+    {
+      "id": "tmbk-icon",
+      "brand": "TMBK",
+      "name": "ICON",
+      "type": "scooter",
+      "available": true,
+      "rrp": 147990
+    },
+    {
+      "id": "tmbk-jumbo",
+      "brand": "TMBK",
+      "name": "JUMBO",
+      "type": "scooter",
+      "available": true,
+      "rrp": 145990
+    },
+    {
+      "id": "tmbk-aero",
+      "brand": "TMBK",
+      "name": "AERO",
+      "type": "scooter",
+      "available": true,
+      "rrp": 124990
+    },
+    {
+      "id": "tmbk-click",
+      "brand": "TMBK",
+      "name": "CLICK",
+      "type": "scooter",
+      "available": true,
+      "rrp": 124990
+    },
+    {
+      "id": "tmbk-alpha",
+      "brand": "TMBK",
+      "name": "ALPHA",
+      "type": "moped",
+      "available": true,
+      "rrp": 79990
+    },
+    {
+      "id": "tmbk-fahrenheit-250",
+      "brand": "TMBK",
+      "name": "FAHRENHEIT 250",
+      "type": "road",
+      "available": true,
+      "rrp": 199990
+    },
+    {
+      "id": "tmbk-fahrenheit-250-ng",
+      "brand": "TMBK",
+      "name": "FAHRENHEIT 250 NG",
+      "type": "road",
+      "available": true,
+      "rrp": 209990
+    },
+    {
+      "id": "tmbk-montana-250",
+      "brand": "TMBK",
+      "name": "MONTANA 250",
+      "type": "road",
+      "available": true,
+      "rrp": 209990
+    },
+    {
+      "id": "tmbk-montana-250-ng",
+      "brand": "TMBK",
+      "name": "MONTANA 250 NG",
+      "type": "road",
+      "available": true,
+      "rrp": 219990
+    },
+    {
+      "id": "tmbk-dukes-200",
+      "brand": "TMBK",
+      "name": "DUKES 200",
+      "type": "road",
+      "available": true,
+      "rrp": 179990
+    },
+    {
+      "id": "tmbk-dukes-250-pro",
+      "brand": "TMBK",
+      "name": "DUKES 250 PRO",
+      "type": "road",
+      "available": true,
+      "rrp": 199990
+    },
+    {
+      "id": "tmbk-rigo-250",
+      "brand": "TMBK",
+      "name": "RIGO 250",
+      "type": "road",
+      "available": true,
+      "rrp": 259990
+    },
+    {
+      "id": "tmbk-iconic-400",
+      "brand": "TMBK",
+      "name": "ICONIC 400",
+      "type": "road",
+      "available": true,
+      "rrp": 329990
+    },
+    {
+      "id": "tmbk-venom-400",
+      "brand": "TMBK",
+      "name": "VENOM 400",
+      "type": "road",
+      "available": true,
+      "rrp": 319990
+    },
+    {
+      "id": "tmbk-indigo-400",
+      "brand": "TMBK",
+      "name": "INDIGO 400",
+      "type": "road",
+      "available": true,
+      "rrp": 329990
+    },
+    {
+      "id": "tmbk-ninja-400",
+      "brand": "TMBK",
+      "name": "NINJA 400",
+      "type": "road",
+      "available": true,
+      "rrp": 339990
+    },
+    {
+      "id": "tmbk-idealist-400",
+      "brand": "TMBK",
+      "name": "IDEALIST 400",
+      "type": "road",
+      "available": true,
+      "rrp": 339990
+    },
+    {
+      "id": "tmbk-blast-400",
+      "brand": "TMBK",
+      "name": "BLAST 400",
+      "type": "road",
+      "available": true,
+      "rrp": 329990
+    },
+    {
+      "id": "tmbk-storm-angels-400",
+      "brand": "TMBK",
+      "name": "STORM ANGELS 400",
+      "type": "road",
+      "available": true,
+      "rrp": 349990
+    },
+    {
+      "id": "tmbk-swift-400",
+      "brand": "TMBK",
+      "name": "SWIFT 400",
+      "type": "road",
+      "available": true,
+      "rrp": 339990
+    },
+    {
+      "id": "tmbk-diablo-650",
+      "brand": "TMBK",
+      "name": "DIABLO 650",
+      "type": "road",
+      "available": true,
+      "rrp": 649990
+    },
+    {
+      "id": "tmbk-pitster-sp1-150",
+      "brand": "TMBK",
+      "name": "PITSTER SP1 150",
+      "type": "pit",
+      "available": true,
+      "rrp": 109990
+    },
+    {
+      "id": "tmbk-pitster-sp1-150-biggy",
+      "brand": "TMBK",
+      "name": "PITSTER SP1 150 Biggy",
+      "type": "pit",
+      "available": true,
+      "rrp": 134990
+    },
+    {
+      "id": "tmbk-pitster-sp2-125",
+      "brand": "TMBK",
+      "name": "PITSTER SP2 125",
+      "type": "pit",
+      "available": true,
+      "rrp": 104990
+    },
+    {
+      "id": "tmbk-pitster-sp2-150",
+      "brand": "TMBK",
+      "name": "PITSTER SP2 150",
+      "type": "pit",
+      "available": true,
+      "rrp": 109990
+    },
+    {
+      "id": "tmbk-envy-250",
+      "brand": "TMBK",
+      "name": "ENVY 250",
+      "type": "moto",
+      "available": true,
+      "rrp": 164990
+    },
+    {
+      "id": "tmbk-envy-300",
+      "brand": "TMBK",
+      "name": "ENVY 300",
+      "type": "moto",
+      "available": true,
+      "rrp": 174990
+    },
+    {
+      "id": "tmbk-envy-300-pro",
+      "brand": "TMBK",
+      "name": "ENVY 300 PRO",
+      "type": "moto",
+      "available": true,
+      "rrp": 184990
+    },
+    {
+      "id": "tmbk-magnetic-300",
+      "brand": "TMBK",
+      "name": "MAGNETIC 300",
+      "type": "moto",
+      "available": true,
+      "rrp": 219990
+    },
+    {
+      "id": "tmbk-magnetic-300lx",
+      "brand": "TMBK",
+      "name": "MAGNETIC 300LX",
+      "type": "moto",
+      "available": true,
+      "rrp": 224990
+    },
+    {
+      "id": "tmbk-kinetic-300h",
+      "brand": "TMBK",
+      "name": "KINETIC 300H",
+      "type": "moto",
+      "available": true,
+      "rrp": 234990
+    },
+    {
+      "id": "tmbk-kinetic-300",
+      "brand": "TMBK",
+      "name": "KINETIC 300",
+      "type": "moto",
+      "available": true,
+      "rrp": 269990
+    },
+    {
+      "id": "tmbk-sprinter-300h",
+      "brand": "TMBK",
+      "name": "SPRINTER 300H",
+      "type": "moto",
+      "available": true,
+      "rrp": 234990
+    },
+    {
+      "id": "tmbk-sprinter-300",
+      "brand": "TMBK",
+      "name": "SPRINTER 300",
+      "type": "moto",
+      "available": true,
+      "rrp": 269990
+    },
+    {
+      "id": "tmbk-corsa-300-air",
+      "brand": "TMBK",
+      "name": "CORSA 300 Air",
+      "type": "moto",
+      "available": true,
+      "rrp": 269990
+    },
+    {
+      "id": "tmbk-corsa-300",
+      "brand": "TMBK",
+      "name": "CORSA 300",
+      "type": "moto",
+      "available": true,
+      "rrp": 299990
+    },
+    {
+      "id": "tmbk-revolta-450",
+      "brand": "TMBK",
+      "name": "REVOLTA 450",
+      "type": "moto",
+      "available": true,
+      "rrp": 429990
+    },
+    {
+      "id": "tmbk-revolta-450-efi",
+      "brand": "TMBK",
+      "name": "REVOLTA 450 EFI",
+      "type": "moto",
+      "available": true,
+      "rrp": 429990
+    }
+  ]
+}

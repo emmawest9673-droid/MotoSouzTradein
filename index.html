@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Трейд-ин МотоСоюз — время новой техники</title>
+<meta name="description" content="Оцените свою мототехнику онлайн и обменяйте её на новую в МотоСоюзе. Кемерово, Томск, Новокузнецк, Барнаул, Красноярск.">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<link rel="preload" href="./fonts/Involve-Regular.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="./fonts/Donpoligrafbum-Bold.otf" as="font" type="font/otf" crossorigin>
+<link rel="preload" href="./media/tradein-hero-jhlofr.jpg" as="image">
+<link rel="stylesheet" href="./style.css">
+<link rel="stylesheet" href="./manual-request.css"><script src="./manual-request.js" defer></script><script src="./app.js" defer></script></head>
+<body>
+<a class="skip" href="#calculator">Перейти к оценке</a>
+<header class="site-header"><div class="header-inner">
+<a class="wordmark" href="./" aria-label="МотоСоюз, главная"><img src="./brand/logo.svg" alt="МотоСоюз" width="471" height="106"></a>
+<nav aria-label="Главная навигация"><a class="active" href="#calculator">Трейд-ин</a><a href="#how-it-works">Как это работает</a><a href="#conditions">Вопросы и ответы</a></nav>
+<span class="header-location"><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M16 8c0 5-6 10-6 10S4 13 4 8a6 6 0 1 1 12 0Z"/><circle cx="10" cy="8" r="2"/></svg>5 магазинов</span>
+<a class="header-mobile-cta" href="#calculator">Оценить технику</a>
+</div></header>
+<main>
+<section class="hero" aria-labelledby="page-title">
+<img class="hero-image" src="./media/tradein-hero-jhlofr.jpg" width="1536" height="1024" alt="Красный эндуро JHLOFR на тёмном студийном фоне" fetchpriority="high">
+<div class="hero-copy"><p class="hero-kicker">Трейд-ин в МотоСоюзе</p><h1 id="page-title">Время нового.</h1><p class="hero-description">Ваша техника — часть стоимости новой.<br> Начните с оценки онлайн.</p><div class="hero-actions"><a class="button primary" href="#calculator">Оценить мою технику</a><a class="hero-secondary" href="#how-it-works">Как это работает</a></div></div>
+<div class="hero-footnote"><span>Новые маршруты начинаются здесь.</span><span>Техника не старше 3 лет</span></div>
+</section>
+<section class="how-it-works section-wrap" id="how-it-works" aria-labelledby="how-title">
+<div class="how-heading"><h2 id="how-title">Проще, чем кажется.</h2><p>От первой оценки до нового маршрута.</p></div>
+<ol class="steps"><li><span class="step-number">1</span><div><h3>Оцените онлайн</h3><p>Укажите модель и год выпуска.<br> Получите предварительную стоимость.</p></div></li><li><span class="step-number">2</span><div><h3>Оставьте заявку</h3><p>Выберите свой город.<br> Обсудите детали с менеджером.</p></div></li><li><span class="step-number">3</span><div><h3>Обменяйте технику</h3><p>После осмотра подтвердим сумму<br> и подберём новую технику.</p></div></li></ol>
+</section>
+<section class="calculator-section section-wrap" id="calculator" aria-labelledby="calc-title">
+<div class="section-heading"><p class="section-intro">Первый шаг к новому</p><h2 id="calc-title">Оценка онлайн.</h2><p>Расскажите о своей технике. Посмотрите, сколько можно зачесть при обмене.</p></div>
+<div class="calculator-shell"><form id="quote-form" class="quote-form">
+<fieldset class="types"><legend>Тип техники</legend><div class="type-grid">
+        <label class="type-snowmobile"><input type="radio" name="type" value="snowmobile"><span><i class="category-icon" aria-hidden="true"></i>Снегоходы</span></label>
+        <label class="type-atv"><input type="radio" name="type" value="atv"><span><i class="category-icon" aria-hidden="true"></i>Квадроцикл</span></label>
+        <label class="type-moto"><input type="radio" name="type" value="moto" checked><span><i class="category-icon" aria-hidden="true"></i>Эндуро и кросс</span></label>
+        <label class="type-road"><input type="radio" name="type" value="road"><span><i class="category-icon" aria-hidden="true"></i>Дорожные мотоциклы</span></label>
+        <label class="type-moped"><input type="radio" name="type" value="moped"><span><i class="category-icon" aria-hidden="true"></i>Мопеды</span></label>
+        <label class="type-scooter"><input type="radio" name="type" value="scooter"><span><i class="category-icon" aria-hidden="true"></i>Скутеры</span></label>
+        <label class="type-pit"><input type="radio" name="type" value="pit"><span><i class="category-icon" aria-hidden="true"></i>Питбайк</span></label>
+        <label class="type-boat"><input type="radio" name="type" value="boat"><span><i class="category-icon" aria-hidden="true"></i>Лодочные моторы</span></label>
+        <label class="type-tow"><input type="radio" name="type" value="tow"><span><i class="category-icon" aria-hidden="true"></i>Мотобуксировщики</span></label>
+        <label class="type-other"><input type="radio" name="type" value="other"><span><i class="category-icon" aria-hidden="true"></i>Другая техника</span></label>
+      </div></fieldset>
+<div class="calc-layout"><div class="calc-fields"><div class="form-heading"><h3>Ваша техника</h3><span>До 3 лет</span></div>
+<div class="fields two"><label>Марка<select id="brand" required><option value="">Выберите марку</option></select></label><label>Год выпуска<select id="year" required><option value="">Выберите год</option></select></label></div>
+<label class="field">Модель<select id="model" required disabled><option value="">Сначала выберите марку</option></select></label><p class="field-note" id="catalog-note">Доступные модели появятся после выбора марки.</p>
+<label class="manual-entry"><input id="manual-mode" type="checkbox">Моей модели нет в списке</label><label class="field manual-model-field" id="custom-model-field" hidden>Марка и модель<input id="custom-model" maxlength="160" placeholder="Например, Honda CRF250L" disabled></label><details class="condition-details"><summary>Есть повреждения или был ремонт?</summary><div class="condition-content"><p>Отметьте замечания, чтобы менеджер учёл их при осмотре.</p><div class="issue-grid"><label><input type="checkbox" name="issue" value="plastic">Повреждён пластик</label><label><input type="checkbox" name="issue" value="engine">Был ремонт двигателя</label><label><input type="checkbox" name="issue" value="broken">Есть неисправности</label><label><input type="checkbox" name="issue" value="other">Другие замечания</label></div></div></details>
+<button class="button primary calculate-button" type="submit" id="calculate" disabled>Рассчитать стоимость</button><p class="error" id="quote-error" role="alert"></p></div>
+<aside class="estimate" aria-label="Результат оценки"><div class="estimate-header"><img src="./brand/mark.svg" width="48" height="24" alt=""><span>Предварительная оценка</span></div><div class="estimate-result" aria-live="polite" aria-atomic="true"><p id="result-model" class="selected-model">Здесь начнётся ваш следующий маршрут</p><p id="amount" class="amount">— ₽</p><p id="result-caption" class="estimate-caption">Выберите модель и год выпуска,<br> чтобы узнать стоимость.</p></div><div class="estimate-bottom"><p id="condition-note">Окончательную сумму подтвердим после осмотра техники.</p><button id="to-application" class="button result-cta" type="button" aria-haspopup="dialog" aria-controls="application" disabled>Оставить заявку</button><p class="privacy-hint">Оценка доступна без номера телефона</p></div></aside></div>
+</form></div><p class="prototype" id="prototype">Вы смотрите предварительную версию. Каталог моделей пополняется, отправка заявок пока недоступна.</p>
+</section>
+<section class="questions-section section-wrap" id="conditions" aria-labelledby="questions-title"><div class="questions-intro"><h2 id="questions-title">Есть вопросы?</h2><p>Самое важное о трейд-ин.</p></div><div class="faq"><details><summary>Какую технику можно сдать?</summary><p>Принимаем почти всю мототехнику не старше трёх лет: эндуро и кроссовые мотоциклы, дорожные мотоциклы, питбайки, квадроциклы, снегоходы, мопеды, скутеры, лодочные моторы и мотобуксировщики. Окончательное решение принимаем после осмотра.</p></details><details><summary>Предварительная оценка — это окончательная сумма?</summary><p>Это ориентир перед обращением в магазин. Менеджер подтвердит итоговую стоимость после осмотра техники и проверки её состояния.</p></details><details><summary>Что делать, если есть поломки или был ремонт?</summary><p>Отметьте замечания в калькуляторе и опишите их в заявке. Повреждения пластика, ремонт двигателя и другие неисправности менеджер рассматривает отдельно. Итоговая стоимость может быть ниже предварительной.</p></details><details><summary>Если моей модели пока нет в списке?</summary><p>Выберите «Моей модели нет в списке», впишите марку и модель и нажмите «Рассчитать стоимость». Откроется заявка: укажите имя, телефон, пробег и описание техники. Стоимость рассчитает менеджер.</p></details><details><summary>Кто свяжется со мной после заявки?</summary><p>Менеджер выбранного вами города. Укажите Кемерово, Томск, Новокузнецк, Барнаул или Красноярск в форме обращения.</p></details></div></section>
+<section class="brands-section section-wrap" aria-label="Марки техники"><p>Техника знакомых марок. Новые возможности.</p><div id="brands"></div></section>
+</main>
+<dialog class="application-dialog" id="application" aria-labelledby="application-title" aria-describedby="application-description">
+<div class="application-dialog-body"><button class="dialog-close" id="close-application" type="button" aria-label="Закрыть заявку"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+<div class="application-modal-intro"><span class="section-intro">Следующий шаг — за вами</span><h2 id="application-title">Оставить заявку</h2><p id="application-description">Введите имя, телефон и выберите город. Менеджер свяжется с вами и обсудит обмен.</p><div class="application-summary" id="application-summary">Сначала рассчитайте стоимость вашей техники.</div></div>
+<form class="application-form panel" id="application-form"><fieldset id="contact-fields" disabled><legend class="sr-only">Контакты и детали обмена</legend><div class="fields two"><label>Ваше имя<input name="name" id="name" autofocus autocomplete="given-name" placeholder="Как к вам обращаться" maxlength="80" required></label><label>Телефон<input type="tel" name="phone" id="phone" autocomplete="tel" placeholder="+7 999 123-45-67" maxlength="30" required></label></div><label class="field">Город магазина<select id="city" name="city" required><option value="">Выберите город</option></select></label><p class="field-note" id="city-note">Вашей заявкой займётся команда выбранного города.</p><details class="application-extra"><summary>Добавить подробности о технике</summary><div class="fields two"><label>Пробег или моточасы<input name="usage" id="usage" placeholder="Например, 120 моточасов" maxlength="50"></label><label>Что хотите купить<input name="desired" id="desired" placeholder="Модель или «пока выбираю»" maxlength="300"></label></div><label class="field">Расскажите о состоянии<textarea id="condition" name="condition" rows="3" placeholder="Повреждения, ремонты и всё, что стоит знать менеджеру" maxlength="2000"></textarea></label></details><label class="honeypot" aria-hidden="true">Сайт<input name="website" tabindex="-1" autocomplete="off"></label><label class="consent"><input type="checkbox" id="consent" required><span>Даю согласие на обработку контактных данных и сведений о технике для рассмотрения заявки на трейд-ин.<a id="privacy-link" hidden target="_blank" rel="noopener noreferrer">Политика обработки данных</a></span></label><button class="button primary" id="send-application" disabled type="submit">Отправить заявку</button></fieldset><p class="connection-note" id="connection-note">Это демонстрационная версия. Отправка заявок пока недоступна.</p><p class="error" id="application-error" role="alert"></p><p class="success" id="application-success" role="status" hidden></p></form></div></dialog>
+
+<footer class="site-footer"><div class="footer-inner section-wrap"><a class="wordmark" href="./" aria-label="МотоСоюз, главная"><img src="./brand/logo.svg" alt="МотоСоюз" width="471" height="106"></a><p>Движение продолжается.</p><span>Предварительная оценка не является обещанием выкупа.</span></div></footer>
+<noscript><p class="section-wrap">Для расчёта стоимости включите JavaScript в браузере.</p></noscript>
+</body></html>
