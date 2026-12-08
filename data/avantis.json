@@ -1,0 +1,406 @@
+{
+  "brand": {
+    "brand": "Avantis",
+    "categories": [
+      "atv",
+      "moto",
+      "pit",
+      "snowmobile"
+    ]
+  },
+  "discountRate": 0.35,
+  "models": [
+    {
+      "id": "avantis-mototsikl-avantis-mt300-pts",
+      "brand": "Avantis",
+      "name": "MT300 GS (К19) ПТС",
+      "type": "moto",
+      "available": true,
+      "rrp": 233800
+    },
+    {
+      "id": "avantis-mototsikl-avantis-a4-pr300",
+      "brand": "Avantis",
+      "name": "A4 (PR300)",
+      "type": "moto",
+      "available": true,
+      "rrp": 198300
+    },
+    {
+      "id": "avantis-mototsikl-avantis-a3-hsq-pr300",
+      "brand": "Avantis",
+      "name": "A3 HSQ PR300",
+      "type": "moto",
+      "available": true,
+      "rrp": 169900
+    },
+    {
+      "id": "avantis-mototsikl-avantis-a2-hsq-cb300",
+      "brand": "Avantis",
+      "name": "A2 HSQ CB300",
+      "type": "moto",
+      "available": true,
+      "rrp": 159900
+    },
+    {
+      "id": "avantis-mototsikl-avantis-a2-lux-pr300-pts",
+      "brand": "Avantis",
+      "name": "A2 Lux K19 PR300 ПТС",
+      "type": "moto",
+      "available": true,
+      "rrp": 210400
+    },
+    {
+      "id": "avantis-mototsikl-avantis-a2-pr300-pts",
+      "brand": "Avantis",
+      "name": "A2 K19 PR300 ПТС",
+      "type": "moto",
+      "available": true,
+      "rrp": 198800
+    },
+    {
+      "id": "avantis-mototsikl-avantis-just-pr300s",
+      "brand": "Avantis",
+      "name": "Just PR300S",
+      "type": "moto",
+      "available": true,
+      "rrp": 203300
+    },
+    {
+      "id": "avantis-mototsikl-avantis-just-cb300f",
+      "brand": "Avantis",
+      "name": "Just CB300F",
+      "type": "moto",
+      "available": true,
+      "rrp": 176300
+    },
+    {
+      "id": "avantis-mototsikl-avantis-fx-new-lux-zs172fmm-3a-pts",
+      "brand": "Avantis",
+      "name": "FX New Lux (ZS172FMM-3A) ПТС",
+      "type": "moto",
+      "available": true,
+      "rrp": 222200
+    },
+    {
+      "id": "avantis-mototsikl-avantis-fx-new-zs172fmm-3a-pts",
+      "brand": "Avantis",
+      "name": "FX New (ZS172FMM-3A) ПТС",
+      "type": "moto",
+      "available": true,
+      "rrp": 198800
+    },
+    {
+      "id": "avantis-mototsikl-avantis-enduro-250-efi-exclusive-pr300-175fmm-ars",
+      "brand": "Avantis",
+      "name": "Enduro 250 EFI Exclusive (PR300/175FMM) ARS",
+      "type": "moto",
+      "available": true,
+      "rrp": 275500
+    },
+    {
+      "id": "avantis-mototsikl-avantis-city-new-250-pts",
+      "brand": "Avantis",
+      "name": "City New 250 ПТС",
+      "type": "moto",
+      "available": true,
+      "rrp": 268900
+    },
+    {
+      "id": "avantis-mototsikl-avantis-mx-300-pro-carb-dohc-zs177mm-ars",
+      "brand": "Avantis",
+      "name": "MX 300 PRO Carb DOHC (ZS177MM) ARS",
+      "type": "moto",
+      "available": true,
+      "rrp": 329700
+    },
+    {
+      "id": "avantis-mototsikl-avantis-mt250-pr250-172fmm-ptc",
+      "brand": "Avantis",
+      "name": "MT250 (PR250/172FMM) ПТC",
+      "type": "moto",
+      "available": true,
+      "rrp": 181640
+    },
+    {
+      "id": "avantis-mototsikl-avantis-a2-lux-cb250-f-172fmm-3a",
+      "brand": "Avantis",
+      "name": "A2 Lux (CB250-F/172FMM-3A)",
+      "type": "moto",
+      "available": true,
+      "rrp": 176300
+    },
+    {
+      "id": "avantis-mototsikl-avantis-a2-cb250-f-172fmm-3a",
+      "brand": "Avantis",
+      "name": "A2 (CB250-F/172FMM-3A)",
+      "type": "moto",
+      "available": true,
+      "rrp": 165400
+    },
+    {
+      "id": "avantis-mototsikl-avantis-enduro-250-efi-exclusive-pr250-172fmm-3a-ars-bb300-pts",
+      "brand": "Avantis",
+      "name": "Enduro 250 EFI Exclusive (PR250/172FMM-3A) ARS BB300 ПТС",
+      "type": "moto",
+      "available": true,
+      "rrp": 280700
+    },
+    {
+      "id": "avantis-mototsikl-avantis-city-250-pts",
+      "brand": "Avantis",
+      "name": "City 250 ПТС",
+      "type": "moto",
+      "available": true,
+      "rrp": 227000
+    },
+    {
+      "id": "avantis-mototsikl-avantis-lx-300-nb-zs177mm-pts",
+      "brand": "Avantis",
+      "name": "LX 300 NB (ZS177MM) ПТС",
+      "type": "moto",
+      "available": true,
+      "rrp": 227000
+    },
+    {
+      "id": "avantis-mototsikl-avantis-a4-pr300-s-pts",
+      "brand": "Avantis",
+      "name": "A4 (PR300) с ПТС",
+      "type": "moto",
+      "available": true,
+      "rrp": 209900
+    },
+    {
+      "id": "avantis-mototsikl-avantis-just-cb300f-a0",
+      "brand": "Avantis",
+      "name": "Just CB300F с ПТС",
+      "type": "moto",
+      "available": true,
+      "rrp": 188900
+    },
+    {
+      "id": "avantis-mototsikl-avantis-fantom-cb300rl-1",
+      "brand": "Avantis",
+      "name": "Fantom CB300RL с ПТС",
+      "type": "moto",
+      "available": true,
+      "rrp": 236200
+    },
+    {
+      "id": "avantis-mototsikl-avantis-fantom-pr300-1",
+      "brand": "Avantis",
+      "name": "Fantom PR300 с ПТС",
+      "type": "moto",
+      "available": true,
+      "rrp": 220400
+    },
+    {
+      "id": "avantis-mototsikl-avantis-just-pr300s-a0",
+      "brand": "Avantis",
+      "name": "Just PR300S с ПТС",
+      "type": "moto",
+      "available": true,
+      "rrp": 204700
+    },
+    {
+      "id": "avantis-pitbayk-avantis-rx-125e-scat-lux-17-14",
+      "brand": "Avantis",
+      "name": "RX 125E scat Lux 17/14",
+      "type": "pit",
+      "available": true,
+      "rrp": 91400
+    },
+    {
+      "id": "avantis-pitbayk-avantis-rx-125e-premium-17-14",
+      "brand": "Avantis",
+      "name": "RX 125E Premium 17/14",
+      "type": "pit",
+      "available": true,
+      "rrp": 85800
+    },
+    {
+      "id": "avantis-pitbayk-avantis-rx-150e-lux-17-14",
+      "brand": "Avantis",
+      "name": "RX 150E Lux 17/14",
+      "type": "pit",
+      "available": true,
+      "rrp": 110700
+    },
+    {
+      "id": "avantis-pitbayk-avantis-rx-125e-lux-17-14",
+      "brand": "Avantis",
+      "name": "RX 125E Lux 17/14",
+      "type": "pit",
+      "available": true,
+      "rrp": 85800
+    },
+    {
+      "id": "avantis-pitbayk-avantis-h12-e-classic-17-14",
+      "brand": "Avantis",
+      "name": "H12-E Lux 17/14",
+      "type": "pit",
+      "available": true,
+      "rrp": 91400
+    },
+    {
+      "id": "avantis-pitbayk-avantis-h12-e-classic-14-12",
+      "brand": "Avantis",
+      "name": "H12-E Basic 14/12",
+      "type": "pit",
+      "available": true,
+      "rrp": 82100
+    },
+    {
+      "id": "avantis-pitbayk-avantis-h12-basic-17-14",
+      "brand": "Avantis",
+      "name": "H12 Basic 17/14",
+      "type": "pit",
+      "available": true,
+      "rrp": 90400
+    },
+    {
+      "id": "avantis-pitbayk-avantis-h15-e-classic-17-14",
+      "brand": "Avantis",
+      "name": "H15-E Lux 17/14",
+      "type": "pit",
+      "available": true,
+      "rrp": 110700
+    },
+    {
+      "id": "avantis-pitbayk-avantis-h15-e-classic-19-16",
+      "brand": "Avantis",
+      "name": "H15-E Classic 19/16",
+      "type": "pit",
+      "available": true,
+      "rrp": 122700
+    },
+    {
+      "id": "avantis-kvadrotsikl-avantis-veron-max-400-efi-premium-pts",
+      "brand": "Avantis",
+      "name": "Veron Max 400 EFI Premium ПТС",
+      "type": "atv",
+      "available": true,
+      "rrp": 503900
+    },
+    {
+      "id": "avantis-predzakaz-kvadritsikl-avantis-forester-300-long-premium-carb-s-pts",
+      "brand": "Avantis",
+      "name": "Предзаказ! Квадрицикл Avantis Forester 300 Long Premium Carb с ПТС",
+      "type": "atv",
+      "available": true,
+      "rrp": 312500
+    },
+    {
+      "id": "avantis-predzakaz-kvadritsikl-avantis-forester-300-long-premium-efi-s-pts",
+      "brand": "Avantis",
+      "name": "Предзаказ! Квадрицикл Avantis Forester 300 Long Premium EFI с ПТС",
+      "type": "atv",
+      "available": true,
+      "rrp": 330000
+    },
+    {
+      "id": "avantis-predzakaz-kvadrotsikl-avantis-hunter-350-premium-s-pts",
+      "brand": "Avantis",
+      "name": "Предзаказ! Квадроцикл Avantis Hunter 350 PREMIUM с ПТС",
+      "type": "atv",
+      "available": true,
+      "rrp": 387900
+    },
+    {
+      "id": "avantis-predzakaz-kvadrotsikl-avantis-hunter-350-lux-s-pts",
+      "brand": "Avantis",
+      "name": "Предзаказ! Квадроцикл Avantis Hunter 350 LUX с ПТС",
+      "type": "atv",
+      "available": true,
+      "rrp": 381000
+    },
+    {
+      "id": "avantis-kvadrotsikl-avantis-forester-long-200-lux",
+      "brand": "Avantis",
+      "name": "Forester Long 200 Lux",
+      "type": "atv",
+      "available": true,
+      "rrp": 274200
+    },
+    {
+      "id": "avantis-kvadrotsikl-avantis-hammer-280l-lux-pts",
+      "brand": "Avantis",
+      "name": "Hammer 280L Lux ПТС",
+      "type": "atv",
+      "available": true,
+      "rrp": 289400
+    },
+    {
+      "id": "avantis-kvadrotsikl-avantis-optima-new-170-premium",
+      "brand": "Avantis",
+      "name": "Optima New 170 Premium",
+      "type": "atv",
+      "available": true,
+      "rrp": 130900
+    },
+    {
+      "id": "avantis-kvadrotsikl-avantis-optima-new-170-lux",
+      "brand": "Avantis",
+      "name": "Optima New 170 Lux",
+      "type": "atv",
+      "available": true,
+      "rrp": 121600
+    },
+    {
+      "id": "avantis-komplekt-dlya-sborki-avantis-forester-300-long-premium-efi",
+      "brand": "Avantis",
+      "name": "Квадрицикл Avantis Forester 300 Long Premium EFI с ПТС",
+      "type": "atv",
+      "available": true,
+      "rrp": 330000
+    },
+    {
+      "id": "avantis-kvadritsikl-avantis-forester-300-long-premium-carb-s-pts",
+      "brand": "Avantis",
+      "name": "Квадрицикл Avantis Forester 300 Long Premium Carb с ПТС",
+      "type": "atv",
+      "available": true,
+      "rrp": 312500
+    },
+    {
+      "id": "avantis-kvadritsikl-avantis-veron-max-400-efi-lux-pts",
+      "brand": "Avantis",
+      "name": "Квадрицикл Avantis Veron Max 400 EFI Lux ПТС",
+      "type": "atv",
+      "available": true,
+      "rrp": 482900
+    },
+    {
+      "id": "avantis-kvadrotsikl-avantis-hammer-280l-pro-pts",
+      "brand": "Avantis",
+      "name": "Hammer 280L Pro ПТС",
+      "type": "atv",
+      "available": true,
+      "rrp": 303300
+    },
+    {
+      "id": "avantis-kvadrotsikl-avantis-hunter-350-premium-s-pts",
+      "brand": "Avantis",
+      "name": "Hunter 350 PREMIUM с ПТС",
+      "type": "atv",
+      "available": true,
+      "rrp": 387900
+    },
+    {
+      "id": "avantis-kvadrotsikl-avantis-hunter-350-lux-s-pts",
+      "brand": "Avantis",
+      "name": "Hunter 350 LUX с ПТС",
+      "type": "atv",
+      "available": true,
+      "rrp": 381000
+    },
+    {
+      "id": "avantis-snegokhod-avantis-capitan-150",
+      "brand": "Avantis",
+      "name": "Capitan 150",
+      "type": "snowmobile",
+      "available": true,
+      "rrp": 270100
+    }
+  ]
+}

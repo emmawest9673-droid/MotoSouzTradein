@@ -1,0 +1,219 @@
+{
+  "brands": [
+    {
+      "brand": "GLADIATOR",
+      "categories": [
+        "atv"
+      ]
+    },
+    {
+      "brand": "AODES",
+      "categories": [
+        "atv"
+      ]
+    }
+  ],
+  "discountRate": 0.35,
+  "models": [
+    {
+      "id": "gl-gladiator-f200-lux-tver",
+      "brand": "GLADIATOR",
+      "name": "F200 LUX (Тверь)",
+      "type": "atv",
+      "available": true,
+      "rrp": 205000
+    },
+    {
+      "id": "gl-gladiator-f200-long-tver",
+      "brand": "GLADIATOR",
+      "name": "F200 Long (Тверь)",
+      "type": "atv",
+      "available": true,
+      "rrp": 244900
+    },
+    {
+      "id": "gl-gladiator-f200-lux",
+      "brand": "GLADIATOR",
+      "name": "F200 LUX",
+      "type": "atv",
+      "available": true,
+      "rrp": 294000
+    },
+    {
+      "id": "gl-gladiator-f200-long",
+      "brand": "GLADIATOR",
+      "name": "F200 Long",
+      "type": "atv",
+      "available": true,
+      "rrp": 317000
+    },
+    {
+      "id": "gl-aodes-pathcross-atv525l-2026",
+      "brand": "AODES",
+      "name": "Pathcross ATV525L 2026",
+      "type": "atv",
+      "available": true,
+      "rrp": 790000
+    },
+    {
+      "id": "gl-aodes-pathcross-atv525l-pro-2026",
+      "brand": "AODES",
+      "name": "Pathcross ATV525L PRO 2026",
+      "type": "atv",
+      "available": true,
+      "rrp": 820000
+    },
+    {
+      "id": "gl-aodes-pathcross-atv625l-black-2026",
+      "brand": "AODES",
+      "name": "Pathcross ATV625L Black 2026",
+      "type": "atv",
+      "available": true,
+      "rrp": 850000
+    },
+    {
+      "id": "gl-aodes-pathcross-atv625l-2026",
+      "brand": "AODES",
+      "name": "Pathcross ATV625L 2026",
+      "type": "atv",
+      "available": true,
+      "rrp": 855000
+    },
+    {
+      "id": "gl-aodes-pathcross-atv625l-pro-2026",
+      "brand": "AODES",
+      "name": "Pathcross ATV625L PRO 2026",
+      "type": "atv",
+      "available": true,
+      "rrp": 895000
+    },
+    {
+      "id": "gl-aodes-pathcross-atv625l-pro-camo-2026",
+      "brand": "AODES",
+      "name": "Pathcross ATV625L PRO CAMO 2026",
+      "type": "atv",
+      "available": true,
+      "rrp": 920000
+    },
+    {
+      "id": "gl-aodes-pathcross-atv625l-mud-pro-2026",
+      "brand": "AODES",
+      "name": "Pathcross ATV625L MUD PRO 2026",
+      "type": "atv",
+      "available": true,
+      "rrp": 995000
+    },
+    {
+      "id": "gl-aodes-pathcross-atv625l-mud-pro-camo-2026",
+      "brand": "AODES",
+      "name": "Pathcross ATV625L MUD PRO CAMO 2026",
+      "type": "atv",
+      "available": true,
+      "rrp": 1020000
+    },
+    {
+      "id": "gl-aodes-pathcross-atv650l-2026",
+      "brand": "AODES",
+      "name": "Pathcross ATV650L 2026",
+      "type": "atv",
+      "available": true,
+      "rrp": 1110000
+    },
+    {
+      "id": "gl-aodes-pathcross-atv650l-pro-2026",
+      "brand": "AODES",
+      "name": "Pathcross ATV650L PRO 2026",
+      "type": "atv",
+      "available": true,
+      "rrp": 1145000
+    },
+    {
+      "id": "gl-aodes-pathcross-atv650l-mud-pro-eps",
+      "brand": "AODES",
+      "name": "Pathcross ATV650L MUD PRO EPS",
+      "type": "atv",
+      "available": true,
+      "rrp": 1160000
+    },
+    {
+      "id": "gl-aodes-pathcross-atv1000l-2026",
+      "brand": "AODES",
+      "name": "Pathcross ATV1000L 2026",
+      "type": "atv",
+      "available": true,
+      "rrp": 1195000
+    },
+    {
+      "id": "gl-aodes-pathcross-atv650l-mud-pro-eps-2025",
+      "brand": "AODES",
+      "name": "Pathcross ATV650L MUD PRO EPS 2025",
+      "type": "atv",
+      "available": true,
+      "rrp": 1245000
+    },
+    {
+      "id": "gl-aodes-pathcross-atv1000l-eps-2025",
+      "brand": "AODES",
+      "name": "Pathcross ATV1000L EPS 2025",
+      "type": "atv",
+      "available": true,
+      "rrp": 1250000
+    },
+    {
+      "id": "gl-aodes-pathcross-atv1000s-pro-eps-odnomestnyy-kamuflaj",
+      "brand": "AODES",
+      "name": "Pathcross ATV1000S PRO EPS одноместный камуфляж",
+      "type": "atv",
+      "available": true,
+      "rrp": 1250000
+    },
+    {
+      "id": "gl-aodes-pathcross-atv1000l-pro-2026",
+      "brand": "AODES",
+      "name": "Pathcross ATV1000L PRO 2026",
+      "type": "atv",
+      "available": true,
+      "rrp": 1270000
+    },
+    {
+      "id": "gl-aodes-pathcross-atv1000l-pro-camo-2026",
+      "brand": "AODES",
+      "name": "Pathcross ATV1000L PRO CAMO 2026",
+      "type": "atv",
+      "available": true,
+      "rrp": 1295000
+    },
+    {
+      "id": "gl-aodes-pathcross-atv800l-mud-pro-2026",
+      "brand": "AODES",
+      "name": "Pathcross ATV800L MUD PRO 2026",
+      "type": "atv",
+      "available": true,
+      "rrp": 1295000
+    },
+    {
+      "id": "gl-aodes-pathcross-atv800l-mud-pro-eps-2025",
+      "brand": "AODES",
+      "name": "Pathcross ATV800L MUD PRO EPS 2025",
+      "type": "atv",
+      "available": true,
+      "rrp": 1350000
+    },
+    {
+      "id": "gl-aodes-pathcross-atv1000l-mud-pro-eps-2025",
+      "brand": "AODES",
+      "name": "Pathcross ATV1000L MUD PRO EPS 2025",
+      "type": "atv",
+      "available": true,
+      "rrp": 1470000
+    },
+    {
+      "id": "gl-aodes-pathcross-atv1000l-mud-pro-2026",
+      "brand": "AODES",
+      "name": "Pathcross ATV1000L MUD PRO 2026",
+      "type": "atv",
+      "available": true,
+      "rrp": 1495000
+    }
+  ]
+}

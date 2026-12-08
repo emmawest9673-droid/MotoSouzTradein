@@ -1,0 +1,447 @@
+{
+  "brand": {
+    "brand": "VMC",
+    "categories": [
+      "scooter",
+      "moped",
+      "moto",
+      "road",
+      "pit"
+    ]
+  },
+  "discountRate": 0.35,
+  "models": [
+    {
+      "id": "vmc-skuter-vmc-smart-ii-by49qt-5a-49-sm3-seriya-n1500-signalizatsiya-vin",
+      "brand": "VMC",
+      "name": "SMART-II BY49QT-5A 49 см3 СЕРИЯ N1500",
+      "type": "scooter",
+      "available": true,
+      "rrp": 101000
+    },
+    {
+      "id": "vmc-skuter-vmc-inferno-by49qt-5a-49-sm3-seriya-t1700-vin",
+      "brand": "VMC",
+      "name": "INFERNO BY49QT-5A 49 см3 СЕРИЯ Т1700",
+      "type": "scooter",
+      "available": true,
+      "rrp": 122500
+    },
+    {
+      "id": "vmc-skuter-vmc-smart-iii-by49qt-5a-49-sm3-seriya-t1700-vin",
+      "brand": "VMC",
+      "name": "SMART-III BY49QT-5A 49 см3 СЕРИЯ T1700",
+      "type": "scooter",
+      "available": true,
+      "rrp": 137500
+    },
+    {
+      "id": "vmc-skuter-vmc-sprint-by49qt-2a-49-sm3-seriya-a1250-inzhektor-vozdushnoe-okhlazhdenie",
+      "brand": "VMC",
+      "name": "SPRINT BY49QT-2A 49 см3 СЕРИЯ A1250",
+      "type": "scooter",
+      "available": true,
+      "rrp": 145000
+    },
+    {
+      "id": "vmc-skuter-vmc-force-by49qt-2a-49-sm3-seriya-a1250-inzhektor-vozdushnoe-okhlazhdenie",
+      "brand": "VMC",
+      "name": "FORCE BY49QT-2A 49 см3 СЕРИЯ A1250",
+      "type": "scooter",
+      "available": true,
+      "rrp": 145000
+    },
+    {
+      "id": "vmc-skuter-vmc-force-cl49qt-3a-49-sm3-seriya-a1250",
+      "brand": "VMC",
+      "name": "FORCE CL49QT-3A 49 см3 СЕРИЯ A1250",
+      "type": "scooter",
+      "available": true,
+      "rrp": 145000
+    },
+    {
+      "id": "vmc-skuter-vmc-sprint-cl49qt-3a-49-sm3-seriya-a1250",
+      "brand": "VMC",
+      "name": "SPRINT CL49QT-3A 49 см3 СЕРИЯ A1250",
+      "type": "scooter",
+      "available": true,
+      "rrp": 145000
+    },
+    {
+      "id": "vmc-skuter-vmc-smart-iii-ty50qt-10h-seriya-t1700",
+      "brand": "VMC",
+      "name": "SMART-III ТY50QT-10H СЕРИЯ T1700",
+      "type": "scooter",
+      "available": true,
+      "rrp": 137500
+    },
+    {
+      "id": "vmc-skuter-vmc-retro-by49qt-2a-49-sm3-seriya-n1500-signalizatsiya-vin",
+      "brand": "VMC",
+      "name": "RETRO BY49QT-2A 49 см3 СЕРИЯ N1500",
+      "type": "scooter",
+      "available": true,
+      "rrp": 94000
+    },
+    {
+      "id": "vmc-skuter-vmc-naked-by49qt-5a-49-sm3-seriya-n1500-signalizatsiya-vin",
+      "brand": "VMC",
+      "name": "NAKED BY49QT-5A 49 см3 СЕРИЯ N1500",
+      "type": "scooter",
+      "available": true,
+      "rrp": 93000
+    },
+    {
+      "id": "vmc-skuter-vmc-cyclone-by49qt-5a-49-sm3-seriya-t1700-led-panel-cbs-usb",
+      "brand": "VMC",
+      "name": "CYCLONE BY49QT-5A 49 см3 СЕРИЯ T1700",
+      "type": "scooter",
+      "available": true,
+      "rrp": 159000
+    },
+    {
+      "id": "vmc-skuter-vmc-t-15-ty300t-2e-276cc-seriya-tr3000-epts",
+      "brand": "VMC",
+      "name": "T-15 TY300T-2E 276cc СЕРИЯ TR3000 (ЭПТС)",
+      "type": "scooter",
+      "available": true,
+      "rrp": 360000
+    },
+    {
+      "id": "vmc-skuter-vmc-infinity-cl49qt-3a-49-sm3-seriya-t1700-inzhektor-vozd-okhlazhd-combi-brake-vin",
+      "brand": "VMC",
+      "name": "INFINITY CL49QT-3A 49 см3 СЕРИЯ T1700 (Инжектор, возд охлажд., COMBI BRAKE) VIN",
+      "type": "scooter",
+      "available": true,
+      "rrp": 198900
+    },
+    {
+      "id": "vmc-skuter-vmc-xmax-by150t-5a-149cc-seriya-t2500-epts",
+      "brand": "VMC",
+      "name": "XMAX BY150T-5A 149cc СЕРИЯ T2500 (ЭПТС)",
+      "type": "scooter",
+      "available": true,
+      "rrp": 330000
+    },
+    {
+      "id": "vmc-skuter-vmc-jet-adv-by150t-5a-149sm3-seriya-a1500-epts-vin",
+      "brand": "VMC",
+      "name": "JET ADV BY150T-5A 149см3 СЕРИЯ А1500 (ЭПТС)",
+      "type": "scooter",
+      "available": true,
+      "rrp": 245000
+    },
+    {
+      "id": "vmc-skuter-vmc-jet-ty50qt-77-49sm3-seriya-t1700-karbyurator-vozd-okhlazhdenie-combi-brake-derev-kor",
+      "brand": "VMC",
+      "name": "JET ТY50QT-77 49см3 СЕРИЯ T1700 (Карбюратор, возд охлаждение, COMBI BRAKE)",
+      "type": "scooter",
+      "available": true,
+      "rrp": 183000
+    },
+    {
+      "id": "vmc-skuter-vmc-jet-ty50qt-77h-49-sm3-seriya-t1700-karbyurator-vozd-okhlazhdenie-combi-brake",
+      "brand": "VMC",
+      "name": "JET ТY50QT-77H 49 см3 СЕРИЯ T1700 (Карбюратор, возд охлаждение, COMBI BRAKE)",
+      "type": "scooter",
+      "available": true,
+      "rrp": 183000
+    },
+    {
+      "id": "vmc-skuter-vmc-discovery-ty50qt-77h-49-sm3-seriya-t1700-karbyurator-vozd-okhlazhd-cbs-zashchita-ruk-vin",
+      "brand": "VMC",
+      "name": "DISCOVERY + ТY50QT-77H 49 см3 СЕРИЯ T1700 (Карбюратор, возд охлажд., CBS, защита рук) VIN",
+      "type": "scooter",
+      "available": true,
+      "rrp": 205000
+    },
+    {
+      "id": "vmc-skuter-vmc-corsa-rs-by49qt-2a-49-sm3-seriya-n1500-derevyannaya-korobka",
+      "brand": "VMC",
+      "name": "CORSA RS BY49QT-2A 49 см3 СЕРИЯ N1500",
+      "type": "scooter",
+      "available": true,
+      "rrp": 99000
+    },
+    {
+      "id": "vmc-skuter-vmc-smart-x-by49qt-5a-49-sm3-seriya-t1700-led-panel-cbs-usb-signalizatsiya",
+      "brand": "VMC",
+      "name": "SMART X BY49QT-5A 49 см3 СЕРИЯ T1700",
+      "type": "scooter",
+      "available": true,
+      "rrp": 155000
+    },
+    {
+      "id": "vmc-skuter-vmc-jet-pro-cl49qt-3a-49-sm3-seriya-t1800-inzhektor-vozd-okhlazhd-combi-brake-vin",
+      "brand": "VMC",
+      "name": "JET PRO CL49QT-3A 49 см3 СЕРИЯ T1800 (Инжектор, возд охлажд., COMBI BRAKE) VIN",
+      "type": "scooter",
+      "available": true,
+      "rrp": 215000
+    },
+    {
+      "id": "vmc-skuter-vmc-xmax-by150t-5a-149cc-seriya-t2500-2-epts-rasshirennaya-kompl-abs",
+      "brand": "VMC",
+      "name": "XMAX BY150T-5A 149cc СЕРИЯ T2500-2, (ЭПТС) расширенная компл. ABS",
+      "type": "scooter",
+      "available": true,
+      "rrp": 369000
+    },
+    {
+      "id": "vmc-skuter-tank-by49qt-5a-seriya-z1500",
+      "brand": "VMC",
+      "name": "TANK BY49QT-5A СЕРИЯ Z1500",
+      "type": "scooter",
+      "available": true,
+      "rrp": 112500
+    },
+    {
+      "id": "vmc-moped-vmc-riva-ii-sx-cm48q-48-sm3-seriya-ch1100-vin",
+      "brand": "VMC",
+      "name": "RIVA-II SX CM48Q 48 см3 СЕРИЯ CH1100",
+      "type": "moped",
+      "available": true,
+      "rrp": 77000
+    },
+    {
+      "id": "vmc-moped-vmc-riva-s-48-by49q-a-49-5sm3-seriya-rx1250",
+      "brand": "VMC",
+      "name": "RIVA-S 48 BY49Q-A 49,5см3 СЕРИЯ RX1250",
+      "type": "moped",
+      "available": true,
+      "rrp": 115000
+    },
+    {
+      "id": "vmc-moped-vmc-riva-ii-cm48q-48sm3-seriya-ch1100b-dugi-bez-signalizatsii-derevyannaya-korobka",
+      "brand": "VMC",
+      "name": "RIVA-II CM48Q 48см3 СЕРИЯ CH1100Б (дуги, без сигнализации,)",
+      "type": "moped",
+      "available": true,
+      "rrp": 69000
+    },
+    {
+      "id": "vmc-moped-vmc-riva-ii-cm48q-48sm3-seriya-ch1100-dugi-bez-signalizatsii-vin",
+      "brand": "VMC",
+      "name": "RIVA-II CM48Q 48см3 СЕРИЯ CH1100",
+      "type": "moped",
+      "available": true,
+      "rrp": 69000
+    },
+    {
+      "id": "vmc-moped-vmc-riva-ii-rx-by49q-a-49-5sm3-seriya-rx1250b",
+      "brand": "VMC",
+      "name": "RIVA-II RX BY49Q-A 49.5см3 СЕРИЯ RX1250Б",
+      "type": "moped",
+      "available": true,
+      "rrp": 83000
+    },
+    {
+      "id": "vmc-moped-vmc-riva-off-road-cm48q-48sm3-seriya-ch1250",
+      "brand": "VMC",
+      "name": "Riva Off Road CM48Q 48см3 СЕРИЯ CH1250",
+      "type": "moped",
+      "available": true,
+      "rrp": 83000
+    },
+    {
+      "id": "vmc-moped-vmc-nova-cm48q-48-sm3-seriya-r1100-led-fara-fonar-panel-priborov-vin",
+      "brand": "VMC",
+      "name": "NOVA CM48Q 48 см3 СЕРИЯ R1100",
+      "type": "moped",
+      "available": true,
+      "rrp": 95000
+    },
+    {
+      "id": "vmc-moped-vmc-monster-by49q-a-49-5-sm3-seriya-y1250-dvig-fara-led-linza",
+      "brand": "VMC",
+      "name": "Monster BY49Q-A 49,5 см3 СЕРИЯ Y1250",
+      "type": "moped",
+      "available": true,
+      "rrp": 169900
+    },
+    {
+      "id": "vmc-moped-vmc-nova-rs-cm48q-48-sm3-seriya-r1250-balansir-val-led-fara-fonar-panel-priborov-vin",
+      "brand": "VMC",
+      "name": "NOVA RS CM48Q 48 см3 СЕРИЯ R1250",
+      "type": "moped",
+      "available": true,
+      "rrp": 125000
+    },
+    {
+      "id": "vmc-moped-vmc-riva-safari-cm48q-48sm3-seriya-ch1250-derevyannaya-korobka",
+      "brand": "VMC",
+      "name": "Riva Safari CM48Q 48см3 СЕРИЯ CH1250",
+      "type": "moped",
+      "available": true,
+      "rrp": 89000
+    },
+    {
+      "id": "vmc-moped-vmc-riva-ii-sx-cm48q-48sm3-seriya-ch1100-derevyannaya-korobka",
+      "brand": "VMC",
+      "name": "RIVA-II СX CM48Q 48см3 СЕРИЯ CH1100",
+      "type": "moped",
+      "available": true,
+      "rrp": 74000
+    },
+    {
+      "id": "vmc-moped-vmc-grace-by49q-a-49-5-sm3-seriya-y1250-led-far-sig-pov-pan-prib-per-zad-disk-tor",
+      "brand": "VMC",
+      "name": "GRACE BY49Q-A 49,5 см3 СЕРИЯ Y1250 (LED фар /сиг пов./пан.приб;пер./зад диск.тор.)",
+      "type": "moped",
+      "available": true,
+      "rrp": 177900
+    },
+    {
+      "id": "vmc-moped-vmc-f1-by49q-a-49-5cm3-seriya-r1250",
+      "brand": "VMC",
+      "name": "F1 BY49Q-A 49.5cm3 СЕРИЯ R1250",
+      "type": "moped",
+      "available": true,
+      "rrp": 127500
+    },
+    {
+      "id": "vmc-moped-vmc-aura-rs-by49q-a-49-5-sm3-seriya-r1250-balansir-val-led-fara-fonar-panel-priborov-b",
+      "brand": "VMC",
+      "name": "AURA RS BY49Q-A 49.5 см3 СЕРИЯ R1250 (балансир.вал; LED фара/фонарь/панель приборов) Б",
+      "type": "moped",
+      "available": true,
+      "rrp": 140000
+    },
+    {
+      "id": "vmc-mototsikl-vmc-verso-sross-by200-2a-197sm3-seriya-rx2000-epts",
+      "brand": "VMC",
+      "name": "VERSO СROSS BY200-2A 197см3 СЕРИЯ RX2000 (ЭПТС)",
+      "type": "moto",
+      "available": true,
+      "rrp": 118000
+    },
+    {
+      "id": "vmc-mototsikl-vmc-verso-by200-2a-197sm3-seriya-n2000-epts",
+      "brand": "VMC",
+      "name": "VERSO BY200-2A 197см3 СЕРИЯ N2000 (ЭПТС)",
+      "type": "road",
+      "available": true,
+      "rrp": 101900
+    },
+    {
+      "id": "vmc-mototsikl-vmc-gs300-by250gy-a-seriya-h3000",
+      "brand": "VMC",
+      "name": "GS300 (BY250GY-A) СЕРИЯ H3000",
+      "type": "moto",
+      "available": true,
+      "rrp": 239000
+    },
+    {
+      "id": "vmc-mototsikl-vmc-enduro-by250gy-a-cg250-250sm3-seriya-rx3000-epts",
+      "brand": "VMC",
+      "name": "ENDURO BY250GY-A CG250 250см3 СЕРИЯ RX3000 (ЭПТС)",
+      "type": "moto",
+      "available": true,
+      "rrp": 160000
+    },
+    {
+      "id": "vmc-mototsikl-vmc-monster-plus-by200-2a-197sm3-seriya-y2500-epts",
+      "brand": "VMC",
+      "name": "Monster Plus BY200-2A 197см3 СЕРИЯ Y2500 (ЭПТС)",
+      "type": "road",
+      "available": true,
+      "rrp": 170000
+    },
+    {
+      "id": "vmc-mototsikl-vmc-ruch-300-by250gy-a-seriya-zs3000-derevyannaya-korobka",
+      "brand": "VMC",
+      "name": "Ruch 300 (BY250GY-А) СЕРИЯ ZS3000",
+      "type": "moto",
+      "available": true,
+      "rrp": 219000
+    },
+    {
+      "id": "vmc-mototsikl-vmc-adv-300-by250gy-a-250cm3-seriya-r2800",
+      "brand": "VMC",
+      "name": "ADV 300 BY250GY-A 250cm3 СЕРИЯ R2800",
+      "type": "moto",
+      "available": true,
+      "rrp": 215000
+    },
+    {
+      "id": "vmc-mototsikl-vmc-cruiser-ty400-5e-407sm3-seriya-t4000-epts",
+      "brand": "VMC",
+      "name": "CRUISER TY400-5E 407см3 СЕРИЯ T4000 (ЭПТС)",
+      "type": "road",
+      "available": true,
+      "rrp": 475000
+    },
+    {
+      "id": "vmc-mototsikl-vmc-rally-300-by250gy-a-250cm3-seriya-r2800",
+      "brand": "VMC",
+      "name": "RALLY 300 BY250GY-A 250cm3 СЕРИЯ R2800",
+      "type": "moto",
+      "available": true,
+      "rrp": 215000
+    },
+    {
+      "id": "vmc-mototsikl-vmc-cruiser-500-yy500-5-465-4sm3-seriya-j5000-derevyannaya-korobka",
+      "brand": "VMC",
+      "name": "CRUISER 500 YY500-5 465,4см3 СЕРИЯ J5000",
+      "type": "road",
+      "available": true,
+      "rrp": 570000
+    },
+    {
+      "id": "vmc-mototsikl-vmc-cruiser-650-lj650-v-647ss-efi-abs-akkum-12v14a-seriya-lg6500",
+      "brand": "VMC",
+      "name": "CRUISER 650 (LJ650-V 647сс, EFI, ABS, аккум. 12V14A) СЕРИЯ LG6500",
+      "type": "road",
+      "available": true,
+      "rrp": 655000
+    },
+    {
+      "id": "vmc-pitbayk-kxd-17-14-124sm3-seriya-1250-kompl-1-4mkpp-kik-el-star-far-stop-sign-bez-povor-zerk",
+      "brand": "VMC",
+      "name": "KXD 17/14 124см3 СЕРИЯ 1250 КОМПЛ.1 (4МКПП, кик./эл.стар, фар/стоп сигн., БЕЗ повор/зерк)",
+      "type": "pit",
+      "available": true,
+      "rrp": 85000
+    },
+    {
+      "id": "vmc-pitbayk-vmc-19-16-140sm3-el-starter-maslyan-radiator-prednaznachennyy-dlya-uchastiya-v-sportivnykh-s",
+      "brand": "VMC",
+      "name": "19/16 140см3 (эл.стартер; маслян. радиатор)",
+      "type": "pit",
+      "available": true,
+      "rrp": 119900
+    },
+    {
+      "id": "vmc-pitbayk-vmc-17-14-124sm3-el-starter-prednaznachennyy-dlya-uchastiya-v-sportivnykh-sorevn",
+      "brand": "VMC",
+      "name": "17/14 124см3 (эл.стартер)",
+      "type": "pit",
+      "available": true,
+      "rrp": 87500
+    },
+    {
+      "id": "vmc-pitbayk-vmc-17-14-124sm3-bez-el-startera-prednaznachennyy-dlya-uchastiya-v-sportivnykh-sorevn",
+      "brand": "VMC",
+      "name": "17/14 124см3 (без эл.стартера)",
+      "type": "pit",
+      "available": true,
+      "rrp": 79000
+    },
+    {
+      "id": "vmc-pitbayk-vmc-10-10-49sm3-seriya-k-dvigatel-2t-prednaznachennyy-dlya-uchastiya-v-sportivnykh-sorevn",
+      "brand": "VMC",
+      "name": "10/10 49см3 СЕРИЯ К двигатель 2T",
+      "type": "pit",
+      "available": true,
+      "rrp": 27500
+    },
+    {
+      "id": "vmc-pitbayk-vmc-14-12-mini-110sm3-seriya-k-s-poluavt-stsepl-prednaznachen-dlya-uchastiya-v-sportivnykh-s",
+      "brand": "VMC",
+      "name": "14/12 MINI 110см3 СЕРИЯ К с полуавт.сцепл. предназначен для участия в спортивных соревн.",
+      "type": "pit",
+      "available": true,
+      "rrp": 79500
+    }
+  ]
+}

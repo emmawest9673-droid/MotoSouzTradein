@@ -1,0 +1,2586 @@
+{
+  "brands": [
+    {
+      "brand": "Motoland",
+      "categories": [
+        "atv",
+        "moped",
+        "moto",
+        "pit",
+        "road",
+        "scooter"
+      ]
+    },
+    {
+      "brand": "Apollo",
+      "categories": [
+        "moto"
+      ]
+    },
+    {
+      "brand": "GS Motors",
+      "categories": [
+        "pit"
+      ]
+    },
+    {
+      "brand": "HYOSUNG",
+      "categories": [
+        "road"
+      ]
+    },
+    {
+      "brand": "Kews",
+      "categories": [
+        "moto",
+        "pit"
+      ]
+    },
+    {
+      "brand": "PWR Racing",
+      "categories": [
+        "moto",
+        "pit"
+      ]
+    }
+  ],
+  "discountRate": 0.35,
+  "models": [
+    {
+      "id": "ml-mototsikl-dorozhnyy-motoland-texas-300",
+      "brand": "Motoland",
+      "name": "TEXAS 300",
+      "type": "road",
+      "available": true,
+      "rrp": 201950
+    },
+    {
+      "id": "ml-mototsikl-dorozhnyy-motoland-wolf-300",
+      "brand": "Motoland",
+      "name": "WOLF 300",
+      "type": "road",
+      "available": true,
+      "rrp": 229450
+    },
+    {
+      "id": "ml-mototsikl-300-nk-300-2026g",
+      "brand": "Motoland",
+      "name": "300 NK 300 2026г.",
+      "type": "road",
+      "available": true,
+      "rrp": 184450
+    },
+    {
+      "id": "ml-mototsikl-dorozhnyy-motoland-r1-300",
+      "brand": "Motoland",
+      "name": "R1 300",
+      "type": "road",
+      "available": true,
+      "rrp": 260950
+    },
+    {
+      "id": "ml-mototsikl-motoland-250-enduro-gs-172fmm-5-pr250",
+      "brand": "Motoland",
+      "name": "250 ENDURO GS (172FMM-5/PR250)",
+      "type": "moto",
+      "available": true,
+      "rrp": 190450
+    },
+    {
+      "id": "ml-mototsikl-motoland-300-enduro-cadet",
+      "brand": "Motoland",
+      "name": "300 ENDURO CADET",
+      "type": "moto",
+      "available": true,
+      "rrp": 182450
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-tt-250-172fmm",
+      "brand": "Motoland",
+      "name": "TT 250 (172FMM)",
+      "type": "moto",
+      "available": true,
+      "rrp": 138950
+    },
+    {
+      "id": "ml-mototsikl-motoland-300-enduro-gl300",
+      "brand": "Motoland",
+      "name": "300 ENDURO GL300",
+      "type": "moto",
+      "available": true,
+      "rrp": 180450
+    },
+    {
+      "id": "ml-mototsikl-motoland-250-enduro-xr250-172fmm-5-pr250-belyy",
+      "brand": "Motoland",
+      "name": "250 ENDURO XR250 (172FMM-5/PR250) белый",
+      "type": "moto",
+      "available": true,
+      "rrp": 133950
+    },
+    {
+      "id": "ml-mototsikl-motoland-300-enduro-xr300",
+      "brand": "Motoland",
+      "name": "300 ENDURO XR300",
+      "type": "moto",
+      "available": true,
+      "rrp": 167450
+    },
+    {
+      "id": "ml-mototsikl-dorozhnyy-motoland-bandit-300-korichnevyy",
+      "brand": "Motoland",
+      "name": "BANDIT 300 коричневый",
+      "type": "road",
+      "available": true,
+      "rrp": 167450
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-xr300-lite-krasnyy-175fmm",
+      "brand": "Motoland",
+      "name": "XR300 LITE красный (175FMM)",
+      "type": "moto",
+      "available": true,
+      "rrp": 144950
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-x3-250-lux-172fmm-siniy",
+      "brand": "Motoland",
+      "name": "X3 250 LUX (172FMM) синий",
+      "type": "moto",
+      "available": true,
+      "rrp": 145450
+    },
+    {
+      "id": "ml-pitbayk-motoland-apex10-2022-g",
+      "brand": "Motoland",
+      "name": "APEX10",
+      "type": "pit",
+      "available": true,
+      "rrp": 72950
+    },
+    {
+      "id": "ml-moped-motoland-scout-11-lm48-d-a",
+      "brand": "Motoland",
+      "name": "SCOUT 11 (LM48-D) (A)",
+      "type": "moped",
+      "available": true,
+      "rrp": 82450
+    },
+    {
+      "id": "ml-mototsikl-kross-300-enduro-garet-belyy",
+      "brand": "Motoland",
+      "name": "300 ENDURO GARET 19/17 белый",
+      "type": "moto",
+      "available": true,
+      "rrp": 212450
+    },
+    {
+      "id": "ml-mototsikl-dorozhnyy-motoland-legend-300",
+      "brand": "Motoland",
+      "name": "LEGEND 300",
+      "type": "road",
+      "available": true,
+      "rrp": 192450
+    },
+    {
+      "id": "ml-pitbayk-motoland-apex125-e-zelenyy",
+      "brand": "Motoland",
+      "name": "APEX125 E зеленый",
+      "type": "pit",
+      "available": true,
+      "rrp": 89450
+    },
+    {
+      "id": "ml-mototsikl-motoland-500-enduro-adventure-f500-enduro",
+      "brand": "Motoland",
+      "name": "500 ENDURO ADVENTURE F500",
+      "type": "moto",
+      "available": true,
+      "rrp": 511450
+    },
+    {
+      "id": "ml-mototsikl-dorozhnyy-motoland-flash-200-krasnyy",
+      "brand": "Motoland",
+      "name": "FLASH 200 красный",
+      "type": "road",
+      "available": true,
+      "rrp": 137450
+    },
+    {
+      "id": "ml-pitbayk-kews-k61-125-e-17-14",
+      "brand": "Kews",
+      "name": "K61 125 E 17/14",
+      "type": "pit",
+      "available": true,
+      "rrp": 107450
+    },
+    {
+      "id": "ml-mototsikl-dorozhnyy-motoland-bandit-300-zelenyy",
+      "brand": "Motoland",
+      "name": "BANDIT 300 зеленый",
+      "type": "road",
+      "available": true,
+      "rrp": 167450
+    },
+    {
+      "id": "ml-mototsikl-motoland-250-enduro-st-250-165fmm-neon-2023g",
+      "brand": "Motoland",
+      "name": "250 ENDURO ST 250 (165FMM) NEON",
+      "type": "moto",
+      "available": true,
+      "rrp": 149450
+    },
+    {
+      "id": "ml-kvadrotsikl-motoland-300-max-x-s-psm",
+      "brand": "Motoland",
+      "name": "300 MAX X (с ПСM)",
+      "type": "atv",
+      "available": true,
+      "rrp": 436950
+    },
+    {
+      "id": "ml-mototsikl-300-texas-pro",
+      "brand": "Motoland",
+      "name": "300 TEXAS PRO",
+      "type": "road",
+      "available": true,
+      "rrp": 218450
+    },
+    {
+      "id": "ml-mototsikl-dorozhnyy-motoland-scrambler-250-s-pts",
+      "brand": "Motoland",
+      "name": "SCRAMBLER 250 с ПТС",
+      "type": "road",
+      "available": true,
+      "rrp": 168950
+    },
+    {
+      "id": "ml-mototsikl-motoland-500-enduro-norton",
+      "brand": "Motoland",
+      "name": "500 ENDURO NORTON",
+      "type": "moto",
+      "available": true,
+      "rrp": 531450
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-smx300-s4-175fmm-17-17-motard-pts",
+      "brand": "Motoland",
+      "name": "SMX300 S4 (175FMM) 17/17 (мотард) ПТС",
+      "type": "moto",
+      "available": true,
+      "rrp": 208950
+    },
+    {
+      "id": "ml-mototsikl-motoland-250-enduro-xr250-172fmm-5-pr250-siniy",
+      "brand": "Motoland",
+      "name": "250 ENDURO XR250 (172FMM-5/PR250) синий",
+      "type": "moto",
+      "available": true,
+      "rrp": 133950
+    },
+    {
+      "id": "ml-mototsikl-motoland-300-enduro-gs-175fmm-5-pr250",
+      "brand": "Motoland",
+      "name": "300 ENDURO GS (175FMM-5)",
+      "type": "moto",
+      "available": true,
+      "rrp": 210950
+    },
+    {
+      "id": "ml-mototsikl-kross-kews-k23",
+      "brand": "Kews",
+      "name": "K23",
+      "type": "moto",
+      "available": true,
+      "rrp": 200950
+    },
+    {
+      "id": "ml-mototsikl-dorozhnyy-motoland-striker-200",
+      "brand": "Motoland",
+      "name": "STRIKER 200",
+      "type": "road",
+      "available": true,
+      "rrp": 121450
+    },
+    {
+      "id": "ml-mototsikl-kross-enduro-blazer-military",
+      "brand": "Motoland",
+      "name": "300 ENDURO MILITARY",
+      "type": "moto",
+      "available": true,
+      "rrp": 152950
+    },
+    {
+      "id": "ml-mototsikl-motoland-250-enduro-blazer-xf250-b",
+      "brand": "Motoland",
+      "name": "250 ENDURO BLAZER (XF250-B)",
+      "type": "moto",
+      "available": true,
+      "rrp": 135950
+    },
+    {
+      "id": "ml-mototsikl-kross-xr-lite-military",
+      "brand": "Motoland",
+      "name": "300 XR300 MILITARY",
+      "type": "moto",
+      "available": true,
+      "rrp": 154950
+    },
+    {
+      "id": "ml-mototsikl-dorozhnyy-motoland-v-raptor-250",
+      "brand": "Motoland",
+      "name": "V-RAPTOR 250",
+      "type": "road",
+      "available": true,
+      "rrp": 185450
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-xr300-lite-siniy-175fmm",
+      "brand": "Motoland",
+      "name": "XR300 LITE синий (175FMM)",
+      "type": "moto",
+      "available": true,
+      "rrp": 144950
+    },
+    {
+      "id": "ml-pitbayk-kews-k61-140-e-19-16",
+      "brand": "Kews",
+      "name": "K61 140 E 19/16",
+      "type": "pit",
+      "available": true,
+      "rrp": 123950
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-xr300-lite-175fmm-s-pts-krasnyy",
+      "brand": "Motoland",
+      "name": "XR300 LITE (175FMM) с ПТС красный",
+      "type": "moto",
+      "available": true,
+      "rrp": 147950
+    },
+    {
+      "id": "ml-mototsikl-dorozhnyy-motoland-bandit-300-siniy",
+      "brand": "Motoland",
+      "name": "BANDIT 300 синий",
+      "type": "road",
+      "available": true,
+      "rrp": 167450
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-sport-300-r-krasnyy-175fmm",
+      "brand": "Motoland",
+      "name": "Sport 300 R красный (175FMM)",
+      "type": "moto",
+      "available": true,
+      "rrp": 143450
+    },
+    {
+      "id": "ml-skuter-motoland-tank-150-chernyy",
+      "brand": "Motoland",
+      "name": "TANK 150 черный",
+      "type": "scooter",
+      "available": true,
+      "rrp": 120950
+    },
+    {
+      "id": "ml-moped-motoland-alfa-rx-7-krasnyy",
+      "brand": "Motoland",
+      "name": "Альфа RX 7 красный",
+      "type": "moped",
+      "available": true,
+      "rrp": 73820
+    },
+    {
+      "id": "ml-pitbayk-motoland-tcx125-e-17-14-siniy-new",
+      "brand": "Motoland",
+      "name": "TCX125 E 17/14 синий NEW",
+      "type": "pit",
+      "available": true,
+      "rrp": 86450
+    },
+    {
+      "id": "ml-mototsikl-kross-300-enduro-garet-chernyy",
+      "brand": "Motoland",
+      "name": "300 ENDURO GARET 19/17 черный",
+      "type": "moto",
+      "available": true,
+      "rrp": 212450
+    },
+    {
+      "id": "ml-moped-motoland-alfa-rs-11-lm48-b-chernyy-a",
+      "brand": "Motoland",
+      "name": "Альфа RS 11 (LM48-B) черный (А)",
+      "type": "moped",
+      "available": true,
+      "rrp": 68450
+    },
+    {
+      "id": "ml-moped-motoland-alfa-rx-11-chernyy-a",
+      "brand": "Motoland",
+      "name": "Альфа RX 11 черный (A)",
+      "type": "moped",
+      "available": true,
+      "rrp": 69450
+    },
+    {
+      "id": "ml-moped-motoland-delta-a",
+      "brand": "Motoland",
+      "name": "Дельта (А)",
+      "type": "moped",
+      "available": true,
+      "rrp": 62000
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-rz-200-164fml",
+      "brand": "Motoland",
+      "name": "RZ 200 (164FML)",
+      "type": "moto",
+      "available": true,
+      "rrp": 132450
+    },
+    {
+      "id": "ml-mototsikl-kross-300-enduro-st-neon-siniy",
+      "brand": "Motoland",
+      "name": "300 ENDURO ST NEON синий",
+      "type": "moto",
+      "available": true,
+      "rrp": 169450
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-xr300-lite-175fmm-s-pts-siniy",
+      "brand": "Motoland",
+      "name": "XR300 LITE (175FMM) с ПТС синий",
+      "type": "moto",
+      "available": true,
+      "rrp": 147950
+    },
+    {
+      "id": "ml-pitbayk-motoland-140-sx-140-e-19-16",
+      "brand": "Motoland",
+      "name": "140 SX 140 E 19/16",
+      "type": "pit",
+      "available": true,
+      "rrp": 116450
+    },
+    {
+      "id": "ml-mototsikl-dorozhnyy-motoland-breakout-300",
+      "brand": "Motoland",
+      "name": "BREAKOUT 300",
+      "type": "road",
+      "available": true,
+      "rrp": 229450
+    },
+    {
+      "id": "ml-mototsikl-kross-kews-k10-1",
+      "brand": "Kews",
+      "name": "K10 (с прогрессией)",
+      "type": "moto",
+      "available": true,
+      "rrp": 190450
+    },
+    {
+      "id": "ml-moped-motoland-alfa-11-krasnyy-a",
+      "brand": "Motoland",
+      "name": "Альфа 11 красный (А)",
+      "type": "moped",
+      "available": true,
+      "rrp": 71610
+    },
+    {
+      "id": "ml-pitbayk-motoland-125-sx-125-e-19-16",
+      "brand": "Motoland",
+      "name": "125 SX 125 E 19/16",
+      "type": "pit",
+      "available": true,
+      "rrp": 106450
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-smx300-s4-175fmm",
+      "brand": "Motoland",
+      "name": "SMX300 S4 (175FMM)",
+      "type": "moto",
+      "available": true,
+      "rrp": 164950
+    },
+    {
+      "id": "ml-mototsikl-kross-moto-apollo-m3-300-175fmm-oranzhevyy",
+      "brand": "Apollo",
+      "name": "M3 300 (175FMM) оранжевый",
+      "type": "moto",
+      "available": true,
+      "rrp": 169450
+    },
+    {
+      "id": "ml-moped-motoland-alfa-rt-forester-11-lm48-b-siniy-a",
+      "brand": "Motoland",
+      "name": "Альфа RT Forester 11 (LM48-B) синий 18/18 (A)",
+      "type": "moped",
+      "available": true,
+      "rrp": 78950
+    },
+    {
+      "id": "ml-mototsikl-dorozhnyy-motoland-r1-300-sportinventar-bez-pts",
+      "brand": "Motoland",
+      "name": "R1 300 (СПОРТИНВЕНТАРЬ (Без ПТС)",
+      "type": "road",
+      "available": true,
+      "rrp": 177950
+    },
+    {
+      "id": "ml-mototsikl-kross-kews-k24-pro-1",
+      "brand": "Kews",
+      "name": "K24 Pro YBS300F",
+      "type": "moto",
+      "available": true,
+      "rrp": 315450
+    },
+    {
+      "id": "ml-mototsikl-kross-kews-k10-bez-progressii",
+      "brand": "Kews",
+      "name": "K10 (без прогрессии)",
+      "type": "moto",
+      "available": true,
+      "rrp": 173450
+    },
+    {
+      "id": "ml-kvadrotsikl-motoland-350-t-fortuner-s-epts",
+      "brand": "Motoland",
+      "name": "Квадрицикл Motoland 350 T-FORTUNER (с ПТС)",
+      "type": "atv",
+      "available": true,
+      "rrp": 473950
+    },
+    {
+      "id": "ml-mototsikl-kross-kews-k16",
+      "brand": "Kews",
+      "name": "K16 (175 FMN) CB300",
+      "type": "moto",
+      "available": true,
+      "rrp": 188950
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-smx300-s4-pro-nb300f",
+      "brand": "Motoland",
+      "name": "300 SMX300 S4 PRO (NB300 4V)",
+      "type": "moto",
+      "available": true,
+      "rrp": 207450
+    },
+    {
+      "id": "ml-pitbayk-motoland-monkey-150",
+      "brand": "Motoland",
+      "name": "Monkey 150",
+      "type": "pit",
+      "available": true,
+      "rrp": 153450
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-xt-250-hs-172fmm-zelenyy",
+      "brand": "Motoland",
+      "name": "XT 250 HS (172FMM) зеленый",
+      "type": "moto",
+      "available": true,
+      "rrp": 120950
+    },
+    {
+      "id": "ml-pitbayk-motoland-tcx125-e-14-12-fara-zelenyy",
+      "brand": "Motoland",
+      "name": "TCX125 E 14/12 +фара зеленый",
+      "type": "pit",
+      "available": true,
+      "rrp": 81950
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-xt300-hs-175fmm-bb-300cc-zelenyy",
+      "brand": "Motoland",
+      "name": "XT300 HS (175FMM) (BB-300cc) зеленый",
+      "type": "moto",
+      "available": true,
+      "rrp": 145450
+    },
+    {
+      "id": "ml-pitbayk-motoland-125-gf125-e-19-16-siniy",
+      "brand": "Motoland",
+      "name": "125 GF125 E 19/16 синий",
+      "type": "pit",
+      "available": true,
+      "rrp": 90450
+    },
+    {
+      "id": "ml-pitbayk-motoland-apex125-e",
+      "brand": "Motoland",
+      "name": "APEX125 E",
+      "type": "pit",
+      "available": true,
+      "rrp": 89450
+    },
+    {
+      "id": "ml-mototsikl-kross-kews-k23-pro",
+      "brand": "Kews",
+      "name": "K23 Pro",
+      "type": "moto",
+      "available": true,
+      "rrp": 234450
+    },
+    {
+      "id": "ml-pitbayk-motoland-125-gf125-e-19-16-oranzhevyy",
+      "brand": "Motoland",
+      "name": "125 GF125 E 19/16 оранжевый",
+      "type": "pit",
+      "available": true,
+      "rrp": 90450
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-mtx300-175fmm",
+      "brand": "Motoland",
+      "name": "MTX300 (175FMM)",
+      "type": "moto",
+      "available": true,
+      "rrp": 140450
+    },
+    {
+      "id": "ml-mototsikl-kross-300-pwr-kr300-pr5-175fmm",
+      "brand": "PWR Racing",
+      "name": "KR300 (PR5 175FMM 4v)",
+      "type": "moto",
+      "available": true,
+      "rrp": 173950
+    },
+    {
+      "id": "ml-mototsikl-kross-kews-k23-mt-250-300",
+      "brand": "Kews",
+      "name": "K23 MT (250) 2-T",
+      "type": "moto",
+      "available": true,
+      "rrp": 322450
+    },
+    {
+      "id": "ml-moped-motoland-alfa-rt-forester-11-lm48-b-krasnyy-a",
+      "brand": "Motoland",
+      "name": "Альфа RT Forester 11 (LM48-B) красный 18/18",
+      "type": "moped",
+      "available": true,
+      "rrp": 78950
+    },
+    {
+      "id": "ml-mototsikl-kross-300-enduro-st-neon-zelenyy",
+      "brand": "Motoland",
+      "name": "300 ENDURO ST NEON зеленый",
+      "type": "moto",
+      "available": true,
+      "rrp": 169450
+    },
+    {
+      "id": "ml-moped-motoland-alfa-rs-forester-11-lm48-b-krasnyy-a",
+      "brand": "Motoland",
+      "name": "Альфа RS Forester 11 (LM48-B) красный (A)",
+      "type": "moped",
+      "available": true,
+      "rrp": 72450
+    },
+    {
+      "id": "ml-pitbayk-motoland-tcx125-e-17-14-zelenyy-new",
+      "brand": "Motoland",
+      "name": "TCX125 E 17/14 зеленый NEW",
+      "type": "pit",
+      "available": true,
+      "rrp": 89450
+    },
+    {
+      "id": "ml-moped-motoland-alfa-rt-11-lm48-b-chernyy-a",
+      "brand": "Motoland",
+      "name": "Альфа RT 11 (LM48-B) черный 18/18 (A)",
+      "type": "moped",
+      "available": true,
+      "rrp": 74950
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-xt300-hs-pr5-4v",
+      "brand": "Motoland",
+      "name": "XT300 HS (PR5 4V)",
+      "type": "moto",
+      "available": true,
+      "rrp": 173950
+    },
+    {
+      "id": "ml-pitbayk-motoland-tcx125-e-14-12-fara-siniy",
+      "brand": "Motoland",
+      "name": "TCX125 E 14/12 + фара синий",
+      "type": "pit",
+      "available": true,
+      "rrp": 81950
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-xt300-hs-175fmm-pr5-pts-siniy",
+      "brand": "Motoland",
+      "name": "XT300 HS 175FMM (PR5) ПТС синий",
+      "type": "moto",
+      "available": true,
+      "rrp": 169950
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-crf300-175fmm-oranzhevyy",
+      "brand": "Motoland",
+      "name": "CRF300 (175FMM) оранжевый",
+      "type": "moto",
+      "available": true,
+      "rrp": 150950
+    },
+    {
+      "id": "ml-moped-motoland-alfa-rx-11-krasnyy-a",
+      "brand": "Motoland",
+      "name": "Альфа RX 11 красный (А)",
+      "type": "moped",
+      "available": true,
+      "rrp": 69450
+    },
+    {
+      "id": "ml-mototsikl-kross-kews-k24-1",
+      "brand": "Kews",
+      "name": "K24 NB300F",
+      "type": "moto",
+      "available": true,
+      "rrp": 281450
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-smx300-s3-175fmm-2025",
+      "brand": "Motoland",
+      "name": "300 SMX300 S3 (175FMM) 2026",
+      "type": "moto",
+      "available": true,
+      "rrp": 151450
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-xt300-hs-175fmm-bb-300cc-siniy",
+      "brand": "Motoland",
+      "name": "XT300 HS (175FMM) (BB-300cc) синий",
+      "type": "moto",
+      "available": true,
+      "rrp": 145450
+    },
+    {
+      "id": "ml-moped-motoland-alfa-rs-11-lm48-b-siniy-a",
+      "brand": "Motoland",
+      "name": "Альфа RS 11 (LM48-B) синий (А)",
+      "type": "moped",
+      "available": true,
+      "rrp": 68450
+    },
+    {
+      "id": "ml-pitbayk-motoland-125-sx-125-e-17-14-siniy",
+      "brand": "Motoland",
+      "name": "125 SX 125 E 17/14 синий",
+      "type": "pit",
+      "available": true,
+      "rrp": 90450
+    },
+    {
+      "id": "ml-moped-motoland-alfa-rt-11-lm48-b-siniy-a",
+      "brand": "Motoland",
+      "name": "Альфа RT 11 (LM48-B) синий 18/18 (A)",
+      "type": "moped",
+      "available": true,
+      "rrp": 74950
+    },
+    {
+      "id": "ml-moped-motoland-alfa-rs-forester-11-lm48-b-chernyy-a",
+      "brand": "Motoland",
+      "name": "Альфа RS Forester 11 (LM48-B) черный (A)",
+      "type": "moped",
+      "available": true,
+      "rrp": 72450
+    },
+    {
+      "id": "ml-moped-motoland-alfa-rx-7-2020-g",
+      "brand": "Motoland",
+      "name": "Альфа RX 7",
+      "type": "moped",
+      "available": true,
+      "rrp": 65450
+    },
+    {
+      "id": "ml-mototsikl-motoland-250-enduro-blazer-xf250-a-krasnyy",
+      "brand": "Motoland",
+      "name": "250 ENDURO BLAZER (XF250-A) красный",
+      "type": "moto",
+      "available": true,
+      "rrp": 135950
+    },
+    {
+      "id": "ml-pitbayk-motoland-xt50",
+      "brand": "Motoland",
+      "name": "XT50",
+      "type": "pit",
+      "available": true,
+      "rrp": 32450
+    },
+    {
+      "id": "ml-moped-motoland-alfa-rt-forester-11-lm48-b-chernyy-a",
+      "brand": "Motoland",
+      "name": "Альфа RT Forester 11 (LM48-B) черный 18/18 (A)",
+      "type": "moped",
+      "available": true,
+      "rrp": 78950
+    },
+    {
+      "id": "ml-moped-motoland-alfa-rs-forester-11-lm48-b-siniy-18-18-a",
+      "brand": "Motoland",
+      "name": "Альфа RS Forester 11 (LM48-B) синий 18/18 (A)",
+      "type": "moped",
+      "available": true,
+      "rrp": 78950
+    },
+    {
+      "id": "ml-moped-motoland-alfa-rs-forester-11-lm48-b-krasnyy-18-18-a",
+      "brand": "Motoland",
+      "name": "Альфа RS Forester 11 (LM48-B) красный 18/18 (A)",
+      "type": "moped",
+      "available": true,
+      "rrp": 78950
+    },
+    {
+      "id": "ml-mototsikl-kross-pwr-fz300-pr5-4v-krasnyy",
+      "brand": "PWR Racing",
+      "name": "FZ300 (PR5 4V) красный",
+      "type": "moto",
+      "available": true,
+      "rrp": 185450
+    },
+    {
+      "id": "ml-skuter-motoland-x-way-300-chernyy",
+      "brand": "Motoland",
+      "name": "X-WAY 300 черный",
+      "type": "scooter",
+      "available": true,
+      "rrp": 332450
+    },
+    {
+      "id": "ml-skuter-motoland-x-max-150",
+      "brand": "Motoland",
+      "name": "X-MAX 150",
+      "type": "scooter",
+      "available": true,
+      "rrp": 168450
+    },
+    {
+      "id": "ml-skuter-motoland-x-way-300-siniy",
+      "brand": "Motoland",
+      "name": "X-WAY 300 синий",
+      "type": "scooter",
+      "available": true,
+      "rrp": 332450
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-crf300-175fmm-siniy",
+      "brand": "Motoland",
+      "name": "CRF300 (175FMM) синий",
+      "type": "moto",
+      "available": true,
+      "rrp": 150950
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-smx300-s4-175fmm-21-18-pts",
+      "brand": "Motoland",
+      "name": "SMX300 S4 (175FMM) 21/18 ПТС",
+      "type": "moto",
+      "available": true,
+      "rrp": 199450
+    },
+    {
+      "id": "ml-mototsikl-motoland-250-enduro-blazer-xf250-a-siniy",
+      "brand": "Motoland",
+      "name": "250 ENDURO BLAZER (XF250-A) синий",
+      "type": "moto",
+      "available": true,
+      "rrp": 135950
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-x3-250-lux-172fmm-zelenyy",
+      "brand": "Motoland",
+      "name": "X3 250 LUX (172FMM) зеленый",
+      "type": "moto",
+      "available": true,
+      "rrp": 145450
+    },
+    {
+      "id": "ml-mototsikl-kross-moto-apollo-m3-300-4v-175fmm-pr5-oranzhevyy",
+      "brand": "Apollo",
+      "name": "M3 300 4V (175FMM PR5)",
+      "type": "moto",
+      "available": true,
+      "rrp": 179450
+    },
+    {
+      "id": "ml-pitbayk-pwr-racing-frz-125-17-14",
+      "brand": "PWR Racing",
+      "name": "FRZ 125 17/14",
+      "type": "pit",
+      "available": true,
+      "rrp": 112450
+    },
+    {
+      "id": "ml-pitbayk-pwr-racing-frz-125-19-16",
+      "brand": "PWR Racing",
+      "name": "FRZ 125 19/16",
+      "type": "pit",
+      "available": true,
+      "rrp": 125450
+    },
+    {
+      "id": "ml-pitbayk-motoland-110-sx-110-e-12-10-oranzhevyy",
+      "brand": "Motoland",
+      "name": "110 SX 110 E 12/10 оранжевый",
+      "type": "pit",
+      "available": true,
+      "rrp": 71950
+    },
+    {
+      "id": "ml-mototsikl-dorozhnyy-motoland-forester-200-siniy",
+      "brand": "Motoland",
+      "name": "FORESTER 200 синий",
+      "type": "road",
+      "available": true,
+      "rrp": 124450
+    },
+    {
+      "id": "ml-moped-motoland-alfa-rt-11-lm48-b-krasnyy-a",
+      "brand": "Motoland",
+      "name": "Альфа RT 11 (LM48-B) красный 18/18 (A)",
+      "type": "moped",
+      "available": true,
+      "rrp": 74950
+    },
+    {
+      "id": "ml-mototsikl-dorozhnyy-motoland-voyage-200",
+      "brand": "Motoland",
+      "name": "VOYAGE 200",
+      "type": "road",
+      "available": true,
+      "rrp": 107450
+    },
+    {
+      "id": "ml-moped-motoland-alfa-vg-11-lm48-d-goluboy-a",
+      "brand": "Motoland",
+      "name": "Альфа VG 11 (LM48-D) голубой (A)",
+      "type": "moped",
+      "available": true,
+      "rrp": 92950
+    },
+    {
+      "id": "ml-mototsikl-kross-pwr-fs450-nc-194mq-krasnyy",
+      "brand": "PWR Racing",
+      "name": "FS450 NC (194MQ) красный",
+      "type": "moto",
+      "available": true,
+      "rrp": 378450
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-xt300-st-174mm-3-zheltyy",
+      "brand": "Motoland",
+      "name": "XT300 ST (174MM-3) желтый",
+      "type": "moto",
+      "available": true,
+      "rrp": 214450
+    },
+    {
+      "id": "ml-pitbayk-motoland-110-sx-110-e-12-10-zelenyy",
+      "brand": "Motoland",
+      "name": "110 SX 110 E 12/10 зеленый",
+      "type": "pit",
+      "available": true,
+      "rrp": 71950
+    },
+    {
+      "id": "ml-moped-motoland-alfa-vg-11-lm48-d-oranzhevyy-a",
+      "brand": "Motoland",
+      "name": "Альфа VG 11 (LM48-D) оранжевый (A)",
+      "type": "moped",
+      "available": true,
+      "rrp": 92950
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-smx300-s4-pro-175fmm",
+      "brand": "Motoland",
+      "name": "SMX300 S4 PRO (175FMM)",
+      "type": "moto",
+      "available": true,
+      "rrp": 205950
+    },
+    {
+      "id": "ml-mototsikl-motoland-250-enduro-crf-st-170fmn",
+      "brand": "Motoland",
+      "name": "250 ENDURO CRF ST (170FMN)",
+      "type": "moto",
+      "available": true,
+      "rrp": 135950
+    },
+    {
+      "id": "ml-pitbayk-motoland-125-sx-125-e-14-12-oranzhevyy",
+      "brand": "Motoland",
+      "name": "125 SX 125 E 14/12 оранжевый",
+      "type": "pit",
+      "available": true,
+      "rrp": 74450
+    },
+    {
+      "id": "ml-mototsikl-kross-moto-apollo-f4-300-yb300h",
+      "brand": "Apollo",
+      "name": "F4 300 (YB300H)",
+      "type": "moto",
+      "available": true,
+      "rrp": 209950
+    },
+    {
+      "id": "ml-mototsikl-dorozhnyy-motoland-mt-250-172fmm-5-pr250-xl250-f",
+      "brand": "Motoland",
+      "name": "MT 250 (172FMM-5/PR250)",
+      "type": "road",
+      "available": true,
+      "rrp": 160450
+    },
+    {
+      "id": "ml-pitbayk-motoland-nx125",
+      "brand": "Motoland",
+      "name": "NX125",
+      "type": "pit",
+      "available": true,
+      "rrp": 93950
+    },
+    {
+      "id": "ml-pitbayk-motoland-125-sx-125-e-17-14-oranzhevyy",
+      "brand": "Motoland",
+      "name": "125 SX 125 E 17/14 оранжевый",
+      "type": "pit",
+      "available": true,
+      "rrp": 90450
+    },
+    {
+      "id": "ml-moped-motoland-alfa-vg-11-lm48-d-siniy-a",
+      "brand": "Motoland",
+      "name": "Альфа VG 11 (LM48-D) синий (A)",
+      "type": "moped",
+      "available": true,
+      "rrp": 92950
+    },
+    {
+      "id": "ml-pitbayk-pwr-racing-frz-140",
+      "brand": "PWR Racing",
+      "name": "FRZ 140",
+      "type": "pit",
+      "available": true,
+      "rrp": 135950
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-smx300-s3-pro-yb300h-2025",
+      "brand": "Motoland",
+      "name": "300 SMX300 S3 PRO (YB300H) 2026",
+      "type": "moto",
+      "available": true,
+      "rrp": 164950
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-xt300-hs-175fmm-4v-krasnyy",
+      "brand": "Motoland",
+      "name": "XT300 HS (175FMM 4V) красный",
+      "type": "moto",
+      "available": true,
+      "rrp": 166950
+    },
+    {
+      "id": "ml-mototsikl-kross-250-enduro-lt-xf250-b-neon-zelenyy",
+      "brand": "Motoland",
+      "name": "250 ENDURO LT (XF250-B) NEON зеленый",
+      "type": "moto",
+      "available": true,
+      "rrp": 143450
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-rmz-250-172fmm",
+      "brand": "Motoland",
+      "name": "RMZ 250 (172FMM)",
+      "type": "moto",
+      "available": true,
+      "rrp": 162950
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-xt300-st-pro-yb300-2025",
+      "brand": "Motoland",
+      "name": "300 XT300 ST PRO (YB300) 2026",
+      "type": "moto",
+      "available": true,
+      "rrp": 264450
+    },
+    {
+      "id": "ml-mototsikl-200-sprint-siniy",
+      "brand": "Motoland",
+      "name": "200 SPRINT синий",
+      "type": "road",
+      "available": true,
+      "rrp": 128950
+    },
+    {
+      "id": "ml-pitbayk-motoland-125-sx-125-e-14-12-zelenyy",
+      "brand": "Motoland",
+      "name": "125 SX 125 E 14/12 зеленый",
+      "type": "pit",
+      "available": true,
+      "rrp": 74450
+    },
+    {
+      "id": "ml-mototsikl-kross-pwr-fs300-pr5-4v-siniy",
+      "brand": "PWR Racing",
+      "name": "FS300 (PR5 4V) синий",
+      "type": "moto",
+      "available": true,
+      "rrp": 225450
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-fx-300-nc-zs-182mn-siniy",
+      "brand": "Motoland",
+      "name": "FX 300 NC (ZS 182MN) синий",
+      "type": "moto",
+      "available": true,
+      "rrp": 298450
+    },
+    {
+      "id": "ml-mototsikl-200-sprint-zelenyy",
+      "brand": "Motoland",
+      "name": "200 SPRINT зеленый",
+      "type": "road",
+      "available": true,
+      "rrp": 128950
+    },
+    {
+      "id": "ml-skuter-motoland-nvh-150",
+      "brand": "Motoland",
+      "name": "NVH 150",
+      "type": "scooter",
+      "available": true,
+      "rrp": 149450
+    },
+    {
+      "id": "ml-pitbayk-motoland-jks50-e",
+      "brand": "Motoland",
+      "name": "JKS50 E",
+      "type": "pit",
+      "available": true,
+      "rrp": 37450
+    },
+    {
+      "id": "ml-mototsikl-kross-pwr-fs250-2-stroke-siniy",
+      "brand": "PWR Racing",
+      "name": "FS250 (2-STROKE) синий",
+      "type": "moto",
+      "available": true,
+      "rrp": 304950
+    },
+    {
+      "id": "ml-skuter-motoland-vulkan-150-siniy",
+      "brand": "Motoland",
+      "name": "VULKAN 150 синий",
+      "type": "scooter",
+      "available": true,
+      "rrp": 155950
+    },
+    {
+      "id": "ml-pitbayk-pwr-racing-frz-50",
+      "brand": "PWR Racing",
+      "name": "FRZ 50",
+      "type": "pit",
+      "available": true,
+      "rrp": 76950
+    },
+    {
+      "id": "ml-moped-motoland-alfa-vg-11-lm48-d-chernyy-a",
+      "brand": "Motoland",
+      "name": "Альфа VG 11 (LM48-D) черный (A)",
+      "type": "moped",
+      "available": true,
+      "rrp": 92950
+    },
+    {
+      "id": "ml-mototsikl-kross-250-enduro-lt-xf250-b-neon-siniy",
+      "brand": "Motoland",
+      "name": "250 ENDURO LT (XF250-B) NEON синий",
+      "type": "moto",
+      "available": true,
+      "rrp": 143450
+    },
+    {
+      "id": "ml-mototsikl-kross-pwr-fs250-172fmm-4v-siniy",
+      "brand": "PWR Racing",
+      "name": "FS250 (172FMM) (4V) синий",
+      "type": "moto",
+      "available": true,
+      "rrp": 196950
+    },
+    {
+      "id": "ml-mototsikl-kross-moto-apollo-m3-300-175fmm-2025",
+      "brand": "Apollo",
+      "name": "M3 300 (175FMM) красный 2026",
+      "type": "moto",
+      "available": true,
+      "rrp": 178450
+    },
+    {
+      "id": "ml-pitbayk-pwr-racing-frz-60",
+      "brand": "PWR Racing",
+      "name": "FRZ 60",
+      "type": "pit",
+      "available": true,
+      "rrp": 76950
+    },
+    {
+      "id": "ml-mototsikl-kross-pwr-mc250-172fmm-3a",
+      "brand": "PWR Racing",
+      "name": "MC250 (172FMM-3A)",
+      "type": "moto",
+      "available": true,
+      "rrp": 195450
+    },
+    {
+      "id": "ml-mototsikl-kross-pwr-fs300-nc-zs-182-mn-siniy",
+      "brand": "PWR Racing",
+      "name": "FS300 NC (ZS 182 MN) синий",
+      "type": "moto",
+      "available": true,
+      "rrp": 310950
+    },
+    {
+      "id": "ml-pitbayk-motoland-150-gf150-e-19-16-siniy",
+      "brand": "Motoland",
+      "name": "150 GF150 E 19/16 синий",
+      "type": "pit",
+      "available": true,
+      "rrp": 113450
+    },
+    {
+      "id": "ml-mototsikl-kross-pwr-fz300-175fmm-2025",
+      "brand": "PWR Racing",
+      "name": "FZ300 (175FMM) 2026",
+      "type": "moto",
+      "available": true,
+      "rrp": 177950
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-xt300-hs-175fmm-4v-siniy",
+      "brand": "Motoland",
+      "name": "XT300 HS (175FMM 4V) синий",
+      "type": "moto",
+      "available": true,
+      "rrp": 166950
+    },
+    {
+      "id": "ml-mototsikl-kross-pwr-fm300-nc-zs-182mn-zelenyy",
+      "brand": "PWR Racing",
+      "name": "FM300 NC (ZS 182MN) зеленый",
+      "type": "moto",
+      "available": true,
+      "rrp": 301450
+    },
+    {
+      "id": "ml-skuter-motoland-t-max-150-wy150-5e",
+      "brand": "Motoland",
+      "name": "T-MAX 150",
+      "type": "scooter",
+      "available": true,
+      "rrp": 184450
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-smx300-s5-pro-nb300f-2025",
+      "brand": "Motoland",
+      "name": "300 SMX300 S5 PRO (NB300F) 2026",
+      "type": "moto",
+      "available": true,
+      "rrp": 245950
+    },
+    {
+      "id": "ml-mototsikl-kross-pwr-fm450-nc-194mq",
+      "brand": "PWR Racing",
+      "name": "FM450 NC (194MQ)",
+      "type": "moto",
+      "available": true,
+      "rrp": 363950
+    },
+    {
+      "id": "ml-mototsikl-kross-pwr-fr250-pro-172fmm",
+      "brand": "PWR Racing",
+      "name": "FR250 PRO (172FMM)",
+      "type": "moto",
+      "available": true,
+      "rrp": 162950
+    },
+    {
+      "id": "ml-mototsikl-kross-pwr-fz300-pr5-4v-siniy",
+      "brand": "PWR Racing",
+      "name": "FZ300 (PR5 4V) синий",
+      "type": "moto",
+      "available": true,
+      "rrp": 185450
+    },
+    {
+      "id": "ml-pitbayk-pwr-racing-frz-125-e-19-16",
+      "brand": "PWR Racing",
+      "name": "FRZ 125 E 19/16",
+      "type": "pit",
+      "available": true,
+      "rrp": 134450
+    },
+    {
+      "id": "ml-mototsikl-kross-pwr-fs300-nc-zs-182-mn-krasnyy",
+      "brand": "PWR Racing",
+      "name": "FS300 NC (ZS 182 MN) красный",
+      "type": "moto",
+      "available": true,
+      "rrp": 310950
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-tt-250-172fmm-s-pts",
+      "brand": "Motoland",
+      "name": "TT 250 (172FMM) с ПТС",
+      "type": "moto",
+      "available": true,
+      "rrp": 143950
+    },
+    {
+      "id": "ml-mototsikl-kross-pwr-fm300-nc-zs-182mn-oranzhevyy",
+      "brand": "PWR Racing",
+      "name": "FM300 NC (ZS 182MN) оранжевый",
+      "type": "moto",
+      "available": true,
+      "rrp": 301450
+    },
+    {
+      "id": "ml-pitbayk-motoland-125-sx-125-e-17-14",
+      "brand": "Motoland",
+      "name": "125 SX 125 E 17/14",
+      "type": "pit",
+      "available": true,
+      "rrp": 90450
+    },
+    {
+      "id": "ml-mototsikl-kross-pwr-fm300-174mn-3-oranzhevyy",
+      "brand": "PWR Racing",
+      "name": "FM300 (174MN-3) оранжевый",
+      "type": "moto",
+      "available": true,
+      "rrp": 261950
+    },
+    {
+      "id": "ml-mototsikl-kross-pwr-fs250-2-stroke-krasnyy",
+      "brand": "PWR Racing",
+      "name": "FS250 (2-STROKE) красный",
+      "type": "moto",
+      "available": true,
+      "rrp": 304950
+    },
+    {
+      "id": "ml-mototsikl-kross-pwr-fm300-174mn-3-zelenyy",
+      "brand": "PWR Racing",
+      "name": "FM300 (174MN-3) зеленый",
+      "type": "moto",
+      "available": true,
+      "rrp": 261950
+    },
+    {
+      "id": "ml-mototsikl-kross-pwr-fs250-172fmm-4v-krasnyy",
+      "brand": "PWR Racing",
+      "name": "FS250 (172FMM) (4V) красный",
+      "type": "moto",
+      "available": true,
+      "rrp": 196950
+    },
+    {
+      "id": "ml-mototsikl-kross-pwr-fs300-pr5-4v-krasnyy",
+      "brand": "PWR Racing",
+      "name": "FS300 (PR5 4V) красный",
+      "type": "moto",
+      "available": true,
+      "rrp": 225450
+    },
+    {
+      "id": "ml-mototsikl-kross-pwr-fm250-172fmm-3a-zelenyy",
+      "brand": "PWR Racing",
+      "name": "FM250 (172FMM-3A) зеленый",
+      "type": "moto",
+      "available": true,
+      "rrp": 228950
+    },
+    {
+      "id": "ml-pitbayk-pwr-racing-frz-125-e-14-12",
+      "brand": "PWR Racing",
+      "name": "FRZ 125 E 14/12",
+      "type": "pit",
+      "available": true,
+      "rrp": 125450
+    },
+    {
+      "id": "ml-mototsikl-kross-pwr-fm250-172fmm-3a-oranzhevyy",
+      "brand": "PWR Racing",
+      "name": "FM250 (172FMM-3A) оранжевый",
+      "type": "moto",
+      "available": true,
+      "rrp": 228950
+    },
+    {
+      "id": "ml-pitbayk-pwr-racing-frz-125-e-17-14",
+      "brand": "PWR Racing",
+      "name": "FRZ 125 E 17/14",
+      "type": "pit",
+      "available": true,
+      "rrp": 133450
+    },
+    {
+      "id": "ml-mototsikl-kross-moto-apollo-m6-450-efi-nc194mq",
+      "brand": "Apollo",
+      "name": "M6 450 EFI (NC194MQ)",
+      "type": "moto",
+      "available": true,
+      "rrp": 405950
+    },
+    {
+      "id": "ml-moped-motoland-alfa-vintage-11-lm48-e-a",
+      "brand": "Motoland",
+      "name": "Альфа VINTAGE 11 (LM48-E) (A)",
+      "type": "moped",
+      "available": true,
+      "rrp": 77450
+    },
+    {
+      "id": "ml-pitbayk-motoland-gf125-e-17-14",
+      "brand": "Motoland",
+      "name": "GF125 E 17/14",
+      "type": "pit",
+      "available": true,
+      "rrp": 87950
+    },
+    {
+      "id": "ml-mototsikl-dorozhnyy-hyosung-gv300s-b",
+      "brand": "HYOSUNG",
+      "name": "GV300S-B",
+      "type": "road",
+      "available": true,
+      "rrp": 477950
+    },
+    {
+      "id": "ml-skuter-tank-150-zelenyy",
+      "brand": "Motoland",
+      "name": "TANK 150 зеленый",
+      "type": "scooter",
+      "available": true,
+      "rrp": 120950
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-fx-300-nc-zs-182mn-zelenyy",
+      "brand": "Motoland",
+      "name": "FX 300 NC (ZS 182MN) зеленый",
+      "type": "moto",
+      "available": true,
+      "rrp": 298450
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-smx300-s4-pro-175fmm-4v",
+      "brand": "Motoland",
+      "name": "SMX300 S4 PRO (175FMM 4V)",
+      "type": "moto",
+      "available": true,
+      "rrp": 194950
+    },
+    {
+      "id": "ml-mototsikl-kross-moto-apollo-f3-300-175fmm",
+      "brand": "Apollo",
+      "name": "F3 300 (175FMM)",
+      "type": "moto",
+      "available": true,
+      "rrp": 144950
+    },
+    {
+      "id": "ml-mototsikl-kross-pwr-th5-300-4v-174mn",
+      "brand": "PWR Racing",
+      "name": "TH5 300 4V (174MN)",
+      "type": "moto",
+      "available": true,
+      "rrp": 247450
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-smx300-s5-175fmm-2025",
+      "brand": "Motoland",
+      "name": "300 SMX300 S5 (175FMM) 2026",
+      "type": "moto",
+      "available": true,
+      "rrp": 232450
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-xt300-st-175fmm-2025",
+      "brand": "Motoland",
+      "name": "300 XT300 ST (175FMM) 2026",
+      "type": "moto",
+      "available": true,
+      "rrp": 223450
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-xt300-hs-175fmm-2025",
+      "brand": "Motoland",
+      "name": "300 XT300 HS (175FMM) 2026",
+      "type": "moto",
+      "available": true,
+      "rrp": 164450
+    },
+    {
+      "id": "ml-moped-motoland-alfa-rs-11-lm48-b-krasnyy-a",
+      "brand": "Motoland",
+      "name": "Альфа RS 11 (LM48-B) красный (А)",
+      "type": "moped",
+      "available": true,
+      "rrp": 68450
+    },
+    {
+      "id": "ml-mototsikl-kross-300-enduro-cadet-zelenyy",
+      "brand": "Motoland",
+      "name": "300 ENDURO CADET зеленый",
+      "type": "moto",
+      "available": true,
+      "rrp": 182450
+    },
+    {
+      "id": "ml-skuter-labei-wy150-5a",
+      "brand": "Motoland",
+      "name": "LABEI (WY150-5A)",
+      "type": "scooter",
+      "available": true,
+      "rrp": 130950
+    },
+    {
+      "id": "ml-pitbayk-motoland-150-gf150-e-19-16-oranzhevyy",
+      "brand": "Motoland",
+      "name": "150 GF150 E 19/16 оранжевый",
+      "type": "pit",
+      "available": true,
+      "rrp": 113450
+    },
+    {
+      "id": "ml-mototsikl-dorozhnyy-hyosung-gv300s-c",
+      "brand": "HYOSUNG",
+      "name": "GV300S-C",
+      "type": "road",
+      "available": true,
+      "rrp": 493950
+    },
+    {
+      "id": "ml-mototsikl-kross-moto-apollo-f5-300-nb-300",
+      "brand": "Apollo",
+      "name": "F5 300 (NB 300)",
+      "type": "moto",
+      "available": true,
+      "rrp": 258950
+    },
+    {
+      "id": "ml-mototsikl-dorozhnyy-motoland-mt-250-172fmm-5-pr250-belyy",
+      "brand": "Motoland",
+      "name": "MT 250 (172FMM-5/PR250) белый",
+      "type": "road",
+      "available": true,
+      "rrp": 160450
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-st-300-pr5-4v",
+      "brand": "Motoland",
+      "name": "ST 300 (PR5 4V)",
+      "type": "moto",
+      "available": true,
+      "rrp": 198950
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-xt-250-st-21-18-172fmm-siniy",
+      "brand": "Motoland",
+      "name": "XT 250 ST 21/18 (172FMM) синий",
+      "type": "moto",
+      "available": true,
+      "rrp": 165450
+    },
+    {
+      "id": "ml-mototsikl-kross-pwr-th5-300-175fmm",
+      "brand": "PWR Racing",
+      "name": "TH5 300 (175FMM)",
+      "type": "moto",
+      "available": true,
+      "rrp": 205450
+    },
+    {
+      "id": "ml-moped-motoland-alfa-rs-11-lm48-b-chernyy-18-18-a",
+      "brand": "Motoland",
+      "name": "Альфа RS 11 (LM48-B) черный 18/18 (А)",
+      "type": "moped",
+      "available": true,
+      "rrp": 71950
+    },
+    {
+      "id": "ml-moped-motoland-alfa-rx-11-siniy-a",
+      "brand": "Motoland",
+      "name": "Альфа RX 11 синий (A)",
+      "type": "moped",
+      "available": true,
+      "rrp": 69450
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-fx450-efi-nc-194mq",
+      "brand": "Motoland",
+      "name": "FX450 EFI (NC 194MQ)",
+      "type": "moto",
+      "available": true,
+      "rrp": 416450
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-xt300-hs-175fmm-pr5-pts-zelenyy",
+      "brand": "Motoland",
+      "name": "XT300 HS 175FMM (PR5) ПТС зеленый",
+      "type": "moto",
+      "available": true,
+      "rrp": 169950
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-xt300-st-174mm-3-siniy",
+      "brand": "Motoland",
+      "name": "XT300 ST (174MM-3) синий",
+      "type": "moto",
+      "available": true,
+      "rrp": 214450
+    },
+    {
+      "id": "ml-moped-motoland-alfa-rs-11-lm48-b-krasnyy-18-18-a",
+      "brand": "Motoland",
+      "name": "Альфа RS 11 (LM48-B) красный 18/18 (А)",
+      "type": "moped",
+      "available": true,
+      "rrp": 71950
+    },
+    {
+      "id": "ml-moped-motoland-alfa-rs-lux-11-lm48-b-chernyy-a",
+      "brand": "Motoland",
+      "name": "Альфа RS LUX 11 (LM48-B) черный (А)",
+      "type": "moped",
+      "available": true,
+      "rrp": 79450
+    },
+    {
+      "id": "ml-mototsikl-kross-moto-apollo-m5-300-efi-175fmm-pr5",
+      "brand": "Apollo",
+      "name": "M5 300 EFI (175FMM PR5)",
+      "type": "moto",
+      "available": true,
+      "rrp": 258950
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-xt300-hs-175fmm-4v-zelenyy",
+      "brand": "Motoland",
+      "name": "XT300 HS (175FMM 4V) зеленый",
+      "type": "moto",
+      "available": true,
+      "rrp": 166950
+    },
+    {
+      "id": "ml-mototsikl-kross-pwr-fs5-300-175fmm",
+      "brand": "PWR Racing",
+      "name": "FS5 300 (175FMM)",
+      "type": "moto",
+      "available": true,
+      "rrp": 211450
+    },
+    {
+      "id": "ml-mototsikl-dorozhnyy-motoland-mt-250-172fmm-5-pr250-siniy",
+      "brand": "Motoland",
+      "name": "MT 250 (172FMM-5/PR250) синий",
+      "type": "road",
+      "available": true,
+      "rrp": 160450
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-st-300-175fmm-4v",
+      "brand": "Motoland",
+      "name": "ST 300 (175FMM 4V)",
+      "type": "moto",
+      "available": true,
+      "rrp": 198450
+    },
+    {
+      "id": "ml-moped-motoland-alfa-rs-forester-11-lm48-b-siniy-a",
+      "brand": "Motoland",
+      "name": "Альфа RS Forester 11 (LM48-B) синий (A)",
+      "type": "moped",
+      "available": true,
+      "rrp": 72450
+    },
+    {
+      "id": "ml-mototsikl-motoland-300-enduro-cadet-siniy",
+      "brand": "Motoland",
+      "name": "300 ENDURO CADET синий",
+      "type": "moto",
+      "available": true,
+      "rrp": 182450
+    },
+    {
+      "id": "ml-skuter-motoland-vulkan-150-krasnyy",
+      "brand": "Motoland",
+      "name": "VULKAN 150 красный",
+      "type": "scooter",
+      "available": true,
+      "rrp": 155950
+    },
+    {
+      "id": "ml-moped-motoland-alfa-rs-lux-11-lm48-b-siniy-a",
+      "brand": "Motoland",
+      "name": "Альфа RS LUX 11 (LM48-B) синий (А)",
+      "type": "moped",
+      "available": true,
+      "rrp": 79450
+    },
+    {
+      "id": "ml-moped-motoland-alfa-rs-11-lm48-b-siniy-18-18-a",
+      "brand": "Motoland",
+      "name": "Альфа RS 11 (LM48-B) синий 18/18 (А)",
+      "type": "moped",
+      "available": true,
+      "rrp": 71950
+    },
+    {
+      "id": "ml-skuter-motoland-bws-150-2022-g",
+      "brand": "Motoland",
+      "name": "BWS 150",
+      "type": "scooter",
+      "available": true,
+      "rrp": 106950
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-xt-450-st-nc-zs194mq-siniy",
+      "brand": "Motoland",
+      "name": "XT 450 ST NC (ZS194MQ) синий",
+      "type": "moto",
+      "available": true,
+      "rrp": 375950
+    },
+    {
+      "id": "ml-mototsikl-kross-pwr-fs5-300-4v-174mn",
+      "brand": "PWR Racing",
+      "name": "FS5 300 4V (174MN)",
+      "type": "moto",
+      "available": true,
+      "rrp": 247450
+    },
+    {
+      "id": "ml-mototsikl-kross-moto-apollo-f5-300-175fmm",
+      "brand": "Apollo",
+      "name": "F5 300 (175FMM)",
+      "type": "moto",
+      "available": true,
+      "rrp": 223450
+    },
+    {
+      "id": "ml-mototsikl-kross-moto-apollo-m5-300-175fmm-2025",
+      "brand": "Apollo",
+      "name": "M5 300 (175FMM) 2026",
+      "type": "moto",
+      "available": true,
+      "rrp": 223950
+    },
+    {
+      "id": "ml-mototsikl-dorozhnyy-hyosung-gv300s-d",
+      "brand": "HYOSUNG",
+      "name": "GV300S-D",
+      "type": "road",
+      "available": true,
+      "rrp": 397950
+    },
+    {
+      "id": "ml-moped-skuteretta-wave-11-lm48-e",
+      "brand": "Motoland",
+      "name": "WAVE 11 (LM48-E)",
+      "type": "moped",
+      "available": true,
+      "rrp": 82450
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-x2-250-172fmm-2022-g-zheltyy",
+      "brand": "Motoland",
+      "name": "X2 250 (172FMM)",
+      "type": "moto",
+      "available": true,
+      "rrp": 162450
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-xt-250-st-1e66mm-2-stroke-krasnyy",
+      "brand": "Motoland",
+      "name": "XT 250 ST (1E66MM 2-STROKE) красный",
+      "type": "moto",
+      "available": true,
+      "rrp": 315450
+    },
+    {
+      "id": "ml-skuter-motoland-cricket-150-wy150-5d-zelenyy",
+      "brand": "Motoland",
+      "name": "CRICKET 150 (WY150-5D) зеленый",
+      "type": "scooter",
+      "available": true,
+      "rrp": 121950
+    },
+    {
+      "id": "ml-pitbayk-gs-motors-s12-14-12-krasnyy",
+      "brand": "GS Motors",
+      "name": "S12 14/12 красный",
+      "type": "pit",
+      "available": true,
+      "rrp": 80850
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-xt300-st-fa-nc-zs182mn-bb-krasnyy",
+      "brand": "Motoland",
+      "name": "XT300 ST-FA-NC (ZS182MN+BB) красный",
+      "type": "moto",
+      "available": true,
+      "rrp": 339950
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-sx-250-172fmm",
+      "brand": "Motoland",
+      "name": "SX 250 (172FMM)",
+      "type": "moto",
+      "available": true,
+      "rrp": 180450
+    },
+    {
+      "id": "ml-mototsikl-dorozhnyy-hyosung-gv300s-a",
+      "brand": "HYOSUNG",
+      "name": "GV300S-A",
+      "type": "road",
+      "available": true,
+      "rrp": 390950
+    },
+    {
+      "id": "ml-mototsikl-motoland-250-enduro-st-165fmm-siniy",
+      "brand": "Motoland",
+      "name": "250 ENDURO ST (165FMM) синий",
+      "type": "moto",
+      "available": true,
+      "rrp": 149450
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-x3-300-pro-efi-zs175fmm-2-pr5",
+      "brand": "Motoland",
+      "name": "X3 300 PRO EFI (ZS175FMM-2 PR5)",
+      "type": "moto",
+      "available": true,
+      "rrp": 252950
+    },
+    {
+      "id": "ml-moped-motoland-alfa-rs-lux-11-lm48-b-krasnyy-a",
+      "brand": "Motoland",
+      "name": "Альфа RS LUX 11 (LM48-B) красный (А)",
+      "type": "moped",
+      "available": true,
+      "rrp": 79450
+    },
+    {
+      "id": "ml-mototsikl-dorozhnyy-motoland-forester-200-krasnyy",
+      "brand": "Motoland",
+      "name": "FORESTER 200 красный",
+      "type": "road",
+      "available": true,
+      "rrp": 124450
+    },
+    {
+      "id": "ml-kvadrotsikl-sw680-el",
+      "brand": "Motoland",
+      "name": "SW680 EL ( ПТС)",
+      "type": "atv",
+      "available": true,
+      "rrp": 868950
+    },
+    {
+      "id": "ml-mototsikl-kross-moto-apollo-m6-300-efi-nc182mn",
+      "brand": "Apollo",
+      "name": "M6 300 EFI (NC182MN)",
+      "type": "moto",
+      "available": true,
+      "rrp": 375950
+    },
+    {
+      "id": "ml-mototsikl-kross-300-enduro-shift-siniy",
+      "brand": "Motoland",
+      "name": "300 ENDURO SHIFT синий",
+      "type": "moto",
+      "available": true,
+      "rrp": 175450
+    },
+    {
+      "id": "ml-mototsikl-kross-kews-k16-174mn-5-nb300",
+      "brand": "Kews",
+      "name": "K16 (174MN-5) NB300",
+      "type": "moto",
+      "available": true,
+      "rrp": 223950
+    },
+    {
+      "id": "ml-mototsikl-dorozhnyy-motoland-forester-lite-200-krasnyy",
+      "brand": "Motoland",
+      "name": "FORESTER LITE 200 красный",
+      "type": "road",
+      "available": true,
+      "rrp": 119450
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-st-300-efi-175fmm-pr5",
+      "brand": "Motoland",
+      "name": "ST 300 EFI (175FMM PR5)",
+      "type": "moto",
+      "available": true,
+      "rrp": 217950
+    },
+    {
+      "id": "ml-mototsikl-kross-moto-apollo-m5-300-175fmm-pr5",
+      "brand": "Apollo",
+      "name": "M5 300 (175FMM PR5)",
+      "type": "moto",
+      "available": true,
+      "rrp": 239950
+    },
+    {
+      "id": "ml-mototsikl-dorozhnyy-motoland-wasp-300",
+      "brand": "Motoland",
+      "name": "WASP 300",
+      "type": "road",
+      "available": true,
+      "rrp": 218450
+    },
+    {
+      "id": "ml-pitbayk-motoland-jks125-e-19-16",
+      "brand": "Motoland",
+      "name": "JKS125 E 19/16",
+      "type": "pit",
+      "available": true,
+      "rrp": 110950
+    },
+    {
+      "id": "ml-mototsikl-kross-moto-apollo-m4-300-175fmm-pr5-siniy",
+      "brand": "Apollo",
+      "name": "M4 300 (175FMM PR5) синий",
+      "type": "moto",
+      "available": true,
+      "rrp": 213450
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-fx-300-efi-nc-182mn",
+      "brand": "Motoland",
+      "name": "FX 300 EFI (NC 182MN)",
+      "type": "moto",
+      "available": true,
+      "rrp": 348450
+    },
+    {
+      "id": "ml-mototsikl-kross-moto-apollo-m4-300-175fmm-pr5-zelenyy",
+      "brand": "Apollo",
+      "name": "M4 300 (175FMM PR5) зеленый",
+      "type": "moto",
+      "available": true,
+      "rrp": 213450
+    },
+    {
+      "id": "ml-moped-motoland-alfa-vt-11-lm48-d-a",
+      "brand": "Motoland",
+      "name": "Альфа VT 11 (LM48-D) (A)",
+      "type": "moped",
+      "available": true,
+      "rrp": 85700
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-fx-300-174mn-3",
+      "brand": "Motoland",
+      "name": "FX 300 (174MN-3)",
+      "type": "moto",
+      "available": true,
+      "rrp": 257450
+    },
+    {
+      "id": "ml-skuter-motoland-cricket-150-siniy",
+      "brand": "Motoland",
+      "name": "CRICKET 150 синий",
+      "type": "scooter",
+      "available": true,
+      "rrp": 121950
+    },
+    {
+      "id": "ml-pitbayk-motoland-gf125-e-siniy",
+      "brand": "Motoland",
+      "name": "GF125 E синий",
+      "type": "pit",
+      "available": true,
+      "rrp": 87950
+    },
+    {
+      "id": "ml-mototsikl-kross-moto-apollo-m6-300-efi-175fmm-pr5",
+      "brand": "Apollo",
+      "name": "M6 300 EFI (175FMM PR5)",
+      "type": "moto",
+      "available": true,
+      "rrp": 303950
+    },
+    {
+      "id": "ml-mototsikl-kross-moto-apollo-m4-300-efi-175fmm-pr5-siniy",
+      "brand": "Apollo",
+      "name": "M4 300 EFI (175FMM PR5) синий",
+      "type": "moto",
+      "available": true,
+      "rrp": 258950
+    },
+    {
+      "id": "ml-mototsikl-kross-moto-apollo-m4-300-efi-175fmm-pr5-zelenyy",
+      "brand": "Apollo",
+      "name": "M4 300 EFI (175FMM PR5) зеленый",
+      "type": "moto",
+      "available": true,
+      "rrp": 258950
+    },
+    {
+      "id": "ml-mototsikl-kross-moto-apollo-m6-300-zs-175fmm",
+      "brand": "Apollo",
+      "name": "M6 300 (ZS 175FMM)",
+      "type": "moto",
+      "available": true,
+      "rrp": 279950
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-xt-250-hs-172fmm-s-pts-zelenyy",
+      "brand": "Motoland",
+      "name": "XT 250 HS (172FMM) с ПТС зеленый",
+      "type": "moto",
+      "available": true,
+      "rrp": 125950
+    },
+    {
+      "id": "ml-pitbayk-motoland-crf10",
+      "brand": "Motoland",
+      "name": "CRF10",
+      "type": "pit",
+      "available": true,
+      "rrp": 71950
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-ec-250",
+      "brand": "Motoland",
+      "name": "EC 250",
+      "type": "moto",
+      "available": true,
+      "rrp": 195450
+    },
+    {
+      "id": "ml-moped-motoland-alfa-rx-7-siniy",
+      "brand": "Motoland",
+      "name": "Альфа RX 7 синий",
+      "type": "moped",
+      "available": true,
+      "rrp": 73820
+    },
+    {
+      "id": "ml-moped-motoland-alfa-rx-11-zelenyy-a",
+      "brand": "Motoland",
+      "name": "Альфа RX 11 зеленый (А)",
+      "type": "moped",
+      "available": true,
+      "rrp": 69450
+    },
+    {
+      "id": "ml-mototsikl-dorozhnyy-motoland-gp-300",
+      "brand": "Motoland",
+      "name": "GP 300",
+      "type": "road",
+      "available": true,
+      "rrp": 290950
+    },
+    {
+      "id": "ml-mototsikl-kross-moto-apollo-m3-300-175fmm-siniy",
+      "brand": "Apollo",
+      "name": "M3 300 (175FMM) синий",
+      "type": "moto",
+      "available": true,
+      "rrp": 169450
+    },
+    {
+      "id": "ml-pitbayk-motoland-jks125-e",
+      "brand": "Motoland",
+      "name": "JKS125 E",
+      "type": "pit",
+      "available": true,
+      "rrp": 106450
+    },
+    {
+      "id": "ml-pitbayk-motoland-150-gf150-e-17-14-oranzhevyy",
+      "brand": "Motoland",
+      "name": "150 GF150 E 17/14 оранжевый",
+      "type": "pit",
+      "available": true,
+      "rrp": 106450
+    },
+    {
+      "id": "ml-mototsikl-kross-moto-apollo-m3-300-4v-175fmm-pr5-oranzhevyy-1",
+      "brand": "Apollo",
+      "name": "M3 300 4V (175FMM PR5) оранжевый",
+      "type": "moto",
+      "available": true,
+      "rrp": 179450
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-xt300-st-fa-nc-zs182mn-bb",
+      "brand": "Motoland",
+      "name": "XT300 ST-FA-NC (ZS182MN+BB)",
+      "type": "moto",
+      "available": true,
+      "rrp": 339950
+    },
+    {
+      "id": "ml-mototsikl-kross-300-enduro-garet-21-18",
+      "brand": "Motoland",
+      "name": "300 ENDURO GARET 21/18",
+      "type": "moto",
+      "available": true,
+      "rrp": 212450
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-fx-450-nc-194mq",
+      "brand": "Motoland",
+      "name": "FX 450 NC (194MQ)",
+      "type": "moto",
+      "available": true,
+      "rrp": 360950
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-fx-250-172fmm-3a",
+      "brand": "Motoland",
+      "name": "FX 250 (172FMM-3A)",
+      "type": "moto",
+      "available": true,
+      "rrp": 200450
+    },
+    {
+      "id": "ml-mototsikl-dorozhnyy-motoland-flash-200-seryy",
+      "brand": "Motoland",
+      "name": "FLASH 200 серый",
+      "type": "road",
+      "available": true,
+      "rrp": 137450
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-xt-250-st-21-18-172fmm-4v-siniy",
+      "brand": "Motoland",
+      "name": "XT 250 ST 21/18 (172FMM-4V) синий",
+      "type": "moto",
+      "available": true,
+      "rrp": 196950
+    },
+    {
+      "id": "ml-mototsikl-kross-moto-apollo-m3-300-4v-175fmm-pr5-siniy",
+      "brand": "Apollo",
+      "name": "M3 300 4V (175FMM PR5) синий",
+      "type": "moto",
+      "available": true,
+      "rrp": 179450
+    },
+    {
+      "id": "ml-skuter-motoland-jog-150-2020-g",
+      "brand": "Motoland",
+      "name": "JOG 150",
+      "type": "scooter",
+      "available": true,
+      "rrp": 83950
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-x3-250-pro-172fmm-siniy",
+      "brand": "Motoland",
+      "name": "X3 250 PRO (172FMM) синий",
+      "type": "moto",
+      "available": true,
+      "rrp": 159950
+    },
+    {
+      "id": "ml-moped-motoland-alfa-11-a",
+      "brand": "Motoland",
+      "name": "Альфа 11 (А)",
+      "type": "moped",
+      "available": true,
+      "rrp": 71610
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-fx-250-172fmm-3a-zelenyy",
+      "brand": "Motoland",
+      "name": "FX 250 (172FMM-3A) зеленый",
+      "type": "moto",
+      "available": true,
+      "rrp": 200450
+    },
+    {
+      "id": "ml-pitbayk-motoland-tcx125-e-14-12-siniy",
+      "brand": "Motoland",
+      "name": "TCX125 E 14/12 синий",
+      "type": "pit",
+      "available": true,
+      "rrp": 79450
+    },
+    {
+      "id": "ml-skuter-motoland-fc-150-seryy",
+      "brand": "Motoland",
+      "name": "FC 150 серый",
+      "type": "scooter",
+      "available": true,
+      "rrp": 84450
+    },
+    {
+      "id": "ml-pitbayk-110-apex10-e-zelenyy-14-12",
+      "brand": "Motoland",
+      "name": "110 APEX10 E зеленый 14/12",
+      "type": "pit",
+      "available": true,
+      "rrp": 72950
+    },
+    {
+      "id": "ml-pitbayk-motoland-apex125-e-siniy",
+      "brand": "Motoland",
+      "name": "APEX125 E синий",
+      "type": "pit",
+      "available": true,
+      "rrp": 89450
+    },
+    {
+      "id": "ml-mototsikl-200-rt200-168f-6-5hp",
+      "brand": "Motoland",
+      "name": "200 RT200 (168F 6,5HP)",
+      "type": "moto",
+      "available": true,
+      "rrp": 73450
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-fx-250-172fmm-3a-siniy",
+      "brand": "Motoland",
+      "name": "FX 250 (172FMM-3A) синий",
+      "type": "moto",
+      "available": true,
+      "rrp": 200450
+    },
+    {
+      "id": "ml-pitbayk-motoland-gf125-e-oranzhevyy",
+      "brand": "Motoland",
+      "name": "GF125 E оранжевый",
+      "type": "pit",
+      "available": true,
+      "rrp": 87950
+    },
+    {
+      "id": "ml-mototsikl-dorozhnyy-motoland-forester-lite-200-siniy",
+      "brand": "Motoland",
+      "name": "FORESTER LITE 200 синий",
+      "type": "road",
+      "available": true,
+      "rrp": 119450
+    },
+    {
+      "id": "ml-skuter-motoland-fs-seryy",
+      "brand": "Motoland",
+      "name": "FS",
+      "type": "scooter",
+      "available": true,
+      "rrp": 84450
+    },
+    {
+      "id": "ml-mototsikl-kross-300-enduro-shift-krasnyy",
+      "brand": "Motoland",
+      "name": "300 ENDURO SHIFT красный",
+      "type": "moto",
+      "available": true,
+      "rrp": 175450
+    },
+    {
+      "id": "ml-skuter-motoland-matrix-150-seryy",
+      "brand": "Motoland",
+      "name": "MATRIX 150 серый",
+      "type": "scooter",
+      "available": true,
+      "rrp": 106950
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-xt-250-st-fa-172fmm",
+      "brand": "Motoland",
+      "name": "XT 250 ST-FA (172FMM)",
+      "type": "moto",
+      "available": true,
+      "rrp": 196450
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-x3-250-pro-172fmm-zelenyy",
+      "brand": "Motoland",
+      "name": "X3 250 PRO (172FMM) зеленый",
+      "type": "moto",
+      "available": true,
+      "rrp": 159950
+    },
+    {
+      "id": "ml-pitbayk-motoland-tcx125-e-14-12-zelenyy",
+      "brand": "Motoland",
+      "name": "TCX125 E 14/12 зеленый",
+      "type": "pit",
+      "available": true,
+      "rrp": 79450
+    },
+    {
+      "id": "ml-kvadrotsikl-igrushka-atv-e009-1000vt",
+      "brand": "Motoland",
+      "name": "ATV E009 1000Вт",
+      "type": "atv",
+      "available": true,
+      "rrp": 55950
+    },
+    {
+      "id": "ml-mototsikl-dorozhnyy-motoland-sting-200",
+      "brand": "Motoland",
+      "name": "200 STING 2026",
+      "type": "road",
+      "available": true,
+      "rrp": 117450
+    },
+    {
+      "id": "ml-mototsikl-dorozhnyy-motoland-voyage-200-siniy",
+      "brand": "Motoland",
+      "name": "VOYAGE 200 синий",
+      "type": "road",
+      "available": true,
+      "rrp": 107450
+    },
+    {
+      "id": "ml-mototsikl-kross-pwr-th3-300-175fmm",
+      "brand": "PWR Racing",
+      "name": "TH3 300 (175FMM)",
+      "type": "moto",
+      "available": true,
+      "rrp": 139950
+    },
+    {
+      "id": "ml-pitbayk-110-apex10-e-oranzhevyy-14-12",
+      "brand": "Motoland",
+      "name": "110 APEX10 E оранжевый 14/12",
+      "type": "pit",
+      "available": true,
+      "rrp": 72950
+    },
+    {
+      "id": "ml-mototsikl-kross-300-enduro-military-on-road",
+      "brand": "Motoland",
+      "name": "300 ENDURO MILITARY (ПТС)",
+      "type": "moto",
+      "available": true,
+      "rrp": 155450
+    },
+    {
+      "id": "ml-mototsikl-kross-moto-apollo-m3-300-175fmm-siniy-2026",
+      "brand": "Apollo",
+      "name": "M3 300 (175FMM) синий 2026",
+      "type": "moto",
+      "available": true,
+      "rrp": 178450
+    },
+    {
+      "id": "ml-mototsikl-kross-300-xr300-military-pts",
+      "brand": "Motoland",
+      "name": "300 XR300 MILITARY (ПТС)",
+      "type": "moto",
+      "available": true,
+      "rrp": 158950
+    },
+    {
+      "id": "ml-mototsikl-dorozhnyy-motoland-voyage-200-seryy",
+      "brand": "Motoland",
+      "name": "VOYAGE 200 серый",
+      "type": "road",
+      "available": true,
+      "rrp": 107450
+    },
+    {
+      "id": "ml-pitbayk-motoland-tcx125-e-17-14-siniy",
+      "brand": "Motoland",
+      "name": "TCX125 E 17/14 синий",
+      "type": "pit",
+      "available": true,
+      "rrp": 86950
+    },
+    {
+      "id": "ml-skuter-motoland-fc-150-siniy",
+      "brand": "Motoland",
+      "name": "FC 150 синий",
+      "type": "scooter",
+      "available": true,
+      "rrp": 84450
+    },
+    {
+      "id": "ml-mototsikl-kross-kews-k26",
+      "brand": "Kews",
+      "name": "K26 YBS300",
+      "type": "moto",
+      "available": true,
+      "rrp": 306450
+    },
+    {
+      "id": "ml-kvadrotsikl-igrushka-atv-e010-1000vt-siniy",
+      "brand": "Motoland",
+      "name": "ATV E010 1000Вт синий",
+      "type": "atv",
+      "available": true,
+      "rrp": 46950
+    },
+    {
+      "id": "ml-mototsikl-kross-300-smx300-s3-175fmm-17-17-motard-pts",
+      "brand": "Motoland",
+      "name": "300 SMX300 S3 (175FMM) 17/17 ( мотард) ПТС",
+      "type": "moto",
+      "available": true,
+      "rrp": 180450
+    },
+    {
+      "id": "ml-mototsikl-kross-300-sport-300-r-175fmm-pts-krasnyy",
+      "brand": "Motoland",
+      "name": "300 Sport 300 R (175FMM) ПТС красный",
+      "type": "moto",
+      "available": true,
+      "rrp": 152450
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-xt300-hs-loncin-yb300h-4v-2025",
+      "brand": "Motoland",
+      "name": "300 XT300 HS (Loncin YB300H 4V) 2026",
+      "type": "moto",
+      "available": true,
+      "rrp": 174950
+    },
+    {
+      "id": "ml-mototsikl-kross-kews-k12-21-18",
+      "brand": "Kews",
+      "name": "K12 CB300",
+      "type": "moto",
+      "available": true,
+      "rrp": 183450
+    },
+    {
+      "id": "ml-mototsikl-kross-300-smx300-s3-175fmm-pts-2025",
+      "brand": "Motoland",
+      "name": "300 SMX300 S3 (175FMM) ПТС 2026",
+      "type": "moto",
+      "available": true,
+      "rrp": 180450
+    },
+    {
+      "id": "ml-skuter-motoland-vr-150-belyy",
+      "brand": "Motoland",
+      "name": "VR 150 белый",
+      "type": "scooter",
+      "available": true,
+      "rrp": 110450
+    },
+    {
+      "id": "ml-mototsikl-kross-pwr-fz300-fz300-4v-yb300h-2025",
+      "brand": "PWR Racing",
+      "name": "FZ300 4V (YB300H) 2026",
+      "type": "moto",
+      "available": true,
+      "rrp": 170950
+    },
+    {
+      "id": "ml-pitbayk-150-crf150-19-16",
+      "brand": "Motoland",
+      "name": "150 CRF150 19/16",
+      "type": "pit",
+      "available": true,
+      "rrp": 123950
+    },
+    {
+      "id": "ml-mototsikl-kross-motoland-fx-300-174mn-3-zelenyy",
+      "brand": "Motoland",
+      "name": "FX 300 (174MN-3) зеленый",
+      "type": "moto",
+      "available": true,
+      "rrp": 257450
+    },
+    {
+      "id": "ml-pitbayk-motoland-tcx125-e-17-14-zelenyy",
+      "brand": "Motoland",
+      "name": "TCX125 E 17/14 зеленый",
+      "type": "pit",
+      "available": true,
+      "rrp": 86950
+    },
+    {
+      "id": "ml-mototsikl-kross-kews-k17",
+      "brand": "Kews",
+      "name": "K17 CB300",
+      "type": "moto",
+      "available": true,
+      "rrp": 201450
+    },
+    {
+      "id": "ml-kvadrotsikl-igrushka-atv-e007-1000vt-2021-g",
+      "brand": "Motoland",
+      "name": "ATV E007 1000Вт",
+      "type": "atv",
+      "available": true,
+      "rrp": 55450
+    },
+    {
+      "id": "ml-kvadrotsikl-igrushka-atv-e008-800vt-siniy",
+      "brand": "Motoland",
+      "name": "ATV E008 800Вт синий",
+      "type": "atv",
+      "available": true,
+      "rrp": 46450
+    },
+    {
+      "id": "ml-mototsikl-kross-kews-k23-lite",
+      "brand": "Kews",
+      "name": "K23 LITE",
+      "type": "moto",
+      "available": true,
+      "rrp": 188450
+    },
+    {
+      "id": "ml-mototsikl-kross-kews-k60-10-10",
+      "brand": "Kews",
+      "name": "Kews K60 E 10/10",
+      "type": "pit",
+      "available": true,
+      "rrp": 82950
+    },
+    {
+      "id": "ml-mototsikl-kross-kews-k24-lite",
+      "brand": "Kews",
+      "name": "K24 LITE",
+      "type": "moto",
+      "available": true,
+      "rrp": 235450
+    },
+    {
+      "id": "ml-kvadrotsikl-igrushka-atv-e008-800vt-krasnyy",
+      "brand": "Motoland",
+      "name": "ATV E008 800Вт красный",
+      "type": "atv",
+      "available": true,
+      "rrp": 46450
+    },
+    {
+      "id": "ml-kvadrotsikl-sw1000-pro",
+      "brand": "Motoland",
+      "name": "SW1000 PRO ( ПТС)",
+      "type": "atv",
+      "available": true,
+      "rrp": 1096900
+    },
+    {
+      "id": "ml-kvadrotsikl-sw1000-max",
+      "brand": "Motoland",
+      "name": "SW1000 MAX ( ПТС)",
+      "type": "atv",
+      "available": true,
+      "rrp": 1251500
+    }
+  ]
+}

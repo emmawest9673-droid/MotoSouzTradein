@@ -1,0 +1,165 @@
+{
+  "brand": {
+    "brand": "Voge",
+    "categories": [
+      "road",
+      "moto",
+      "scooter"
+    ]
+  },
+  "discountRate": 0.35,
+  "models": [
+    {
+      "id": "voge-ds-300",
+      "brand": "Voge",
+      "name": "DS 300",
+      "type": "road",
+      "available": true,
+      "rrp": 395000
+    },
+    {
+      "id": "voge-ds-625-x",
+      "brand": "Voge",
+      "name": "DS 625 X",
+      "type": "road",
+      "available": true,
+      "rrp": 699000
+    },
+    {
+      "id": "voge-ds-900-x",
+      "brand": "Voge",
+      "name": "DS 900 X",
+      "type": "road",
+      "available": true,
+      "rrp": 1033000
+    },
+    {
+      "id": "voge-rally-300",
+      "brand": "Voge",
+      "name": "Rally 300",
+      "type": "moto",
+      "available": true,
+      "rrp": 389000
+    },
+    {
+      "id": "voge-ds-800-rally",
+      "brand": "Voge",
+      "name": "DS 800 Rally",
+      "type": "moto",
+      "available": true,
+      "rrp": 877000
+    },
+    {
+      "id": "voge-rr-300",
+      "brand": "Voge",
+      "name": "RR 300",
+      "type": "road",
+      "available": true,
+      "rrp": 368000
+    },
+    {
+      "id": "voge-rr-525",
+      "brand": "Voge",
+      "name": "RR 525",
+      "type": "road",
+      "available": true,
+      "rrp": 577000
+    },
+    {
+      "id": "voge-rr-500-s",
+      "brand": "Voge",
+      "name": "RR 500 S",
+      "type": "road",
+      "available": true,
+      "rrp": 687000
+    },
+    {
+      "id": "voge-rr-660-s",
+      "brand": "Voge",
+      "name": "RR 660 S",
+      "type": "road",
+      "available": true,
+      "rrp": 794000
+    },
+    {
+      "id": "voge-cu-250",
+      "brand": "Voge",
+      "name": "CU 250",
+      "type": "road",
+      "available": true,
+      "rrp": 452000
+    },
+    {
+      "id": "voge-cu-525",
+      "brand": "Voge",
+      "name": "CU 525",
+      "type": "road",
+      "available": true,
+      "rrp": 539000
+    },
+    {
+      "id": "voge-cu-625",
+      "brand": "Voge",
+      "name": "CU 625",
+      "type": "road",
+      "available": true,
+      "rrp": 612000
+    },
+    {
+      "id": "voge-cu-625-amt",
+      "brand": "Voge",
+      "name": "CU 625 AMT",
+      "type": "road",
+      "available": true,
+      "rrp": 699000
+    },
+    {
+      "id": "voge-r-300",
+      "brand": "Voge",
+      "name": "R 300",
+      "type": "road",
+      "available": true,
+      "rrp": 356000
+    },
+    {
+      "id": "voge-ac-525-x",
+      "brand": "Voge",
+      "name": "AC 525 X",
+      "type": "road",
+      "available": true,
+      "rrp": 615000
+    },
+    {
+      "id": "voge-r-625",
+      "brand": "Voge",
+      "name": "R 625",
+      "type": "road",
+      "available": true,
+      "rrp": 599000
+    },
+    {
+      "id": "voge-sr-3",
+      "brand": "Voge",
+      "name": "SR 3",
+      "type": "scooter",
+      "available": true,
+      "rrp": 408000
+    },
+    {
+      "id": "voge-sr-4-max",
+      "brand": "Voge",
+      "name": "SR 4 Max",
+      "type": "scooter",
+      "available": true,
+      "rrp": 622000
+    },
+    {
+      "id": "voge-sr-450-x",
+      "brand": "Voge",
+      "name": "SR 450 X",
+      "type": "scooter",
+      "available": true,
+      "rrp": 751000
+    }
+  ]
+}

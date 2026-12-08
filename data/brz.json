@@ -1,0 +1,325 @@
+{
+  "brand": {
+    "brand": "BRZ",
+    "categories": [
+      "moto",
+      "pit",
+      "atv"
+    ]
+  },
+  "discountRate": 0.35,
+  "models": [
+    {
+      "id": "brz-kvadroczikl-brz-drake-125-gray-yellow",
+      "brand": "BRZ",
+      "name": "Drake 125 Серый/Желтый",
+      "type": "atv",
+      "available": true,
+      "rrp": 124990
+    },
+    {
+      "id": "brz-komplekt-dlya-sborki-aff125-lite-2",
+      "brand": "BRZ",
+      "name": "Drake 125 Pro Черный/Красный",
+      "type": "atv",
+      "available": true,
+      "rrp": 146990
+    },
+    {
+      "id": "brz-komplekt-dlya-sborki-brz-x-road-125-pro-zelenyij",
+      "brand": "BRZ",
+      "name": "X-Road 125 PRO Зеленый",
+      "type": "atv",
+      "available": true,
+      "rrp": 149990
+    },
+    {
+      "id": "brz-komplekt-dlya-sborki-brz-x-road-125-pro-oranzhevyij",
+      "brand": "BRZ",
+      "name": "X-Road 125 PRO Оранжевый",
+      "type": "atv",
+      "available": true,
+      "rrp": 149990
+    },
+    {
+      "id": "brz-komplekt-dlya-sborki-afb200-lite-2",
+      "brand": "BRZ",
+      "name": "Dune 200 Pro Зеленый",
+      "type": "atv",
+      "available": true,
+      "rrp": 264990
+    },
+    {
+      "id": "brz-kvadroczikl-brz-drake-125-pro-gray-yellow",
+      "brand": "BRZ",
+      "name": "Drake 125 Pro Серый/Желтый",
+      "type": "atv",
+      "available": true,
+      "rrp": 146990
+    },
+    {
+      "id": "brz-komplekt-dlya-sborki-brz-barkhan-200-2",
+      "brand": "BRZ",
+      "name": "Barkhan 200 Серый",
+      "type": "atv",
+      "available": true,
+      "rrp": 239990
+    },
+    {
+      "id": "brz-komplekt-dlya-sborki-brz-barkhan-200-pro-2",
+      "brand": "BRZ",
+      "name": "Barkhan 200 Pro Черный",
+      "type": "atv",
+      "available": true,
+      "rrp": 259990
+    },
+    {
+      "id": "brz-kvadrocikl-brz-x-road-200-max-pro-green",
+      "brand": "BRZ",
+      "name": "X-Road MAX 200 PRO Green",
+      "type": "atv",
+      "available": true,
+      "rrp": 249990
+    },
+    {
+      "id": "brz-kvadroczikl-brz-x-road-max-200-pro-blue",
+      "brand": "BRZ",
+      "name": "X-Road MAX 200 PRO Blue",
+      "type": "atv",
+      "available": true,
+      "rrp": 249990
+    },
+    {
+      "id": "brz-101",
+      "brand": "BRZ",
+      "name": "H1 ZS60 10/10",
+      "type": "pit",
+      "available": true,
+      "rrp": 91990
+    },
+    {
+      "id": "brz-101-11",
+      "brand": "BRZ",
+      "name": "H2 YX110 12/10",
+      "type": "pit",
+      "available": true,
+      "rrp": 94990
+    },
+    {
+      "id": "brz-121",
+      "brand": "BRZ",
+      "name": "H3 YX125 14/12",
+      "type": "pit",
+      "available": true,
+      "rrp": 99990
+    },
+    {
+      "id": "brz-141",
+      "brand": "BRZ",
+      "name": "H4 YX125 17/14",
+      "type": "pit",
+      "available": true,
+      "rrp": 114990
+    },
+    {
+      "id": "brz-141-14",
+      "brand": "BRZ",
+      "name": "H4 YX125s 17/14",
+      "type": "pit",
+      "available": true,
+      "rrp": 114990
+    },
+    {
+      "id": "brz-161",
+      "brand": "BRZ",
+      "name": "H4 YX140 19/16",
+      "type": "pit",
+      "available": true,
+      "rrp": 144990
+    },
+    {
+      "id": "brz-161-16",
+      "brand": "BRZ",
+      "name": "H4 ZS190 19/16",
+      "type": "pit",
+      "available": true,
+      "rrp": 169990
+    },
+    {
+      "id": "brz-motoczikl-brz-h6-pr250",
+      "brand": "BRZ",
+      "name": "H6 PR250",
+      "type": "moto",
+      "available": true,
+      "rrp": 219990
+    },
+    {
+      "id": "brz-motoczikl-brz-x8-nc300s-24-be",
+      "brand": "BRZ",
+      "name": "X8 NC300s 24 BE",
+      "type": "moto",
+      "available": true,
+      "rrp": 414000
+    },
+    {
+      "id": "brz-motoczikl-brz-x8-nb300-24-be",
+      "brand": "BRZ",
+      "name": "X8 NB300 24 BE",
+      "type": "moto",
+      "available": true,
+      "rrp": 339900
+    },
+    {
+      "id": "brz-motoczikl-brz-x8-pr250-efi-24-be",
+      "brand": "BRZ",
+      "name": "X8 PR250 EFI 24 BE",
+      "type": "moto",
+      "available": true,
+      "rrp": 297990
+    },
+    {
+      "id": "brz-motoczikl-brz-x8-pr300-24-be",
+      "brand": "BRZ",
+      "name": "X8 PR300 24 BE",
+      "type": "moto",
+      "available": true,
+      "rrp": 269990
+    },
+    {
+      "id": "brz-motoczikl-brz-mx8-pr300-24",
+      "brand": "BRZ",
+      "name": "MX8 PR300 24",
+      "type": "moto",
+      "available": true,
+      "rrp": 279990
+    },
+    {
+      "id": "brz-motoczikl-brz-mx8-nb300-24",
+      "brand": "BRZ",
+      "name": "MX8 NB300 24",
+      "type": "moto",
+      "available": true,
+      "rrp": 314990
+    },
+    {
+      "id": "brz-motoczikl-brz-mx8-nc300s-24",
+      "brand": "BRZ",
+      "name": "MX8 NC300s 24",
+      "type": "moto",
+      "available": true,
+      "rrp": 402990
+    },
+    {
+      "id": "brz-motoczikl-brz-mx8-nc450s-24",
+      "brand": "BRZ",
+      "name": "MX8 NC450s 24",
+      "type": "moto",
+      "available": true,
+      "rrp": 413990
+    },
+    {
+      "id": "brz-motoczikl-brz-mx8-nx250-24",
+      "brand": "BRZ",
+      "name": "MX8 NX250 24",
+      "type": "moto",
+      "available": true,
+      "rrp": 608990
+    },
+    {
+      "id": "brz-motoczikl-brz-z7-cb2501",
+      "brand": "BRZ",
+      "name": "Z7 CB250",
+      "type": "moto",
+      "available": true,
+      "rrp": 172900
+    },
+    {
+      "id": "brz-motoczikl-brz-z7-pr3001",
+      "brand": "BRZ",
+      "name": "Z7 PR300",
+      "type": "moto",
+      "available": true,
+      "rrp": 195900
+    },
+    {
+      "id": "brz-motoczikl-brz-x5-pr3001",
+      "brand": "BRZ",
+      "name": "X5 PR300 YELLOW",
+      "type": "moto",
+      "available": true,
+      "rrp": 209990
+    },
+    {
+      "id": "brz-motoczikl-brz-z7-cb300f",
+      "brand": "BRZ",
+      "name": "Z7 CB300F",
+      "type": "moto",
+      "available": true,
+      "rrp": 184990
+    },
+    {
+      "id": "brz-motoczikl-brz-mx5-pr300-red",
+      "brand": "BRZ",
+      "name": "MX5 PR300 RED",
+      "type": "moto",
+      "available": true,
+      "rrp": 219990
+    },
+    {
+      "id": "brz-motoczikl-brz-mx5-pr250-red-lite",
+      "brand": "BRZ",
+      "name": "MX5 PR250 RED LITE 23",
+      "type": "moto",
+      "available": true,
+      "rrp": 189990
+    },
+    {
+      "id": "brz-motoczikl-brz-x5-pr300-black",
+      "brand": "BRZ",
+      "name": "X5 PR300 BLACK",
+      "type": "moto",
+      "available": true,
+      "rrp": 199990
+    },
+    {
+      "id": "brz-motoczikl-brz-x8-nc300s-24",
+      "brand": "BRZ",
+      "name": "X8 NC300s 24 GREEN",
+      "type": "moto",
+      "available": true,
+      "rrp": 414990
+    },
+    {
+      "id": "brz-motoczikl-brz-x8-nb300-24",
+      "brand": "BRZ",
+      "name": "X8 NB300 24",
+      "type": "moto",
+      "available": true,
+      "rrp": 356500
+    },
+    {
+      "id": "brz-motoczikl-brz-x8-cb300rl-24",
+      "brand": "BRZ",
+      "name": "X8 CB250RL 24",
+      "type": "moto",
+      "available": true,
+      "rrp": 279990
+    },
+    {
+      "id": "brz-motoczikl-brz-x8-pr300-24",
+      "brand": "BRZ",
+      "name": "X8 PR300 24",
+      "type": "moto",
+      "available": true,
+      "rrp": 279990
+    },
+    {
+      "id": "brz-motoczikl-brz-x8-nc300s-24-2",
+      "brand": "BRZ",
+      "name": "X8 NC300s 24 ORANGE",
+      "type": "moto",
+      "available": true,
+      "rrp": 369990
+    }
+  ]
+}

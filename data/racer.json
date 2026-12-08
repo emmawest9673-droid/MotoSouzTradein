@@ -1,0 +1,655 @@
+{
+  "brand": {
+    "brand": "Racer",
+    "categories": [
+      "moped",
+      "moto",
+      "pit",
+      "road",
+      "scooter"
+    ]
+  },
+  "discountRate": 0.35,
+  "models": [
+    {
+      "id": "racer-racer-quantum",
+      "brand": "Racer",
+      "name": "Quantum",
+      "type": "road",
+      "available": true,
+      "rrp": 399000
+    },
+    {
+      "id": "racer-racer-rc50qt-3k-volt",
+      "brand": "Racer",
+      "name": "RC50QT-3K VOLT",
+      "type": "scooter",
+      "available": true,
+      "rrp": 68750
+    },
+    {
+      "id": "racer-racer-rc50qt-3h-jet-x",
+      "brand": "Racer",
+      "name": "RC50QT-3H JET X",
+      "type": "scooter",
+      "available": true,
+      "rrp": 84900
+    },
+    {
+      "id": "racer-racer-rc150t-15x-bws-r-150-s-pts",
+      "brand": "Racer",
+      "name": "RC150T-15X BWS R 150 с ПТС",
+      "type": "scooter",
+      "available": true,
+      "rrp": 73750
+    },
+    {
+      "id": "racer-racer-rc150t-15z-adv-s-pts",
+      "brand": "Racer",
+      "name": "RC150T-15Z ADV с ПТС",
+      "type": "scooter",
+      "available": true,
+      "rrp": 150000
+    },
+    {
+      "id": "racer-racer-rc250-c5b-magnum-s-pts",
+      "brand": "Racer",
+      "name": "RC200-C5B MAGNUM с ПТС",
+      "type": "road",
+      "available": true,
+      "rrp": 111250
+    },
+    {
+      "id": "racer-racer-skyway-300-pts",
+      "brand": "Racer",
+      "name": "RC300CS SKYWAY с ПТС",
+      "type": "road",
+      "available": true,
+      "rrp": 161900
+    },
+    {
+      "id": "racer-racer-zwc2-300x-panther-s-pts",
+      "brand": "Racer",
+      "name": "ZWC2-300X PANTHER с ПТС",
+      "type": "moto",
+      "available": true,
+      "rrp": 143750
+    },
+    {
+      "id": "racer-racer-k1-19",
+      "brand": "Racer",
+      "name": "K1 19",
+      "type": "moto",
+      "available": true,
+      "rrp": 122400
+    },
+    {
+      "id": "racer-racer-k1-21",
+      "brand": "Racer",
+      "name": "K1 21",
+      "type": "moto",
+      "available": true,
+      "rrp": 124900
+    },
+    {
+      "id": "racer-racer-rc300b-f-panther-pro-19-s-pts",
+      "brand": "Racer",
+      "name": "RC300B-F PANTHER PRO 19 с ПТС",
+      "type": "moto",
+      "available": true,
+      "rrp": 136150
+    },
+    {
+      "id": "racer-racer-rc300b-f-panther-pro-21-s-pts",
+      "brand": "Racer",
+      "name": "RC300B-F PANTHER PRO 21 с ПТС",
+      "type": "moto",
+      "available": true,
+      "rrp": 137400
+    },
+    {
+      "id": "racer-racer-z4l",
+      "brand": "Racer",
+      "name": "Z4L",
+      "type": "moto",
+      "available": true,
+      "rrp": 162400
+    },
+    {
+      "id": "racer-racer-rc250xzr-a-storm-s-pts",
+      "brand": "Racer",
+      "name": "RC250XZR-A STORM с ПТС",
+      "type": "moto",
+      "available": true,
+      "rrp": 223150
+    },
+    {
+      "id": "racer-racer-rc250xzr-x-caiman-s-pts",
+      "brand": "Racer",
+      "name": "RC250XZR-X CAIMAN с ПТС",
+      "type": "moto",
+      "available": true,
+      "rrp": 209900
+    },
+    {
+      "id": "racer-racer-rc110n-trophy-s-pts",
+      "brand": "Racer",
+      "name": "RC110N-V BETA с ПТС",
+      "type": "moped",
+      "available": true,
+      "rrp": 107290
+    },
+    {
+      "id": "racer-racer-rc50-v-beta-m1-cpg-110-sm3",
+      "brand": "Racer",
+      "name": "RC50-V BETA М1, ЦПГ 110 см3",
+      "type": "moped",
+      "available": true,
+      "rrp": 86790
+    },
+    {
+      "id": "racer-racer-rc50-v-beta-c1-cpg-110-sm3",
+      "brand": "Racer",
+      "name": "RC50-V BETA C1, ЦПГ 110 см3",
+      "type": "moped",
+      "available": true,
+      "rrp": 80890
+    },
+    {
+      "id": "racer-racer-rc50-v-beta-c2-cpg-125-sm3",
+      "brand": "Racer",
+      "name": "RC50-V BETA C2, ЦПГ 125 см3",
+      "type": "moped",
+      "available": true,
+      "rrp": 86790
+    },
+    {
+      "id": "racer-racer-rc50-alpha-c1-cpg-110-sm3-v-komplekte",
+      "brand": "Racer",
+      "name": "RC50 ALPHA C1, ЦПГ 110 см3 в комплекте",
+      "type": "moped",
+      "available": true,
+      "rrp": 77990
+    },
+    {
+      "id": "racer-racer-rc50-alpha-c2-m2-cpg-125-sm3-v-komplekte",
+      "brand": "Racer",
+      "name": "RC50 ALPHA C2, M2, ЦПГ 125 см3 в комплекте",
+      "type": "moped",
+      "available": true,
+      "rrp": 82390
+    },
+    {
+      "id": "racer-racer-rc50-alpha-m20-cpg-125-sm3-ustanovlen",
+      "brand": "Racer",
+      "name": "RC50 ALPHA M20, ЦПГ 125 см3 установлен",
+      "type": "moped",
+      "available": true,
+      "rrp": 86790
+    },
+    {
+      "id": "racer-racer-rc50-alpha-lux-m2-cpg-125-sm3-ustanovlen",
+      "brand": "Racer",
+      "name": "RC50 ALPHA LUX M2, ЦПГ 125 см3 установлен",
+      "type": "moped",
+      "available": true,
+      "rrp": 92690
+    },
+    {
+      "id": "racer-racer-rc50-h-scout-m1",
+      "brand": "Racer",
+      "name": "RC50-H SCOUT (M1)",
+      "type": "moped",
+      "available": true,
+      "rrp": 99890
+    },
+    {
+      "id": "racer-racer-rc50s-scout-m2",
+      "brand": "Racer",
+      "name": "RC50S SCOUT (M2)",
+      "type": "moped",
+      "available": true,
+      "rrp": 108690
+    },
+    {
+      "id": "racer-racer-rc50s-scout-lux-m2",
+      "brand": "Racer",
+      "name": "RC50S SCOUT LUX (M2)",
+      "type": "moped",
+      "available": true,
+      "rrp": 113290
+    },
+    {
+      "id": "racer-racer-tm-pitbike",
+      "brand": "Racer",
+      "name": "TM Pitbike",
+      "type": "pit",
+      "available": true,
+      "rrp": 86250
+    },
+    {
+      "id": "racer-racer-rc250ck-a-triumph-s-pts",
+      "brand": "Racer",
+      "name": "RC250CK-A TRIUMPH с ПТС",
+      "type": "road",
+      "available": true,
+      "rrp": 161250
+    },
+    {
+      "id": "racer-racer-rc300-gy8h-triumph-300-s-pts",
+      "brand": "Racer",
+      "name": "RC300-GY8H TRIUMPH 300 с ПТС",
+      "type": "road",
+      "available": true,
+      "rrp": 174900
+    },
+    {
+      "id": "racer-racer-rs250ck-nitro-s-pts",
+      "brand": "Racer",
+      "name": "RS250CK NITRO с ПТС",
+      "type": "road",
+      "available": true,
+      "rrp": 150000
+    },
+    {
+      "id": "racer-racer-rc200zh-muravei-s-pts",
+      "brand": "Racer",
+      "name": "RC200ZH MURAVEI с ПТС",
+      "type": "road",
+      "available": true,
+      "rrp": 237400
+    },
+    {
+      "id": "racer-racer-enduro-200-pts",
+      "brand": "Racer",
+      "name": "RC200GY-C2 ENDURO с ПТС",
+      "type": "moto",
+      "available": true,
+      "rrp": 111250
+    },
+    {
+      "id": "racer-racer-rc300-gy8k-xvr-s-pts",
+      "brand": "Racer",
+      "name": "RC300-GY8K XVR с ПТС",
+      "type": "road",
+      "available": true,
+      "rrp": 137500
+    },
+    {
+      "id": "racer-racer-rc300ck-n-fighter-s-pts",
+      "brand": "Racer",
+      "name": "RC300CK-N FIGHTER с ПТС",
+      "type": "road",
+      "available": true,
+      "rrp": 160000
+    },
+    {
+      "id": "racer-racer-rc300-gy8a-k2-300-s-pts",
+      "brand": "Racer",
+      "name": "RC300-GY8A K2 300 с ПТС",
+      "type": "road",
+      "available": true,
+      "rrp": 155000
+    },
+    {
+      "id": "racer-racer-rc300-gy8v-xsr-s-pts",
+      "brand": "Racer",
+      "name": "RC300-GY8V XSR с ПТС",
+      "type": "road",
+      "available": true,
+      "rrp": 155000
+    },
+    {
+      "id": "racer-racer-rc300-gy8b-bros-s-pts",
+      "brand": "Racer",
+      "name": "RC300-GY8B BROS с ПТС",
+      "type": "road",
+      "available": true,
+      "rrp": 155000
+    },
+    {
+      "id": "racer-racer-rc300-gy8b-bros-mono-s-pts",
+      "brand": "Racer",
+      "name": "RC300-GY8B BROS (моно) с ПТС",
+      "type": "road",
+      "available": true,
+      "rrp": 155000
+    },
+    {
+      "id": "racer-racer-rc250xzr-a-s-pts",
+      "brand": "Racer",
+      "name": "RC150-23X ENDURO L150 с ПТС",
+      "type": "moto",
+      "available": true,
+      "rrp": 128050
+    },
+    {
+      "id": "racer-racer-rc250-gy8a-ranger-s-pts",
+      "brand": "Racer",
+      "name": "RC250-GY8A RANGER с ПТС",
+      "type": "moto",
+      "available": true,
+      "rrp": 194500
+    },
+    {
+      "id": "racer-racer-rc300-gy8-ranger-s-pts",
+      "brand": "Racer",
+      "name": "RC300-GY8 RANGER с ПТС",
+      "type": "moto",
+      "available": true,
+      "rrp": 140000
+    },
+    {
+      "id": "racer-racer-rc250gy-c2-panther-s-pts",
+      "brand": "Racer",
+      "name": "RC250GY-C2 PANTHER с ПТС",
+      "type": "moto",
+      "available": true,
+      "rrp": 135000
+    },
+    {
+      "id": "racer-racer-rc300-gy8x-panther-s-pts",
+      "brand": "Racer",
+      "name": "RC300-GY8X PANTHER с ПТС",
+      "type": "moto",
+      "available": true,
+      "rrp": 166650
+    },
+    {
+      "id": "racer-racer-rc250gy-c2k-k2-s-pts",
+      "brand": "Racer",
+      "name": "RC250GY-C2K K2 с ПТС",
+      "type": "road",
+      "available": true,
+      "rrp": 128750
+    },
+    {
+      "id": "racer-racer-tiger-150-pts",
+      "brand": "Racer",
+      "name": "RC150-23 TIGER с ПТС",
+      "type": "road",
+      "available": true,
+      "rrp": 111250
+    },
+    {
+      "id": "racer-racer-rc200gy-c2a-tourist-s-pts",
+      "brand": "Racer",
+      "name": "RC200GY-C2A TOURIST с ПТС",
+      "type": "road",
+      "available": true,
+      "rrp": 106250
+    },
+    {
+      "id": "racer-racer-meteor-50cc",
+      "brand": "Racer",
+      "name": "RC50QT-3 METEOR",
+      "type": "scooter",
+      "available": true,
+      "rrp": 68750
+    },
+    {
+      "id": "racer-racer-rc150t-15-hyper-150-s-pts",
+      "brand": "Racer",
+      "name": "RC150T-15 HYPER 150 с ПТС",
+      "type": "scooter",
+      "available": true,
+      "rrp": 95000
+    },
+    {
+      "id": "racer-racer-rc150t-15f-force-150-s-pts",
+      "brand": "Racer",
+      "name": "RC150T-15F FORCE 150 с ПТС",
+      "type": "scooter",
+      "available": true,
+      "rrp": 81250
+    },
+    {
+      "id": "racer-racer-rc150t-15a-tank-s-pts",
+      "brand": "Racer",
+      "name": "RC150T-15A TANK с ПТС",
+      "type": "scooter",
+      "available": true,
+      "rrp": 99900
+    },
+    {
+      "id": "racer-racer-rc150t-15x-bws-s-pts",
+      "brand": "Racer",
+      "name": "RC150T-15X BWS с ПТС",
+      "type": "scooter",
+      "available": true,
+      "rrp": 96450
+    },
+    {
+      "id": "racer-racer-trophy-110n-k-pts",
+      "brand": "Racer",
+      "name": "RC110N TROPHY с ПТС",
+      "type": "road",
+      "available": true,
+      "rrp": 80890
+    },
+    {
+      "id": "racer-racer-m1-rc50-alpha-cpg-110sm3",
+      "brand": "Racer",
+      "name": "M1 RC50 ALPHA, ЦПГ 110см3",
+      "type": "moped",
+      "available": true,
+      "rrp": 76490
+    },
+    {
+      "id": "racer-racer-rc50-h-scout-11",
+      "brand": "Racer",
+      "name": "RC50-H SCOUT (11)",
+      "type": "moped",
+      "available": true,
+      "rrp": 81500
+    },
+    {
+      "id": "racer-racer-rc50-h-scout-12",
+      "brand": "Racer",
+      "name": "RC50-H SCOUT (12)",
+      "type": "moped",
+      "available": true,
+      "rrp": 92300
+    },
+    {
+      "id": "racer-racer-rc110n-h-scout",
+      "brand": "Racer",
+      "name": "RC110N-H SCOUT",
+      "type": "moped",
+      "available": true,
+      "rrp": 93490
+    },
+    {
+      "id": "racer-racer-crf125",
+      "brand": "Racer",
+      "name": "CRF125",
+      "type": "pit",
+      "available": true,
+      "rrp": 81150
+    },
+    {
+      "id": "racer-racer-crf125e",
+      "brand": "Racer",
+      "name": "CRF125E",
+      "type": "pit",
+      "available": true,
+      "rrp": 81150
+    },
+    {
+      "id": "racer-racer-z1",
+      "brand": "Racer",
+      "name": "Z1",
+      "type": "pit",
+      "available": true,
+      "rrp": 87400
+    },
+    {
+      "id": "racer-racer-trz",
+      "brand": "Racer",
+      "name": "TRZ",
+      "type": "road",
+      "available": true,
+      "rrp": 87400
+    },
+    {
+      "id": "racer-racer-mx125e",
+      "brand": "Racer",
+      "name": "MX125E",
+      "type": "moto",
+      "available": true,
+      "rrp": 90000
+    },
+    {
+      "id": "racer-racer-mx140e",
+      "brand": "Racer",
+      "name": "MX140E",
+      "type": "moto",
+      "available": true,
+      "rrp": 94900
+    },
+    {
+      "id": "racer-racer-rx140e",
+      "brand": "Racer",
+      "name": "RX140E",
+      "type": "moto",
+      "available": true,
+      "rrp": 118800
+    },
+    {
+      "id": "racer-racer-z2",
+      "brand": "Racer",
+      "name": "Z2",
+      "type": "road",
+      "available": true,
+      "rrp": 99900
+    },
+    {
+      "id": "racer-racer-trz140e",
+      "brand": "Racer",
+      "name": "TRZ140E",
+      "type": "pit",
+      "available": true,
+      "rrp": 99900
+    },
+    {
+      "id": "racer-racer-magnum-250-pts",
+      "brand": "Racer",
+      "name": "RC250-C5B MAGNUM с ПТС",
+      "type": "road",
+      "available": true,
+      "rrp": 120900
+    },
+    {
+      "id": "racer-racer-rc300-gy8a-enduro-s-pts",
+      "brand": "Racer",
+      "name": "RC300-GY8A ENDURO с ПТС",
+      "type": "moto",
+      "available": true,
+      "rrp": 193300
+    },
+    {
+      "id": "racer-racer-z7-nb",
+      "brand": "Racer",
+      "name": "Z7 NB",
+      "type": "road",
+      "available": true,
+      "rrp": 267000
+    },
+    {
+      "id": "racer-racer-storm-250-pts",
+      "brand": "Racer",
+      "name": "RC250XZR-A с ПТС",
+      "type": "road",
+      "available": true,
+      "rrp": 201500
+    },
+    {
+      "id": "racer-racer-x1",
+      "brand": "Racer",
+      "name": "X1",
+      "type": "moto",
+      "available": true,
+      "rrp": 156100
+    },
+    {
+      "id": "racer-racer-x2",
+      "brand": "Racer",
+      "name": "X2",
+      "type": "moto",
+      "available": true,
+      "rrp": 253200
+    },
+    {
+      "id": "racer-racer-tourist-150-pts",
+      "brand": "Racer",
+      "name": "RC150-23A TOURIST с ПТС",
+      "type": "road",
+      "available": true,
+      "rrp": 100700
+    },
+    {
+      "id": "racer-racer-trx125",
+      "brand": "Racer",
+      "name": "TRX125",
+      "type": "pit",
+      "available": true,
+      "rrp": 75500
+    },
+    {
+      "id": "racer-racer-sxr125",
+      "brand": "Racer",
+      "name": "SXR125",
+      "type": "pit",
+      "available": true,
+      "rrp": 77600
+    },
+    {
+      "id": "racer-racer-sxr125e",
+      "brand": "Racer",
+      "name": "SXR125E",
+      "type": "pit",
+      "available": true,
+      "rrp": 79800
+    },
+    {
+      "id": "racer-racer-rc-crf125e",
+      "brand": "Racer",
+      "name": "RC-CRF125E",
+      "type": "pit",
+      "available": true,
+      "rrp": 80900
+    },
+    {
+      "id": "racer-racer-trx125e",
+      "brand": "Racer",
+      "name": "TRX125E",
+      "type": "pit",
+      "available": true,
+      "rrp": 118700
+    },
+    {
+      "id": "racer-racer-rx125",
+      "brand": "Racer",
+      "name": "RX125",
+      "type": "pit",
+      "available": true,
+      "rrp": 94800
+    },
+    {
+      "id": "racer-racer-rx125e",
+      "brand": "Racer",
+      "name": "RX125E",
+      "type": "pit",
+      "available": true,
+      "rrp": 106800
+    },
+    {
+      "id": "racer-racer-trx140e",
+      "brand": "Racer",
+      "name": "TRX140E",
+      "type": "pit",
+      "available": true,
+      "rrp": 133700
+    }
+  ]
+}

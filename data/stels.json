@@ -1,0 +1,232 @@
+{
+  "brand": {
+    "brand": "STELS",
+    "categories": [
+      "atv",
+      "snowmobile",
+      "moto",
+      "road",
+      "moped",
+      "boat"
+    ]
+  },
+  "discountRate": 0.35,
+  "models": [
+    {
+      "id": "stels-atv-atv-200-leopard",
+      "brand": "STELS",
+      "name": "ATV 200 ЛЕОПАРД",
+      "type": "atv",
+      "available": true,
+      "rrp": 305000
+    },
+    {
+      "id": "stels-atv-atv-600yl-leopard",
+      "brand": "STELS",
+      "name": "ATV 600YL ЛЕОПАРД",
+      "type": "atv",
+      "available": true,
+      "rrp": 669000
+    },
+    {
+      "id": "stels-atv-atv-800-lt-gepard-ob-ekt",
+      "brand": "STELS",
+      "name": "ATV 800 (LT) ГЕПАРД ОБЪЕКТ",
+      "type": "atv",
+      "available": true,
+      "rrp": 970000
+    },
+    {
+      "id": "stels-atv-atv-800-te-gepard",
+      "brand": "STELS",
+      "name": "ATV 800 (TE) ГЕПАРД",
+      "type": "atv",
+      "available": true,
+      "rrp": 1140000
+    },
+    {
+      "id": "stels-atv-atv-800-pe-gepard-ekspedicia",
+      "brand": "STELS",
+      "name": "ATV 800 (PE) ГЕПАРД ЭКСПЕДИЦИЯ",
+      "type": "atv",
+      "available": true,
+      "rrp": 1230000
+    },
+    {
+      "id": "stels-atv-atv-800-ff-gepard-kargo",
+      "brand": "STELS",
+      "name": "ATV 800 (FF) ГЕПАРД КАРГО",
+      "type": "atv",
+      "available": true,
+      "rrp": 1250000
+    },
+    {
+      "id": "stels-atv-atv-850-pe-gepard",
+      "brand": "STELS",
+      "name": "ATV 850 (PE) ГЕПАРД",
+      "type": "atv",
+      "available": true,
+      "rrp": 1200000
+    },
+    {
+      "id": "stels-atv-atv-1000-pe-gepard-ekspedicia",
+      "brand": "STELS",
+      "name": "ATV 1000 (PE) ГЕПАРД ЭКСПЕДИЦИЯ",
+      "type": "atv",
+      "available": true,
+      "rrp": 1430000
+    },
+    {
+      "id": "stels-snowmobile-kapitan-200l",
+      "brand": "STELS",
+      "name": "КАПИТАН 200L",
+      "type": "snowmobile",
+      "available": true,
+      "rrp": 369000
+    },
+    {
+      "id": "stels-snowmobile-vitaz-300l",
+      "brand": "STELS",
+      "name": "ВИТЯЗЬ 300L",
+      "type": "snowmobile",
+      "available": true,
+      "rrp": 550000
+    },
+    {
+      "id": "stels-snowmobile-stavr-600-wt-lux",
+      "brand": "STELS",
+      "name": "СТАВР 600 WT LUX",
+      "type": "snowmobile",
+      "available": true,
+      "rrp": 759000
+    },
+    {
+      "id": "stels-snowmobile-stavr-600-swt-lux",
+      "brand": "STELS",
+      "name": "СТАВР 600 SWT LUX",
+      "type": "snowmobile",
+      "available": true,
+      "rrp": 829000
+    },
+    {
+      "id": "stels-snowmobile-viking-600-swt-lux",
+      "brand": "STELS",
+      "name": "ВИКИНГ 600 SWT LUX",
+      "type": "snowmobile",
+      "available": true,
+      "rrp": 809000
+    },
+    {
+      "id": "stels-snowmobile-ataman-600-wt",
+      "brand": "STELS",
+      "name": "АТАМАН 600 WT",
+      "type": "snowmobile",
+      "available": true,
+      "rrp": 870000
+    },
+    {
+      "id": "stels-snowmobile-viking-800-swt-lux",
+      "brand": "STELS",
+      "name": "ВИКИНГ 800 SWT LUX",
+      "type": "snowmobile",
+      "available": true,
+      "rrp": 979000
+    },
+    {
+      "id": "stels-snowmobile-ataman-800-wt",
+      "brand": "STELS",
+      "name": "АТАМАН 800 WT",
+      "type": "snowmobile",
+      "available": true,
+      "rrp": 890000
+    },
+    {
+      "id": "stels-snowmobile-vitaz-800-wt",
+      "brand": "STELS",
+      "name": "ВИТЯЗЬ 800 WT",
+      "type": "snowmobile",
+      "available": true,
+      "rrp": 999000
+    },
+    {
+      "id": "stels-snowmobile-vitaz-1000-wt",
+      "brand": "STELS",
+      "name": "ВИТЯЗЬ 1000 WT",
+      "type": "snowmobile",
+      "available": true,
+      "rrp": 1150000
+    },
+    {
+      "id": "stels-moped-rk50e",
+      "brand": "STELS",
+      "name": "RK50E",
+      "type": "moped",
+      "available": true,
+      "rrp": 94000
+    },
+    {
+      "id": "stels-road-rk125e",
+      "brand": "STELS",
+      "name": "RK125E",
+      "type": "road",
+      "available": true,
+      "rrp": 104000
+    },
+    {
+      "id": "stels-road-rk125",
+      "brand": "STELS",
+      "name": "RK125",
+      "type": "road",
+      "available": true,
+      "rrp": 130000
+    },
+    {
+      "id": "stels-moto-enduro-en250",
+      "brand": "STELS",
+      "name": "ENDURO EN250",
+      "type": "moto",
+      "available": true,
+      "rrp": 164000
+    },
+    {
+      "id": "stels-road-m502n",
+      "brand": "STELS",
+      "name": "M502N",
+      "type": "road",
+      "available": true,
+      "rrp": 640000
+    },
+    {
+      "id": "stels-atv-atv-650-gepard",
+      "brand": "STELS",
+      "name": "ATV 650 ГЕПАРД",
+      "type": "atv",
+      "available": true,
+      "rrp": 1050000
+    },
+    {
+      "id": "stels-boat-5-hp-lodocnyy-motor",
+      "brand": "STELS",
+      "name": "5 HP (лодочный мотор)",
+      "type": "boat",
+      "available": true,
+      "rrp": 68250
+    },
+    {
+      "id": "stels-boat-9-8-hp-lodocnyy-motor",
+      "brand": "STELS",
+      "name": "9.8 HP (лодочный мотор)",
+      "type": "boat",
+      "available": true,
+      "rrp": 100000
+    },
+    {
+      "id": "stels-boat-9-9-hp-lodocnyy-motor",
+      "brand": "STELS",
+      "name": "9.9 HP (лодочный мотор)",
+      "type": "boat",
+      "available": true,
+      "rrp": 116500
+    }
+  ]
+}

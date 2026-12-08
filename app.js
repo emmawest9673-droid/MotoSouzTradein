@@ -104,17 +104,20 @@ $('application-form').addEventListener('submit',async e=>{
 });
 async function init(){
   try{
-    const response=await fetch('./data/catalog.json');
+    const response=await fetch('./data/catalog.json',{cache:'no-cache'});
     if(!response.ok)throw new Error();
     catalog=await response.json();
     const existingIds=new Set(catalog.models.map(m=>m.id));
-    for(const extraUrl of ['./data/tmbk.json','./data/rm.json']){
+    for(const extraUrl of ['./data/tmbk.json','./data/rm.json','./data/brz.json','./data/motoland.json','./data/vmc.json','./data/gladiator-atv.json','./data/stels.json','./data/racer.json','./data/avantis.json','./data/voge.json','./data/bajaj.json']){
       try{
-        const extraResp=await fetch(extraUrl);
+        const extraResp=await fetch(extraUrl,{cache:'no-cache'});
         if(!extraResp.ok)continue;
         const extra=await extraResp.json();
         const rate=typeof extra.discountRate==='number'?extra.discountRate:0.35;
-        if(extra.brand && !catalog.brands.some(b=>b.brand===extra.brand.brand))catalog.brands.push(extra.brand);
+        const extraBrands=Array.isArray(extra.brands)?extra.brands:(extra.brand?[extra.brand]:[]);
+        for(const br of extraBrands){
+          if(br && !catalog.brands.some(b=>b.brand===br.brand))catalog.brands.push(br);
+        }
         for(const model of (extra.models || [])){
           if(!existingIds.has(model.id)){
             existingIds.add(model.id);

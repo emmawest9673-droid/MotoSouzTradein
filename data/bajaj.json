@@ -1,0 +1,91 @@
+{
+  "brand": {
+    "brand": "Bajaj",
+    "categories": [
+      "road"
+    ]
+  },
+  "discountRate": 0.35,
+  "models": [
+    {
+      "id": "bajaj-avenger-cruise-220-dts-i",
+      "brand": "Bajaj",
+      "name": "Avenger Cruise 220 DTS-i",
+      "type": "road",
+      "available": true,
+      "rrp": 249900
+    },
+    {
+      "id": "bajaj-boxer-150-ug",
+      "brand": "Bajaj",
+      "name": "Boxer 150 UG",
+      "type": "road",
+      "available": true,
+      "rrp": 143500
+    },
+    {
+      "id": "bajaj-boxer-bm-125-x",
+      "brand": "Bajaj",
+      "name": "Boxer BM 125 X",
+      "type": "road",
+      "available": true,
+      "rrp": 136500
+    },
+    {
+      "id": "bajaj-boxer-bm-150x-disc",
+      "brand": "Bajaj",
+      "name": "Boxer BM 150X disc",
+      "type": "road",
+      "available": true,
+      "rrp": 153000
+    },
+    {
+      "id": "bajaj-dominar-400-touring",
+      "brand": "Bajaj",
+      "name": "Dominar 400 Touring",
+      "type": "road",
+      "available": true,
+      "rrp": 480000
+    },
+    {
+      "id": "bajaj-pulsar-180",
+      "brand": "Bajaj",
+      "name": "Pulsar 180",
+      "type": "road",
+      "available": true,
+      "rrp": 218000
+    },
+    {
+      "id": "bajaj-pulsar-n250",
+      "brand": "Bajaj",
+      "name": "Pulsar N250",
+      "type": "road",
+      "available": true,
+      "rrp": 349000
+    },
+    {
+      "id": "bajaj-pulsar-n-125",
+      "brand": "Bajaj",
+      "name": "Pulsar N 125",
+      "type": "road",
+      "available": true,
+      "rrp": 199900
+    },
+    {
+      "id": "bajaj-pulsar-ns-200",
+      "brand": "Bajaj",
+      "name": "Pulsar NS 200",
+      "type": "road",
+      "available": true,
+      "rrp": 310000
+    },
+    {
+      "id": "bajaj-pulsar-ns400z",
+      "brand": "Bajaj",
+      "name": "Pulsar NS400Z",
+      "type": "road",
+      "available": true,
+      "rrp": 485000
+    }
+  ]
+}
