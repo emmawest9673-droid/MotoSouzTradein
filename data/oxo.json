@@ -1,0 +1,204 @@
+{
+  "brands": [
+    {
+      "brand": "OXO",
+      "categories": [
+        "moto",
+        "pit"
+      ]
+    },
+    {
+      "brand": "DAYUN",
+      "categories": [
+        "road"
+      ]
+    }
+  ],
+  "discountRate": 0.35,
+  "models": [
+    {
+      "id": "oxo-base-110-a",
+      "brand": "OXO",
+      "name": "BASE 110 A",
+      "type": "pit",
+      "available": true,
+      "rrp": 69900
+    },
+    {
+      "id": "oxo-base-110-sa",
+      "brand": "OXO",
+      "name": "BASE 110 SA",
+      "type": "pit",
+      "available": true,
+      "rrp": 69900
+    },
+    {
+      "id": "oxo-shadow-125",
+      "brand": "OXO",
+      "name": "SHADOW 125",
+      "type": "pit",
+      "available": true,
+      "rrp": 84900
+    },
+    {
+      "id": "oxo-shadow-150",
+      "brand": "OXO",
+      "name": "SHADOW 150",
+      "type": "pit",
+      "available": true,
+      "rrp": 101900
+    },
+    {
+      "id": "oxo-fury-150",
+      "brand": "OXO",
+      "name": "FURY 150",
+      "type": "pit",
+      "available": true,
+      "rrp": 124900
+    },
+    {
+      "id": "oxo-zero-250",
+      "brand": "OXO",
+      "name": "ZERO 250",
+      "type": "moto",
+      "available": true,
+      "rrp": 111900
+    },
+    {
+      "id": "oxo-lite-250",
+      "brand": "OXO",
+      "name": "LITE 250",
+      "type": "moto",
+      "available": true,
+      "rrp": 112900
+    },
+    {
+      "id": "oxo-lite-250-172",
+      "brand": "OXO",
+      "name": "LITE 250 (172)",
+      "type": "moto",
+      "available": true,
+      "rrp": 121900
+    },
+    {
+      "id": "oxo-s-pts-oxo-lite-250-pro",
+      "brand": "OXO",
+      "name": "LITE 250 PRO (ПТС)",
+      "type": "moto",
+      "available": true,
+      "rrp": 138900
+    },
+    {
+      "id": "oxo-lite-300",
+      "brand": "OXO",
+      "name": "LITE 300",
+      "type": "moto",
+      "available": true,
+      "rrp": 132900
+    },
+    {
+      "id": "oxo-lite-300x",
+      "brand": "OXO",
+      "name": "LITE 300X",
+      "type": "moto",
+      "available": true,
+      "rrp": 149900
+    },
+    {
+      "id": "oxo-s-pts-oxo-lite-300-pro",
+      "brand": "OXO",
+      "name": "LITE 300 PRO (ПТС)",
+      "type": "moto",
+      "available": true,
+      "rrp": 158900
+    },
+    {
+      "id": "oxo-venom-250",
+      "brand": "OXO",
+      "name": "VENOM 250",
+      "type": "moto",
+      "available": true,
+      "rrp": 129900
+    },
+    {
+      "id": "oxo-venom-300-new",
+      "brand": "OXO",
+      "name": "VENOM 300 NEW",
+      "type": "moto",
+      "available": true,
+      "rrp": 164900
+    },
+    {
+      "id": "oxo-rage-yb300n",
+      "brand": "OXO",
+      "name": "RAGE YB300Н",
+      "type": "moto",
+      "available": true,
+      "rrp": 169900
+    },
+    {
+      "id": "oxo-rage-pr300",
+      "brand": "OXO",
+      "name": "RAGE PR300",
+      "type": "moto",
+      "available": true,
+      "rrp": 194900
+    },
+    {
+      "id": "oxo-rage-nb300",
+      "brand": "OXO",
+      "name": "RAGE NB300",
+      "type": "moto",
+      "available": true,
+      "rrp": 235900
+    },
+    {
+      "id": "oxo-rage-yb300n-k10",
+      "brand": "OXO",
+      "name": "RAGE YB300Н К10",
+      "type": "moto",
+      "available": true,
+      "rrp": 229900
+    },
+    {
+      "id": "oxo-pride-yb250",
+      "brand": "OXO",
+      "name": "PRIDE YB250",
+      "type": "moto",
+      "available": true,
+      "rrp": 167900
+    },
+    {
+      "id": "oxo-pride-cb250",
+      "brand": "OXO",
+      "name": "PRIDE CB250",
+      "type": "moto",
+      "available": true,
+      "rrp": 194900
+    },
+    {
+      "id": "oxo-pride-pr300",
+      "brand": "OXO",
+      "name": "PRIDE PR300",
+      "type": "moto",
+      "available": true,
+      "rrp": 247900
+    },
+    {
+      "id": "dayun-dy300-xf",
+      "brand": "DAYUN",
+      "name": "DY300-XF",
+      "type": "road",
+      "available": true,
+      "rrp": 369900
+    },
+    {
+      "id": "dayun-dy400-f",
+      "brand": "DAYUN",
+      "name": "DY400-F",
+      "type": "road",
+      "available": true,
+      "rrp": 419900
+    }
+  ]
+}

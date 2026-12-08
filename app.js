@@ -108,7 +108,7 @@ async function init(){
     if(!response.ok)throw new Error();
     catalog=await response.json();
     const existingIds=new Set(catalog.models.map(m=>m.id));
-    for(const extraUrl of ['./data/tmbk.json','./data/rm.json','./data/brz.json','./data/motoland.json','./data/vmc.json','./data/gladiator-atv.json','./data/stels.json','./data/racer.json','./data/avantis.json','./data/voge.json','./data/bajaj.json']){
+    for(const extraUrl of ['./data/tmbk.json','./data/rm.json','./data/brz.json','./data/motoland.json','./data/vmc.json','./data/gladiator-atv.json','./data/stels.json','./data/racer.json','./data/avantis.json','./data/voge.json','./data/bajaj.json','./data/oxo.json','./data/yacota.json']){
       try{
         const extraResp=await fetch(extraUrl,{cache:'no-cache'});
         if(!extraResp.ok)continue;

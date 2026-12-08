@@ -1,0 +1,270 @@
+{
+  "brands": [
+    {
+      "brand": "Yacota",
+      "categories": [
+        "atv",
+        "moto",
+        "pit"
+      ]
+    },
+    {
+      "brand": "Apollino",
+      "categories": [
+        "moto",
+        "pit"
+      ]
+    }
+  ],
+  "discountRate": 0.35,
+  "models": [
+    {
+      "id": "yacota-raposa-110",
+      "brand": "Yacota",
+      "name": "RAPOSA 110",
+      "type": "atv",
+      "available": true,
+      "rrp": 99000
+    },
+    {
+      "id": "yacota-druid-250-pro",
+      "brand": "Yacota",
+      "name": "DRUID 250 PRO",
+      "type": "atv",
+      "available": true,
+      "rrp": 296000
+    },
+    {
+      "id": "yacota-druid-250",
+      "brand": "Yacota",
+      "name": "DRUID 250",
+      "type": "atv",
+      "available": true,
+      "rrp": 272000
+    },
+    {
+      "id": "yacota-x-rider-300",
+      "brand": "Yacota",
+      "name": "X-RIDER 300",
+      "type": "atv",
+      "available": true,
+      "rrp": 525000
+    },
+    {
+      "id": "yacota-viking-long-250-pro-s-psm",
+      "brand": "Yacota",
+      "name": "VIKING LONG 250 PRO с ПСМ",
+      "type": "atv",
+      "available": true,
+      "rrp": 326000
+    },
+    {
+      "id": "yacota-viking-long-250-pro",
+      "brand": "Yacota",
+      "name": "VIKING LONG 250 PRO",
+      "type": "atv",
+      "available": true,
+      "rrp": 287000
+    },
+    {
+      "id": "yacota-viking-long-250",
+      "brand": "Yacota",
+      "name": "VIKING LONG 250",
+      "type": "atv",
+      "available": true,
+      "rrp": 264000
+    },
+    {
+      "id": "yacota-dragon125-lux-ld",
+      "brand": "Yacota",
+      "name": "DRAGON125 LUX-LD",
+      "type": "atv",
+      "available": true,
+      "rrp": 155000
+    },
+    {
+      "id": "yacota-dragon-125-lux",
+      "brand": "Yacota",
+      "name": "DRAGON 125 LUX",
+      "type": "atv",
+      "available": true,
+      "rrp": 143000
+    },
+    {
+      "id": "yacota-dragon-125",
+      "brand": "Yacota",
+      "name": "DRAGON 125",
+      "type": "atv",
+      "available": true,
+      "rrp": 132000
+    },
+    {
+      "id": "yacota-viking-new-200-pro",
+      "brand": "Yacota",
+      "name": "VIKING NEW 200 PRO",
+      "type": "atv",
+      "available": true,
+      "rrp": 247000
+    },
+    {
+      "id": "yacota-viking-new-200",
+      "brand": "Yacota",
+      "name": "VIKING NEW 200",
+      "type": "atv",
+      "available": true,
+      "rrp": 218000
+    },
+    {
+      "id": "yacota-typhoon-250ld",
+      "brand": "Yacota",
+      "name": "TYPHOON 250LD",
+      "type": "atv",
+      "available": true,
+      "rrp": 199000
+    },
+    {
+      "id": "yacota-sirius-110",
+      "brand": "Yacota",
+      "name": "SIRIUS 110",
+      "type": "atv",
+      "available": true,
+      "rrp": 95000
+    },
+    {
+      "id": "yacota-sela-200-max",
+      "brand": "Yacota",
+      "name": "SELA 200 MAX",
+      "type": "atv",
+      "available": true,
+      "rrp": 199000
+    },
+    {
+      "id": "yacota-warrior-200",
+      "brand": "Yacota",
+      "name": "WARRIOR 200",
+      "type": "atv",
+      "available": true,
+      "rrp": 190000
+    },
+    {
+      "id": "yacota-warrior-200-pro",
+      "brand": "Yacota",
+      "name": "WARRIOR 200 PRO",
+      "type": "atv",
+      "available": true,
+      "rrp": 209000
+    },
+    {
+      "id": "yacota-sirius-125-ld",
+      "brand": "Yacota",
+      "name": "SIRIUS 125 LD",
+      "type": "atv",
+      "available": true,
+      "rrp": 134000
+    },
+    {
+      "id": "yacota-sirius-2000w",
+      "brand": "Yacota",
+      "name": "SIRIUS 2000W",
+      "type": "atv",
+      "available": true,
+      "rrp": 159000
+    },
+    {
+      "id": "yacota-k5-125-17-14",
+      "brand": "Yacota",
+      "name": "К5 125 17/14",
+      "type": "pit",
+      "available": true,
+      "rrp": 104990
+    },
+    {
+      "id": "yacota-nb300-21-18",
+      "brand": "Yacota",
+      "name": "NB300 21/18",
+      "type": "moto",
+      "available": true,
+      "rrp": 261990
+    },
+    {
+      "id": "yacota-n5-125-17-14",
+      "brand": "Yacota",
+      "name": "Н5 125 17/14",
+      "type": "pit",
+      "available": true,
+      "rrp": 104990
+    },
+    {
+      "id": "apollino-am-300",
+      "brand": "Apollino",
+      "name": "AM 300",
+      "type": "moto",
+      "available": true,
+      "rrp": 171000
+    },
+    {
+      "id": "apollino-amx-f-140-17-14",
+      "brand": "Apollino",
+      "name": "AMX-F 140 17/14",
+      "type": "pit",
+      "available": true,
+      "rrp": 113990
+    },
+    {
+      "id": "apollino-amx-f-125-17-14",
+      "brand": "Apollino",
+      "name": "AMX-F 125 17/14",
+      "type": "pit",
+      "available": true,
+      "rrp": 94990
+    },
+    {
+      "id": "yacota-cabo-200",
+      "brand": "Yacota",
+      "name": "CABO 200",
+      "type": "atv",
+      "available": true,
+      "rrp": 228000
+    },
+    {
+      "id": "yacota-cabo-200-ld",
+      "brand": "Yacota",
+      "name": "CABO 200 LD",
+      "type": "atv",
+      "available": true,
+      "rrp": 236000
+    },
+    {
+      "id": "yacota-sela-200",
+      "brand": "Yacota",
+      "name": "SELA 200",
+      "type": "atv",
+      "available": true,
+      "rrp": 169000
+    },
+    {
+      "id": "yacota-sporty-xx-125",
+      "brand": "Yacota",
+      "name": "SPORTY XX 125",
+      "type": "atv",
+      "available": true,
+      "rrp": 127000
+    },
+    {
+      "id": "yacota-sela-200-pro",
+      "brand": "Yacota",
+      "name": "SELA 200 PRO",
+      "type": "atv",
+      "available": true,
+      "rrp": 179000
+    },
+    {
+      "id": "yacota-sirius-125",
+      "brand": "Yacota",
+      "name": "SIRIUS 125",
+      "type": "atv",
+      "available": true,
+      "rrp": 125000
+    }
+  ]
+}
